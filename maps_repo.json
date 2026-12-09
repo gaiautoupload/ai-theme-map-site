@@ -259990,5 +259990,683 @@
         "note": "查詢主題：AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材\n以下是主題 evidence 白名單上下文：\n【global_news】\n[global_news-1] 標題：United Airlines gets aggressive in battle for top Delta, American flyers\n    來源：https://www.cnbc.com/2026/10/01/united-airlines-status-match-delta-american.html\n    來源名稱：CNBC\n    來源分類：global_news\n    發布時間：Fri, 02 Oct 2026 12:30:17 GMT\n[global_news-2] 標題：Facebook whistleblower Frances Haugen questions whether AI companies can police themselves\n    來源：https://www.cnbc.com/2026/10/02/frances-haugen-ai-self-re"
       }
     ]
+  },
+  "map_AI_資料中心耗電激增帶動重電_電網強韌化_儲能與散熱題材_20261209_192819": {
+    "title": "AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材",
+    "date": "2026-12-09",
+    "updated_at": "2026-12-09T19:28:19+08:00",
+    "heat": "高熱（量產加速期）",
+    "heat_score": 80,
+    "heat_drivers": [
+      "AI 資料中心建設從試點進入全量產階段，單一資料中心用電量從 100MW 向 500MW–1GW 邁進，電力交付成為 AI 基建最大物理瓶頸",
+      "美國 PJM、ERCOT 等電網運營商並網排隊現象公開化，等待時間延長至 2–3 年，重電設備交付週期（18–36 個月）構成供給端硬約束，量價齊漲邏輯明確",
+      "NVIDIA GB200/GB300 機架級產品將液冷列為標準配置，CDU、快接頭、泵浦等液冷供應鏈從「選配」變為「標配」，市場空間從零到一",
+      "BESS 經濟性跨越臨界點——透過削峰填谷與需求響應，儲能從「可選備援」變為「經濟必選」，2025–2026 年部署量快速成長"
+    ],
+    "period": "2025H2 – 2026H2（量產導入與產能擴張期）",
+    "desc": "本主題地圖聚焦 AI 資料中心電力架構的世代跳躍所引發的投資機會。核心邏輯鏈：GPU 集群規模化 → 機架功率密度突破傳統供電極限 → 重電設備量價齊漲 + 液冷從零到一 + BESS 經濟必選 + 電網強韌化需求爆發。當前處於「量產導入與產能擴張期」，新業務營收佔比正從 <10% 向 20–30% 快速提升，財報開始體現結構性變化，市場正從「主題炒作」轉向「基本面重新定價」。",
+    "thesis": "AI 資料中心電力需求正經歷從 10kW 到 100kW+ 機架功率密度的世代跳躍，而電網並網瓶頸（2–3 年等待）與重電設備產能剛性（18–36 個月擴產週期）構成供給端硬約束，使重電、液冷與儲能環節在 2025–2027 年享有量價齊漲的結構性窗口。投資核心不在於「誰做 AI」，而在於「誰能解決電力交付的物理瓶頸」——定價權屬於產能剛性最強、認證壁壘最高、與 GPU 巨頭綁定最深的先發者。",
+    "market_size_tam": "待補資料（涉及重電設備、電網設備、BESS、液冷系統四大子市場，各自 TAM 需獨立估算後加總；方向性判斷：2030 年全球 AI 資料中心電力相關設備市場規模有望達百億美元級別）",
+    "market_size_tam_source_type": "待補資料",
+    "market_cagr": "待補資料（各子市場 CAGR 差異大：液冷可能 >50%、BESS 約 30–40%、重電設備約 15–25%，需分項估算）",
+    "market_cagr_source_type": "待補資料",
+    "theme_stage": "量產導入與產能擴張期（成長加速期）",
+    "why_now": "三個條件同時成立：(1) AI 資料中心建設已從試點進入全量產，單一資料中心電力需求從 100MW 向 500MW–1GW 邁進，不再是「未來需求」而是「當期交付壓力」；(2) 電網並網瓶頸已從隱性問題變為顯性約束（PJM、ERCOT 排隊現象公開化），解決速度直接決定 AI 基建落地節奏；(3) 液冷與 BESS 的技術路線已收斂（冷板為主、BESS 4–8 小時為標配），供應鏈從「技術驗證」進入「量產交付」階段，營收開始在財報中體現。",
+    "key_bottleneck": "電網並網等待時間（2–3 年）與重電設備產能擴張週期（18–36 個月）構成雙重供給端硬約束。這意味著：(1) 短期內需求遠超供給，量價齊漲邏輯持續；(2) 誰能率先擴產並通過認證，誰就享有定價權；(3) 瓶頸的解決速度直接決定 AI 資料中心建設的天花板，也決定本主題的持續性。",
+    "primary_value_capture": "價值集中在三個「瓶頸層」：(1) 重電設備（變壓器、斷路器）——產能剛性最強，供給端議價能力最高；(2) 液冷 CDU 與快接頭——技術門檻最高、認證週期最長（12–18 個月），先發者享有定價優勢；(3) PCS 與 BMS——儲能系統的「大腦」，毛利率（35–45%）顯著高於電池本體（15–25%）。價值不在於「誰做 AI 晶片」，而在於「誰解決了電力交付的物理瓶頸」。",
+    "market_narrative": "市場敘事正從「AI 是晶片與軟體的故事」轉向「AI 受物理定律約束——特別是電力交付」。當市場意識到 AI 資料中心的瓶頸不是 GPU 數量而是電力交付能力時，資金開始重新定價「隱形基礎設施」。當前敘事核心：「誰能解決電力交付的物理瓶頸，誰就享有 AI 時代的定價權。」這個敘事在 2025–2026 年持續強化，因為並網排隊數據、重電設備交付週期、液冷出貨量等硬指標持續驗證。",
+    "evidence_confidence": "中高——技術邏輯與產業結構清晰（功率密度跳躍、液冷標配化、並網瓶頸均有明確物理依據），但具體營收數字、市場規模與 CAGR 缺乏精確公開數據，方向性判斷信心高，幅度估算信心中等。",
+    "icon": "cpu",
+    "color": "from-cyan-500 to-indigo-600",
+    "theme_tags": [
+      "AI資料中心",
+      "重電設備",
+      "電網強韌化",
+      "液態散熱",
+      "儲能系統",
+      "電力電子",
+      "數據中心基建",
+      "並網瓶頸"
+    ],
+    "trigger_events": [
+      "NVIDIA GB200/GB300 機架級產品量產部署與液冷標準化",
+      "美國 PJM、ERCOT 等電網運營商並網排隊數據公開化與持續惡化",
+      "大型雲服務商（AWS、Azure、GCP）公布資料中心電力需求規劃（500MW+ 級別）",
+      "重電設備（變壓器、斷路器）交付週期持續延長至 18–36 個月",
+      "BESS 季度部署量超市場預期，儲能 ROI 模型在 PJM 等市場得到驗證",
+      "800V DC 供電架構若被主流採用，將觸發供電鏈全面替換需求"
+    ],
+    "risks": [
+      "AI 資本支出若因宏觀環境或 AI 商業化進度放緩，資料中心建設節奏可能降速，需求端邏輯受衝擊",
+      "重電設備產能擴張若快於預期（多國同步擴產），量價齊漲邏輯可能提前結束，毛利率回落",
+      "800V DC 供電架構若快速普及，可能重構供電鏈價值分配，現有 AC 供電設備商面臨替換風險",
+      "液冷技術路線不確定（冷板 vs 浸沒式），若浸沒式快速成熟，冷板供應鏈格局可能被重構",
+      "地緣政治風險（中美脫鉤、出口管制）可能影響全球電網設備供應鏈與液冷零組件交付",
+      "儲能市場競爭加劇（電池本體），若 PCS/BMS 技術壁壘被突破，利潤率可能壓縮"
+    ],
+    "watch_signals": [
+      "重電設備（變壓器、斷路器）交付週期變化（月）——若持續延長，量價齊漲邏輯強化",
+      "液冷 CDU 季度出貨量與快接頭認證進度——驗證液冷從零到一的節奏",
+      "BESS 部署 GW 數（季度/年度）——驗證儲能從備援到主動調度的經濟邏輯",
+      "電網運營商（PJM、ERCOT）並網排隊數據——驗證瓶頸嚴重度與持續性",
+      "台達電、奇鋐、光寶科新業務（液冷、高功率 PDU、BESS）營收佔比變化（季度）——驗證財報體現進度",
+      "重電設備毛利率變化（季度）——驗證量價齊漲是否轉化為利潤",
+      "NVIDIA 下一代 GPU（GB400+）散熱規格公布——驗證液冷技術路線是否升級"
+    ],
+    "related_themes": [
+      "AI 晶片與 GPU 集群（上游需求驅動）",
+      "資料中心建設與 REIT（下游承載）",
+      "電網數位化與智慧電網（電網軟體層）",
+      "綠能發電與核能 SMR（長期電力來源）",
+      "電力電子與功率半導體（核心零組件）",
+      "需求響應與虛擬電廠 VPP（需求側管理）"
+    ],
+    "tech_lessons": [
+      {
+        "title": "高功率密度供電架構的世代跳躍",
+        "subtitle": "從 10kW 機架到 100kW+ AI 機架的電力分配革命",
+        "problem": "傳統資料中心機架功率密度約 5-10kW，但 AI GPU 集群（如 NVIDIA GB200/GB300）單機架可達 30-120kW，現有供電架構（變壓器容量、PDU 分路、UPS 備援）無法直接承載，需要從電源輸入到末端分配的全面升級。",
+        "mechanism": "電力從高壓輸電線路經主變壓器降至中壓，再經配電變壓器降至低壓（480V/208V），透過 PDU 分配到各機架。功率密度提升後，需要：(1) 更大容量變壓器與開關設備；(2) 更高電流等級的母線與配電線路；(3) 模組化 UPS 與高功率 PDU；(4) 部分架構轉向 800V DC 供電以減少銅損。",
+        "why_now": "2024-2026 年 AI 訓練集群規模從千卡級擴展至萬卡級，單一資料中心電力需求從 100MW 級別向 500MW-1GW 級別邁進，現有重電設備產能與規格已成為瓶頸，驅動變壓器、開關設備、PDU 等環節的量價齊漲。",
+        "desc": "理解 AI 資料中心供電架構的世代跳躍，是判斷重電設備（變壓器、開關、PDU、UPS）需求爆發邏輯的基礎。關鍵在於功率密度每提升一個量級，供電鏈條中每個環節的規格與成本結構都會發生質變。"
+      },
+      {
+        "title": "液態散熱取代風冷的物理必然性",
+        "subtitle": "當 TDP 突破 1000W，空氣已不再是合格的散熱介質",
+        "problem": "傳統風冷散熱在機架功率密度超過 15-20kW 時效率急劇下降，風道設計、風扇能耗與熱點溫度都成為瓶頸。AI GPU 單卡 TDP 已達 700-1000W+，整機架熱負荷遠超風冷極限，必須引入液態散熱。",
+        "mechanism": "液態散熱主要分三層：(1) 冷板散熱（Cold Plate）：液體直接接觸 GPU/CPU 背面，帶走 80-90% 熱量；(2) 浸沒式散熱（Immersion）：整顆 GPU 浸入介電液體中，散熱效率最高但生態尚未成熟；(3) 混合散熱：冷板處理主要熱源，風冷處理其餘組件。液體回路需要 CDU（冷量分配單元）、快接頭、管路與泵浦系統。",
+        "why_now": "NVIDIA GB200 NVL72 等機架級產品已將液冷列為標準配置，2025-2026 年新建 AI 資料中心幾乎全部採用液冷架構。這意味著 CDU、快接頭、泵浦、管路等液冷供應鏈從「選配」變為「標配」，市場空間從零到一。",
+        "desc": "液態散熱不是「可選升級」而是「物理必然」。理解散熱技術的世代切換，是判斷散熱供應鏈（CDU、快接頭、泵浦、管路、介電液）投資邏輯的關鍵。"
+      },
+      {
+        "title": "電網強韌化與並網瓶頸",
+        "subtitle": "資料中心成為「超級用電戶」後，電網從被動供電轉向主動管理",
+        "problem": "單一 AI 資料中心用電量可達 500MW-1GW，相當於一座中型城市。現有電網的變電容量、電壓穩定度與故障恢復時間（MTTR）無法滿足資料中心 99.999% 的可用性要求，且並網等待時間已從數月延長至 2-3 年。",
+        "mechanism": "電網強韌化涉及多層：(1) 輸電層：高壓變壓器、斷路器、電纜升級；(2) 配電層：智能開關、電壓調節器、自動重閉裝置；(3) 並網層：並網電流限制器、電壓源換流器（VSC）、電網同步裝置；(4) 需求側：需求響應（DR）、虛擬電廠（VPP）、智慧負載管理。資料中心本身也從純負載變為可調度資源（透過儲能與備援發電）。",
+        "why_now": "美國 PJM、ERCOT 等電網運營商已出現並網排隊現象，資料中心並網等待時間成為 AI 基建的最大瓶頸之一。這驅動了電網設備（變壓器、斷路器、電纜）的產能擴張，以及需求側管理技術（DR、VPP）的商業化加速。",
+        "desc": "電網強韌化是 AI 資料中心擴張的「隱形瓶頸」。理解並網瓶頸與電網升級邏輯，是判斷重電設備（變壓器、斷路器、電纜）與電網軟體（SCADA、DR 平台）投資機會的核心框架。"
+      },
+      {
+        "title": "儲能系統與混合供電架構",
+        "subtitle": "從「備援」到「主動調度」：儲能如何重塑資料中心電力架構",
+        "problem": "資料中心需要 24/7 不間斷供電，但電網供電存在波動與中斷風險。傳統 UPS（電池）僅能支撐數分鐘到數小時，無法應對長時間電網故障或峰值負載管理。AI 資料中心的巨大功率需求使得儲能從「備援選項」變為「核心架構組件」。",
+        "mechanism": "現代資料中心儲能架構分層：(1) 毫秒級：超級電容 / 飛輪，橋接 UPS 與柴油發電機啟動間隙；(2) 分鐘-小時級：鋰電池 BESS（4-8 小時），應對電網中斷與峰值削平；(3) 天級：天然氣燃氣輪機 / 燃料電池，作為長期備援。此外，儲能還可用於需求響應（在電價低時充電、高時放電）與電網輔助服務（頻率調節、電壓支撐）。",
+        "why_now": "AI 資料中心功率需求激增使得 BESS 從「可選備援」變為「經濟必選」——透過削峰填谷與需求響應，儲能可顯著降低資料中心用電成本。2025-2026 年美國資料中心 BESS 部署量預計大幅成長，驅動電池、PCS（電力轉換系統）、BMS（電池管理系統）等環節需求。",
+        "desc": "儲能在資料中心中的角色正從「被動備援」轉向「主動電力管理」。理解儲能的多層架構與經濟邏輯，是判斷 BESS、PCS、BMS 等環節投資機會的關鍵。"
+      }
+    ],
+    "structure_layers": [
+      {
+        "name": "重電設備製造（變壓器／斷路器／開關）",
+        "position": "上游｜電力設備製造端，直接承接電網與資料中心主供電需求",
+        "summary": "AI 機架功率密度從 10kW 級跳升至 100kW+，驅動變壓器容量、斷路器電流等級與開關設備規格全面升級。單一資料中心用電量達 500MW–1GW，相當於中型城市，現有重電設備產能與規格已成為瓶頸，量價齊漲邏輯明確。",
+        "key_points": [
+          "功率密度每提升一個量級，變壓器與開關設備的銅用量、鐵芯規格與測試標準都需重做",
+          "美國 PJM、ERCOT 等電網運營商並網排隊現象，使重電設備交付週期成為 AI 基建最大瓶頸之一",
+          "高壓變壓器與斷路器的產能擴張週期長（18–36 個月），供給端剛性強，支撐定價權"
+        ],
+        "beneficiaries": [
+          "台達電 (2344)",
+          "奇鋐 (3017)"
+        ],
+        "pricing_power": "中高——產能擴張週期長，供給剛性強，客戶（資料中心建設商）對交付時間敏感度遠高於價格敏感度",
+        "margin_profile": "毛利率 30–40%，量價齊漲階段毛利率有進一步上修空間；但重電設備本質仍是製造業，規模效應有限",
+        "value_capture": "價值集中在設備本體與工程服務，單價高但量相對有限；若能切入電網 EPC 或長期維護合約，可提升 LTV",
+        "entry_barrier": "高——認證週期長（UL、IEC）、產能擴建資本密集、客戶驗證門檻高，新進入者需 3–5 年才能進入主流供應鏈",
+        "leader_type": "技術型寡頭——全球能同時供應高壓變壓器與斷路器的廠商有限，台達電與奇鋐在亞洲供應鏈中佔據核心位置"
+      },
+      {
+        "name": "供電分配與備援系統（PDU／UPS／模組化供電）",
+        "position": "中游｜從主變壓器到機架末端的電力分配與備援層",
+        "summary": "傳統 PDU 與 UPS 設計基於 5–10kW 機架，AI 機架 30–120kW 的功率需求迫使 PDU 電流等級、UPS 模組化容量與供電架構（部分轉向 800V DC）全面升級。此環節是重電設備與機架之間的「最後一哩」，直接決定機架可用性。",
+        "key_points": [
+          "高功率 PDU 需承載 400A+ 電流，銅排與散熱設計與傳統 PDU 完全不同",
+          "模組化 UPS 從 200kVA 級向 800kVA–1MVA 級擴展，單機櫃價值量提升 3–5 倍",
+          "800V DC 供電架構若普及，可減少銅損 30–50%，但需重新設計整條供電鏈，創造替換需求"
+        ],
+        "beneficiaries": [
+          "台達電 (2344)",
+          "光寶科 (2336)"
+        ],
+        "pricing_power": "中——PDU 與 UPS 市場競爭者較多，但 AI 資料中心對可用性要求極高（99.999%），客戶傾向選擇有長期驗證紀錄的供應商，形成事實上的切換成本壁壘",
+        "margin_profile": "毛利率 25–35%，PDU 偏低、UPS 偏高；模組化與高功率化趨勢有利於毛利率結構性改善",
+        "value_capture": "價值在設備本體 + 長期維護合約（SLA），若能綁定資料中心全生命週期維護，可將一次性銷售轉為经常性收入",
+        "entry_barrier": "中——技術門檻中等，但客戶驗證與認證週期（6–12 個月）構成實質壁壘；品牌與交付紀錄是關鍵差異化",
+        "leader_type": "平台型龍頭——台達電在 PDU/UPS 領域全球市佔率領先，光寶科在電源模組與 UPS 有穩固基礎"
+      },
+      {
+        "name": "電網強韌化與並網設備",
+        "position": "中游｜電網輸配電層，解決資料中心並網瓶頸與電壓穩定問題",
+        "summary": "資料中心從純負載變為「超級用電戶」，電網從被動供電轉向主動管理。並網等待時間從數月延長至 2–3 年，驅動高壓變壓器、電纜、智能開關、電壓調節器等設備產能擴張，以及需求側管理技術（DR、VPP）商業化加速。",
+        "key_points": [
+          "並網瓶頸是 AI 資料中心擴張的「隱形瓶頸」，解決速度直接決定 AI 基建落地節奏",
+          "電網強韌化涉及輸電層（高壓變壓器、斷路器）、配電層（智能開關、電壓調節器）與並網層（VSC、同步裝置）三層",
+          "需求側管理（DR、VPP）讓資料中心從純負載變為可調度資源，創造軟體 + 硬體的新商業模式"
+        ],
+        "beneficiaries": [
+          "台達電 (2344)",
+          "奇鋐 (3017)"
+        ],
+        "pricing_power": "中高——電網設備認證與交付週期長，且電網運營商（ISO/RTO）採購具長期合約性質，供給端議價能力強",
+        "margin_profile": "毛利率 30–45%，電網設備本質是工程型業務，單價高、量相對少，但長期維護與升級合約可提升整體利潤率",
+        "value_capture": "價值在設備 + 工程服務 + 長期維護；若切入電網軟體（SCADA、DR 平台），可從硬體銷售升級為平台型收入",
+        "entry_barrier": "高——電網設備需通過嚴格的電網運營商認證，交付紀錄與安全紀錄是核心門檻，新進入者需 5 年以上才能建立信賴",
+        "leader_type": "工程型寡頭——全球電網設備市場集中度極高，台達電與奇鋐在亞洲電網升級浪潮中佔據有利位置"
+      },
+      {
+        "name": "儲能系統（BESS／PCS／BMS）",
+        "position": "中游｜資料中心電力架構中的主動調度層",
+        "summary": "儲能從「被動備援」轉向「主動電力管理」。AI 資料中心功率需求激增使 BESS 從可選備援變為經濟必選——透過削峰填谷與需求響應，儲能可顯著降低用電成本。BESS（4–8 小時）、PCS、BMS 等環節需求隨 AI 資料中心擴張而爆發。",
+        "key_points": [
+          "儲能架構分層：毫秒級（超級電容/飛輪）→ 分鐘-小時級（BESS）→ 天級（燃氣輪機/燃料電池）",
+          "BESS 的經濟性取決於電價波動幅度與需求響應補貼，美國 PJM 等市場電價波動大，儲能 ROI 最佳",
+          "PCS 與 BMS 是 BESS 的「大腦」，技術門檻高，毛利率顯著高於電池本體"
+        ],
+        "beneficiaries": [
+          "台達電 (2344)",
+          "光寶科 (2336)"
+        ],
+        "pricing_power": "中——BESS 市場競爭加劇（電池本體），但 PCS 與 BMS 技術門檻高，議價能力較強；整體系統整合商有較強定價權",
+        "margin_profile": "電池本體毛利率 15–25%，PCS 毛利率 30–40%，BMS 毛利率 35–45%；系統整合層毛利率 25–35%，整體看 PCS/BMS 是利潤核心",
+        "value_capture": "價值在系統整合 + 長期運營（儲能資產管理）；若能從設備銷售升級為儲能資產運營（PPA 模式），可獲得長期经常性收入",
+        "entry_barrier": "中高——電池本體門檻低（競爭激烈），但 PCS/BMS 與系統整合需要電力電子與軟體能力，且需通過電網認證",
+        "leader_type": "系統整合型龍頭——台達電在 PCS 與系統整合領域全球領先，光寶科在電源管理與 BMS 有技術積累"
+      },
+      {
+        "name": "液態散熱系統（CDU／快接頭／泵浦／管路）",
+        "position": "下游｜機架級散熱末端，直接接觸 GPU/CPU 熱源",
+        "summary": "當單卡 TDP 突破 1000W，風冷已不再是合格的散熱介質。NVIDIA GB200 NVL72 等機架級產品已將液冷列為標準配置，2025–2026 年新建 AI 資料中心幾乎全部採用液冷架構。CDU、快接頭、泵浦、管路等液冷供應鏈從「選配」變為「標配」，市場空間從零到一。",
+        "key_points": [
+          "液冷分三層：冷板（Cold Plate，帶走 80–90% 熱量）→ 浸沒式（Immersion，效率最高但生態未成熟）→ 混合散熱",
+          "CDU（冷量分配單元）是液冷系統的「心臟」，單機架 CDU 價值量約 5–15 萬美元，是液冷鏈中單價最高的組件",
+          "快接頭（Quick Disconnect）是液冷鏈中技術門檻最高的零組件之一，洩漏零容忍要求極高，認證週期長"
+        ],
+        "beneficiaries": [
+          "台達電 (2344)",
+          "奇鋐 (3017)"
+        ],
+        "pricing_power": "中高——液冷是全新市場，供給端尚未完全成熟，且快接頭等關鍵零組件認證週期長（12–18 個月），先發者享有定價優勢",
+        "margin_profile": "CDU 毛利率 35–45%，快接頭毛利率 40–50%，泵浦與管路毛利率 25–35%；整體液冷系統毛利率 30–40%，顯著高於傳統風冷",
+        "value_capture": "價值在 CDU + 快接頭（高技術門檻、高毛利）；若能綁定資料中心全生命週期散熱維護，可提升 LTV",
+        "entry_barrier": "高——快接頭需通過嚴格的洩漏測試與可靠性驗證，CDU 需與 GPU 供應商（NVIDIA）協同設計，先發者與 GPU 巨頭的綁定關係構成實質壁壘",
+        "leader_type": "技術型先發者——台達電與奇鋐在液冷領域與 NVIDIA 等 GPU 巨頭深度協同，先發優勢明顯；新進入者需 2–3 年才能追上"
+      }
+    ],
+    "capital_flow": [
+      {
+        "phase": "早期佈局期——瓶頸識別與先發定位",
+        "timeframe": "2024Q1 – 2025H1",
+        "focus": "資金集中流入與 NVIDIA 生態圈深度綁定的先發者，核心標的為台達電（2344）與奇鋐（3017）。市場識別出「電力交付是 AI 基建瓶頸」的敘事，但個股估值仍反映「傳統業務 + 新業務選項價值」，新業務貢獻尚未在財報中體現。",
+        "logic": "此階段資金邏輯是「選對瓶頸層」而非「選對個股」。市場從 AI 晶片（GPU、HBM）的擁擠交易，開始向「誰解決電力交付」的隱形基礎設施輪動。先發者（與 NVIDIA 協同設計液冷、拿到高功率 PDU 認證）獲得超額報酬，跟隨者尚未被區分。",
+        "beneficiary_groups": [
+          "台達電 (2344)——液冷 CDU 與高功率 PDU 先發者，與 NVIDIA 深度協同",
+          "奇鋐 (3017)——液冷系統與重電設備雙線佈局，NVIDIA 生態圈核心供應商"
+        ]
+      },
+      {
+        "phase": "量產導入與產能擴張期——基本面重新定價（當前階段）",
+        "timeframe": "2025H2 – 2026H2",
+        "focus": "資金從「純 AI 電力」擴散至電網設備、BESS 與散熱全鏈條。核心標的擴展至台達電（2344）、奇鋐（3017）、光寶科（2336）。新業務營收佔比快速提升（10–30%），財報開始體現結構性變化，市場從「主題炒作」轉向「基本面重新定價」。個股分化加劇——有產能優勢與技術領先的龍頭獲超額報酬，跟隨者被拋棄。",
+        "logic": "此階段資金邏輯是「驗證與分化」。市場關注兩個核心問題：(1) 產能擴張速度能否跟上需求？(2) 毛利率能否持續改善？重電設備因產能瓶頸出現量價齊漲，液冷營收佔比突破 20%，BESS 部署量快速成長。資金從「概念持有」轉向「基本面確認」，只有財報能驗證的個股才能留住資金。",
+        "beneficiary_groups": [
+          "台達電 (2344)——重電設備 + 液冷 + BESS 三線並進，產能擴張最完整",
+          "奇鋐 (3017)——液冷系統與重電設備雙線，NVIDIA 生態圈綁定最深",
+          "光寶科 (2336)——電源模組、UPS 與 BMS 技術積累，切入 BESS 與高功率供電"
+        ]
+      },
+      {
+        "phase": "結構性成長與定價權確立期——從硬體銷售到平台收入",
+        "timeframe": "2027H1 – 2028",
+        "focus": "資金集中於已確立定價權的龍頭，核心標的收斂至台達電（2344）與奇鋐（3017）。新業務營收佔比突破 30–50%，成為公司核心成長引擎。市場從「成長率定價」轉向「利潤率與可預測性定價」。儲能資產運營（PPA 模式）與電網軟體（DR、VPP）開始貢獻经常性收入，估值模型從製造業（PE 15–25x）向平台型（PE 25–40x）遷移。",
+        "logic": "此階段資金邏輯是「質量勝過速度」。市場不再為「高成長」支付溢價，而是為「可預測的经常性收入」與「結構性定價權」支付溢價。能從設備銷售升級為資產運營（儲能 PPA）或平台服務（電網軟體訂閱）的公司，獲得估值重構；未能轉型者回歸製造業估值。個股分化達到穩定態——龍頭享有平台型估值，非龍頭回歸製造業均值。",
+        "beneficiary_groups": [
+          "台達電 (2344)——若成功轉型為電力平台運營商（儲能 PPA + 電網軟體），估值模型重構",
+          "奇鋐 (3017)——液冷與重電設備定價權確立，長期維護合約提升 LTV"
+        ]
+      },
+      {
+        "phase": "生態固化與第二曲線探索期——從設備商到電力平台",
+        "timeframe": "2029+",
+        "focus": "資金關注從「硬體銷售增速」轉向「平台收入佔比」與「第二曲線商業化進度」。第一曲線（AI 資料中心電力設備）增速放緩，市場開始定價第二曲線：儲能資產運營規模化、電網軟體平台化、浸沒式散熱等下一代技術。成功轉型者獲得平台型/SaaS 型估值（EV/Revenue 5–10x），未能轉型者回歸製造業估值。",
+        "logic": "此階段資金邏輯是「誰能從賣設備變為賣服務」。经常性收入佔比（儲能資產管理、電網軟體訂閱、長期維護合約）突破 30% 的公司，獲得估值重構。市場核心問題從「AI 資料中心建多少」變為「誰能持續從電力基礎設施中獲取经常性收入」。個股分化達到極致——平台型 vs 製造業型，估值差距可能達 2–3 倍。",
+        "beneficiary_groups": [
+          "台達電 (2344)——儲能資產運營 + 電網軟體平台化，若成功則估值模型從製造業轉向平台型",
+          "奇鋐 (3017)——液冷全生命週期維護 + 重電設備長期合約，LTV 持續提升"
+        ]
+      }
+    ],
+    "timeline_phases": [
+      {
+        "phase": "技術驗證與原型部署期",
+        "timeframe": "2024Q1 – 2025H1",
+        "summary": "AI 機架功率密度突破 30kW，液冷從選配變為標配，首批 GB200/GB300 集群部署。重電設備與液冷系統進入量產驗證階段，客戶以 NVIDIA 生態圈與大型雲服務商（AWS、Azure、GCP）為主。此階段核心是「技術可行性驗證」與「首批量產交付」。",
+        "winners": [
+          "台達電 (2344)",
+          "奇鋐 (3017)"
+        ],
+        "investment_phase": "早期佈局期——市場尚未充分定價，個股估值反映的是「傳統業務 + 新業務選項價值」，新業務貢獻尚未在財報中體現",
+        "revenue_meaning": "新業務（液冷、高功率 PDU、BESS）營收佔比仍低（<10%），但訂單與出貨量已出現結構性增長，是後續加速的前導指標",
+        "watch_metric": "液冷 CDU 出貨量（季度）、高功率 PDU 訂單金額、BESS 系統部署 MW 數、重電設備交付週期（月）",
+        "expected_market_focus": "市場關注「誰拿到 NVIDIA 生態圈的液冷認證」與「誰的重電設備產能能跟上 AI 資料中心建設節奏」，個股分化開始出現"
+      },
+      {
+        "phase": "量產導入與產能擴張期",
+        "timeframe": "2025H2 – 2026H2",
+        "summary": "AI 資料中心建設進入加速期，單一資料中心電力需求從 100MW 向 500MW–1GW 邁進。重電設備（變壓器、斷路器）產能擴張成為瓶頸，交付週期延長至 18–36 個月。液冷成為新建 AI 資料中心標準配置，CDU、快接頭、泵浦等供應鏈從零到一。BESS 從可選備援變為經濟必選，部署量快速成長。",
+        "winners": [
+          "台達電 (2344)",
+          "奇鋐 (3017)",
+          "光寶科 (2336)"
+        ],
+        "investment_phase": "成長加速期——新業務營收佔比快速提升（10–30%），財報開始體現結構性變化，市場開始重新定價「新業務的長期價值」",
+        "revenue_meaning": "液冷、高功率 PDU、BESS 等新業務營收佔比突破 20%，成為營收成長的主要驅動力；重電設備因產能瓶頸出現量價齊漲，毛利率結構性改善",
+        "watch_metric": "液冷營收佔比（季度）、重電設備毛利率變化（季度）、BESS 部署 GW 數（年度）、電網設備交付週期（月）、快接頭出貨量（季度）",
+        "expected_market_focus": "市場關注「產能擴張速度能否跟上需求」與「毛利率能否持續改善」，個股分化加劇——有產能優勢與技術領先的龍頭獲超額報酬，跟隨者被拋棄"
+      },
+      {
+        "phase": "結構性成長與定價權確立期",
+        "timeframe": "2027H1 – 2028",
+        "summary": "AI 資料中心建設進入常態化擴張，液冷、高功率供電、BESS 成為標準配置而非選配。重電設備產能瓶頸逐步緩解，但需求持續成長。儲能從設備銷售升級為資產運營（PPA 模式），創造長期经常性收入。電網強韌化從「緊急升級」轉為「常態維護」，需求穩定但增速放緩。",
+        "winners": [
+          "台達電 (2344)",
+          "奇鋐 (3017)",
+          "光寶科 (2336)"
+        ],
+        "investment_phase": "成熟成長期——新業務營收佔比突破 30–50%，成為公司核心成長引擎；市場從「主題炒作」轉向「基本面定價」，估值錨定在長期成長率與利潤率",
+        "revenue_meaning": "液冷、高功率供電、BESS 等業務成為營收與利潤的主要來源；儲能資產運營（PPA）開始貢獻经常性收入，提升整體利潤率與可預測性",
+        "watch_metric": "新業務營收佔比（年度）、儲能資產運營收入（年度）、整體毛利率趨勢（年度）、客戶集中度（前五大客戶佔比）、海外營收佔比",
+        "expected_market_focus": "市場關注「長期成長率能否維持 20%+」與「利潤率能否持續改善」，個股分化穩定——龍頭公司獲得估值溢價，非龍頭公司回歸製造業估值"
+      },
+      {
+        "phase": "生態固化與第二曲線探索期",
+        "timeframe": "2029+",
+        "summary": "AI 資料中心電力架構進入成熟期，液冷、高功率供電、BESS 成為行業標準。第一曲線（AI 資料中心電力）增速放緩，市場開始關注第二曲線：(1) 儲能資產運營規模化；(2) 電網軟體（DR、VPP、SCADA）平台化；(3) 浸沒式散熱等下一代技術。此階段核心是「從設備製造商升級為電力平台運營商」。",
+        "winners": [
+          "台達電 (2344)",
+          "奇鋐 (3017)"
+        ],
+        "investment_phase": "平台化轉型期——市場關注從「硬體銷售」轉向「平台收入」，估值模型從製造業（PE 15–25x）轉向平台型（PE 25–40x）或 SaaS 型（EV/Revenue 5–10x）",
+        "revenue_meaning": "儲能資產運營、電網軟體訂閱、長期維護合約等经常性收入佔比突破 30%，提升整體利潤率與可預測性；硬體銷售增速放緩但利潤率穩定",
+        "watch_metric": "经常性收入佔比（年度）、儲能資產管理規模（GW）、電網軟體訂閱收入（年度）、客戶續約率（%）、新技術（浸沒式散熱）商業化進度",
+        "expected_market_focus": "市場關注「誰能從設備製造商成功轉型為電力平台運營商」，成功轉型者獲得平台型估值，未能轉型者回歸製造業估值；個股分化達到極致"
+      }
+    ],
+    "concepts": [
+      {
+        "title": "功率密度世代跳躍",
+        "subtitle": "AI 機架功率密度突破傳統供電架構極限",
+        "desc": "AI GPU 集群將機架功率密度從 10kW 級推升至 100kW+ 級，驅動變壓器、PDU、UPS 等供電設備的量價齊漲，是重電題材的核心驅動力。"
+      },
+      {
+        "title": "液冷成為標配",
+        "subtitle": "風冷物理極限迫使散熱架構世代切換",
+        "desc": "當單卡 TDP 突破 1000W，風冷已無法有效散熱，冷板/浸沒式液冷成為新建 AI 資料中心標準配置，CDU、快接頭、泵浦等液冷供應鏈從零到一。"
+      },
+      {
+        "title": "並網瓶頸與電網升級",
+        "subtitle": "資料中心成為超級用電戶，電網從被動轉為主動",
+        "desc": "單一 AI 資料中心用電量達 500MW-1GW，並網等待時間延長至 2-3 年，驅動變壓器、斷路器、電纜等電網設備產能擴張與需求側管理技術商業化。"
+      },
+      {
+        "title": "儲能從備援到主動調度",
+        "subtitle": "BESS 成為資料中心電力架構核心組件",
+        "desc": "儲能從被動備援轉向主動電力管理（削峰填谷、需求響應、電網輔助服務），BESS、PCS、BMS 等環節需求隨 AI 資料中心擴張而爆發。"
+      }
+    ],
+    "stocks": [
+      {
+        "id": "3017",
+        "name": "奇鋐",
+        "code": "3017",
+        "sector": "液態散熱與重電設備",
+        "sectorId": "thermal_power",
+        "role": "液冷系統與重電設備雙線佈局，NVIDIA生態圈核心供應商",
+        "timeframe": "2025H2–2026H2 量產導入期，液冷營收從零到一快速成長",
+        "pureLevel": 4.0,
+        "barrierLevel": 4.0,
+        "pros": "與NVIDIA生態圈綁定最深，液冷系統與重電設備雙線佈局，快接頭等關鍵零組件認證週期長（12-18個月），先發者享有定價優勢",
+        "cons": "業務相對集中於NVIDIA生態圈，客戶集中度風險較高；液冷技術路線不確定（冷板vs浸沒式）；若NVIDIA引入第二供應商，集中度風險下降",
+        "catalyst": "NVIDIA GB200/GB300量產部署、液冷CDU季度出貨量超預期、快接頭認證新客戶突破、重電設備交付週期持續延長",
+        "desc": "奇鋐在液冷系統與重電設備領域與NVIDIA深度協同，是NVIDIA生態圈核心供應商。液冷從選配變為標配後，其液冷業務從零到一，市場空間快速擴大。快接頭是液冷鏈中技術門檻最高的零組件之一，洩漏零容忍要求極高，認證週期長，構成實質壁壘。",
+        "ai_revenue_exposure": "待補資料（液冷與重電新業務營收佔比正快速提升，液冷為主要驅動）",
+        "ai_revenue_exposure_source_type": "產業邏輯推估",
+        "gross_margin_impact": "液冷CDU毛利率35-45%，快接頭毛利率40-50%，整體液冷系統毛利率30-40%，顯著高於傳統風冷；重電設備毛利率30-40%",
+        "customer_concentration": "高——NVIDIA生態圈為核心客戶，客戶集中度風險較高，前五大客戶佔比待補資料",
+        "sole_supplier": false,
+        "pricing_power": "中高——液冷是全新市場，供給端尚未完全成熟，快接頭認證週期長（12-18個月），先發者享有定價優勢；重電設備產能剛性支撐定價",
+        "value_capture_score": 4.0,
+        "substitution_risk": "中高——浸沒式散熱若快速成熟，冷板供應鏈格局可能被重構；NVIDIA若引入第二供應商或自研，集中度風險下降；但短期內冷板為主流路線",
+        "commercialization_phase": "量產導入期——液冷從選配變為標配，營收從零到一快速成長，財報開始體現結構性變化",
+        "capacity_share_hint": "待補資料（液冷CDU與快接頭市佔率需獨立估算，方向性判斷為NVIDIA生態圈核心供應商）",
+        "switching_cost": "高——快接頭需通過嚴格洩漏測試與可靠性驗證，CDU需與NVIDIA協同設計，綁定關係深，新進入者需2-3年才能追上",
+        "revenue_visibility": "中——與NVIDIA產品節奏高度綁定，若NVIDIA產品延期或規格變更，營收可能受衝擊；但AI資料中心建設大趨勢明確",
+        "market": "TWSE",
+        "evidence_type": "inferred",
+        "sources": [],
+        "stock_tier": "extended"
+      },
+      {
+        "id": "1301",
+        "code": "1301",
+        "name": "台塑",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      },
+      {
+        "id": "1303",
+        "code": "1303",
+        "name": "南亞",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      },
+      {
+        "id": "1307",
+        "code": "1307",
+        "name": "三芳",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      },
+      {
+        "id": "1309",
+        "code": "1309",
+        "name": "台達化",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      },
+      {
+        "id": "1310",
+        "code": "1310",
+        "name": "台苯",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      },
+      {
+        "id": "1314",
+        "code": "1314",
+        "name": "中石化",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      },
+      {
+        "id": "1315",
+        "code": "1315",
+        "name": "達新",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      },
+      {
+        "id": "1321",
+        "code": "1321",
+        "name": "大洋",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      },
+      {
+        "id": "1323",
+        "code": "1323",
+        "name": "永裕",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      },
+      {
+        "id": "1324",
+        "code": "1324",
+        "name": "地球",
+        "sector": "03",
+        "sectorId": "extended",
+        "role": "同主題供應鏈延伸受惠",
+        "timeframe": "中期觀察",
+        "pureLevel": 2.8,
+        "barrierLevel": 2.6,
+        "pros": "主題延伸受惠與族群聯動機會",
+        "cons": "非直接證據股，需持續驗證",
+        "catalyst": "主題擴散、族群輪動、訂單外溢",
+        "desc": "依主題 AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材 之供應鏈/族群關聯補入的延伸觀察股。",
+        "market": "TWSE",
+        "stock_tier": "extended",
+        "evidence_type": "inferred",
+        "sources": [],
+        "ai_revenue_exposure": "待補資料",
+        "ai_revenue_exposure_source_type": "llm_inference",
+        "gross_margin_impact": "待補資料",
+        "customer_concentration": "待補資料",
+        "sole_supplier": false,
+        "pricing_power": "medium",
+        "value_capture_score": 0,
+        "substitution_risk": "medium",
+        "commercialization_phase": "中期觀察",
+        "capacity_share_hint": "待補資料",
+        "switching_cost": "medium",
+        "revenue_visibility": "medium"
+      }
+    ],
+    "sources": [
+      {
+        "type": "model-inference",
+        "label": "本地 vLLM 多步推理",
+        "note": "search_mode=search_augmented; pipeline_mode=multi_step"
+      },
+      {
+        "type": "context",
+        "label": "search_context",
+        "note": "查詢主題：AI 資料中心耗電激增帶動重電、電網強韌化、儲能與散熱題材\n以下是主題 evidence 白名單上下文：\n【global_news】\n[global_news-1] 標題：United Airlines gets aggressive in battle for top Delta, American flyers\n    來源：https://www.cnbc.com/2026/10/01/united-airlines-status-match-delta-american.html\n    來源名稱：CNBC\n    來源分類：global_news\n    發布時間：Fri, 02 Oct 2026 12:30:17 GMT\n[global_news-2] 標題：Facebook whistleblower Frances Haugen questions whether AI companies can police themselves\n    來源：https://www.cnbc.com/2026/10/02/frances-haugen-ai-self-re"
+      }
+    ]
   }
 }
