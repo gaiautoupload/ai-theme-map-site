@@ -1,36 +1,127 @@
 {
-  "date": "20261225",
-  "update_time": "2026-12-25 19:24:27",
+  "date": "20261228",
+  "update_time": "2026-12-28 19:24:22",
   "cohort_themes": [
     {
-      "theme_name": "AI伺服器/代工",
-      "total_net_buy": 2137,
-      "count": 1,
+      "theme_name": "散熱/機殼",
+      "total_net_buy": 5979,
+      "count": 3,
       "stocks": [
         {
-          "symbol": "3105",
-          "name": "穩懋",
-          "foreign_net": 2059,
-          "trust_net": 50,
-          "total_net": 2137,
-          "foreign_ratio": 4.857,
-          "trust_ratio": 0.118
+          "symbol": "8926",
+          "name": "台汽電",
+          "foreign_net": 510,
+          "trust_net": 3405,
+          "total_net": 3930,
+          "foreign_ratio": 0.07,
+          "trust_ratio": 0.466
+        },
+        {
+          "symbol": "2464",
+          "name": "盟立",
+          "foreign_net": 1262,
+          "trust_net": 724,
+          "total_net": 2036,
+          "foreign_ratio": 0.611,
+          "trust_ratio": 0.351
+        },
+        {
+          "symbol": "6719",
+          "name": "力智",
+          "foreign_net": 11,
+          "trust_net": 1,
+          "total_net": 13,
+          "foreign_ratio": 0.01,
+          "trust_ratio": 0.001
         }
       ]
     },
     {
-      "theme_name": "IP/IC設計",
-      "total_net_buy": 369,
+      "theme_name": "低軌衛星",
+      "total_net_buy": 5815,
       "count": 1,
       "stocks": [
         {
-          "symbol": "3529",
-          "name": "力旺",
-          "foreign_net": 172,
-          "trust_net": 140,
-          "total_net": 369,
-          "foreign_ratio": 2.303,
-          "trust_ratio": 1.875
+          "symbol": "5388",
+          "name": "中磊",
+          "foreign_net": 5610,
+          "trust_net": 117,
+          "total_net": 5815,
+          "foreign_ratio": 1.843,
+          "trust_ratio": 0.038
+        }
+      ]
+    },
+    {
+      "theme_name": "玻璃陶瓷",
+      "total_net_buy": 3166,
+      "count": 1,
+      "stocks": [
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "foreign_net": 2299,
+          "trust_net": 709,
+          "total_net": 3166,
+          "foreign_ratio": 0.079,
+          "trust_ratio": 0.024
+        }
+      ]
+    },
+    {
+      "theme_name": "記憶體",
+      "total_net_buy": 2883,
+      "count": 1,
+      "stocks": [
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "foreign_net": 1683,
+          "trust_net": 26,
+          "total_net": 2883,
+          "foreign_ratio": 0.037,
+          "trust_ratio": 0.001
+        }
+      ]
+    },
+    {
+      "theme_name": "鋼鐵",
+      "total_net_buy": 1532,
+      "count": 1,
+      "stocks": [
+        {
+          "symbol": "2006",
+          "name": "東和鋼鐵",
+          "foreign_net": 1166,
+          "trust_net": 330,
+          "total_net": 1532,
+          "foreign_ratio": 0.16,
+          "trust_ratio": 0.045
+        }
+      ]
+    },
+    {
+      "theme_name": "被動元件",
+      "total_net_buy": 398,
+      "count": 2,
+      "stocks": [
+        {
+          "symbol": "1477",
+          "name": "聚陽",
+          "foreign_net": 206,
+          "trust_net": 99,
+          "total_net": 371,
+          "foreign_ratio": 0.084,
+          "trust_ratio": 0.04
+        },
+        {
+          "symbol": "2428",
+          "name": "興勤",
+          "foreign_net": 24,
+          "trust_net": 1,
+          "total_net": 27,
+          "foreign_ratio": 0.019,
+          "trust_ratio": 0.001
         }
       ]
     }
@@ -38,347 +129,446 @@
   "surge_themes": [
     {
       "theme_name": "AI伺服器/代工",
-      "total_net_buy": 2173,
-      "count": 4,
+      "total_net_buy": 6525,
+      "count": 12,
       "stocks": [
         {
-          "symbol": "6245",
-          "name": "立端",
-          "foreign_net": 1431,
+          "symbol": "4938",
+          "name": "和碩",
+          "foreign_net": -1451,
+          "trust_net": 5107,
+          "total_net": 3940,
+          "foreign_ratio": -0.054,
+          "trust_ratio": 0.19
+        },
+        {
+          "symbol": "2376",
+          "name": "技嘉",
+          "foreign_net": -3796,
+          "trust_net": 6916,
+          "total_net": 3071,
+          "foreign_ratio": -0.567,
+          "trust_ratio": 1.032
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "foreign_net": 1107,
+          "trust_net": -64,
+          "total_net": 1125,
+          "foreign_ratio": 0.032,
+          "trust_ratio": -0.002
+        },
+        {
+          "symbol": "2356",
+          "name": "英業達",
+          "foreign_net": -6757,
+          "trust_net": 7691,
+          "total_net": 1112,
+          "foreign_ratio": -0.188,
+          "trust_ratio": 0.214
+        },
+        {
+          "symbol": "2455",
+          "name": "全新",
+          "foreign_net": 1543,
+          "trust_net": -916,
+          "total_net": 840,
+          "foreign_ratio": 0.834,
+          "trust_ratio": -0.495
+        },
+        {
+          "symbol": "2367",
+          "name": "燿華",
+          "foreign_net": 678,
           "trust_net": 0,
-          "total_net": 1444,
-          "foreign_ratio": 9.761,
+          "total_net": 709,
+          "foreign_ratio": 0.096,
           "trust_ratio": 0.0
         },
         {
-          "symbol": "5009",
-          "name": "榮剛",
-          "foreign_net": 447,
-          "trust_net": 0,
-          "total_net": 409,
-          "foreign_ratio": 0.742,
-          "trust_ratio": 0.0
+          "symbol": "6277",
+          "name": "宏正",
+          "foreign_net": 153,
+          "trust_net": 110,
+          "total_net": 263,
+          "foreign_ratio": 0.128,
+          "trust_ratio": 0.092
         },
         {
-          "symbol": "8111",
-          "name": "立碁",
-          "foreign_net": 181,
-          "trust_net": 0,
-          "total_net": 174,
-          "foreign_ratio": 1.659,
-          "trust_ratio": 0.0
+          "symbol": "6548",
+          "name": "長科*",
+          "foreign_net": 1874,
+          "trust_net": -2106,
+          "total_net": -256,
+          "foreign_ratio": 1.972,
+          "trust_ratio": -2.216
         },
         {
-          "symbol": "6122",
-          "name": "擎邦",
-          "foreign_net": 141,
-          "trust_net": 0,
-          "total_net": 146,
-          "foreign_ratio": 1.806,
-          "trust_ratio": 0.0
+          "symbol": "3023",
+          "name": "信邦",
+          "foreign_net": 820,
+          "trust_net": -1414,
+          "total_net": -598,
+          "foreign_ratio": 0.342,
+          "trust_ratio": -0.589
+        },
+        {
+          "symbol": "3231",
+          "name": "緯創",
+          "foreign_net": 3600,
+          "trust_net": -2253,
+          "total_net": -794,
+          "foreign_ratio": 0.113,
+          "trust_ratio": -0.071
+        },
+        {
+          "symbol": "2324",
+          "name": "仁寶",
+          "foreign_net": -1153,
+          "trust_net": 169,
+          "total_net": -794,
+          "foreign_ratio": -0.026,
+          "trust_ratio": 0.004
+        },
+        {
+          "symbol": "4915",
+          "name": "致伸",
+          "foreign_net": 7211,
+          "trust_net": -9309,
+          "total_net": -2093,
+          "foreign_ratio": 1.528,
+          "trust_ratio": -1.973
         }
       ]
     },
     {
-      "theme_name": "金融",
-      "total_net_buy": 1297,
-      "count": 1,
+      "theme_name": "玻璃陶瓷",
+      "total_net_buy": 6332,
+      "count": 2,
       "stocks": [
         {
-          "symbol": "5490",
-          "name": "同亨",
-          "foreign_net": 1307,
-          "trust_net": 0,
-          "total_net": 1297,
-          "foreign_ratio": 13.593,
-          "trust_ratio": 0.0
+          "symbol": "1802",
+          "name": "台玻",
+          "foreign_net": 2299,
+          "trust_net": 709,
+          "total_net": 3166,
+          "foreign_ratio": 0.079,
+          "trust_ratio": 0.024
+        },
+        {
+          "symbol": "1802",
+          "name": "台玻",
+          "foreign_net": 2299,
+          "trust_net": 709,
+          "total_net": 3166,
+          "foreign_ratio": 0.079,
+          "trust_ratio": 0.024
         }
       ]
     },
     {
-      "theme_name": "光電/光通訊",
-      "total_net_buy": 316,
-      "count": 1,
+      "theme_name": "電腦及週邊",
+      "total_net_buy": 4102,
+      "count": 2,
       "stocks": [
         {
-          "symbol": "3441",
-          "name": "聯一光",
-          "foreign_net": 316,
+          "symbol": "2353",
+          "name": "宏碁",
+          "foreign_net": -1826,
+          "trust_net": 5491,
+          "total_net": 3815,
+          "foreign_ratio": -0.06,
+          "trust_ratio": 0.18
+        },
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "foreign_net": -468,
+          "trust_net": 715,
+          "total_net": 287,
+          "foreign_ratio": -0.063,
+          "trust_ratio": 0.096
+        }
+      ]
+    },
+    {
+      "theme_name": "光電",
+      "total_net_buy": 3509,
+      "count": 3,
+      "stocks": [
+        {
+          "symbol": "2409",
+          "name": "友達",
+          "foreign_net": 3496,
+          "trust_net": -214,
+          "total_net": 3276,
+          "foreign_ratio": 0.046,
+          "trust_ratio": -0.003
+        },
+        {
+          "symbol": "3051",
+          "name": "力特",
+          "foreign_net": 675,
           "trust_net": 0,
-          "total_net": 316,
-          "foreign_ratio": 7.892,
+          "total_net": 670,
+          "foreign_ratio": 0.404,
           "trust_ratio": 0.0
+        },
+        {
+          "symbol": "6278",
+          "name": "台表科",
+          "foreign_net": 2452,
+          "trust_net": -2965,
+          "total_net": -437,
+          "foreign_ratio": 0.839,
+          "trust_ratio": -1.014
+        }
+      ]
+    },
+    {
+      "theme_name": "記憶體",
+      "total_net_buy": 3102,
+      "count": 2,
+      "stocks": [
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "foreign_net": 1683,
+          "trust_net": 26,
+          "total_net": 2883,
+          "foreign_ratio": 0.037,
+          "trust_ratio": 0.001
+        },
+        {
+          "symbol": "3264",
+          "name": "欣銓",
+          "foreign_net": 3522,
+          "trust_net": -3350,
+          "total_net": 219,
+          "foreign_ratio": 7.185,
+          "trust_ratio": -6.834
         }
       ]
     },
     {
       "theme_name": "PCB",
-      "total_net_buy": 311,
-      "count": 2,
+      "total_net_buy": 2759,
+      "count": 4,
       "stocks": [
         {
-          "symbol": "5340",
-          "name": "建榮",
-          "foreign_net": 208,
+          "symbol": "2316",
+          "name": "楠梓電",
+          "foreign_net": -405,
+          "trust_net": 1850,
+          "total_net": 1428,
+          "foreign_ratio": -0.222,
+          "trust_ratio": 1.012
+        },
+        {
+          "symbol": "3605",
+          "name": "宏致",
+          "foreign_net": 1046,
           "trust_net": 0,
-          "total_net": 210,
-          "foreign_ratio": 1.067,
+          "total_net": 676,
+          "foreign_ratio": 0.599,
           "trust_ratio": 0.0
         },
         {
-          "symbol": "6510",
-          "name": "精測",
-          "foreign_net": 627,
-          "trust_net": -544,
-          "total_net": 101,
-          "foreign_ratio": 19.067,
-          "trust_ratio": -16.543
-        }
-      ]
-    },
-    {
-      "theme_name": "半導體封測",
-      "total_net_buy": 151,
-      "count": 1,
-      "stocks": [
+          "symbol": "3044",
+          "name": "健鼎",
+          "foreign_net": 1209,
+          "trust_net": -755,
+          "total_net": 503,
+          "foreign_ratio": 0.23,
+          "trust_ratio": -0.144
+        },
         {
-          "symbol": "6179",
-          "name": "亞通",
-          "foreign_net": 155,
-          "trust_net": 0,
-          "total_net": 151,
-          "foreign_ratio": 0.874,
-          "trust_ratio": 0.0
-        }
-      ]
-    },
-    {
-      "theme_name": "生技醫療",
-      "total_net_buy": 143,
-      "count": 1,
-      "stocks": [
-        {
-          "symbol": "4744",
-          "name": "皇將",
-          "foreign_net": 143,
-          "trust_net": 0,
-          "total_net": 143,
-          "foreign_ratio": 2.511,
-          "trust_ratio": 0.0
+          "symbol": "6191",
+          "name": "精成科",
+          "foreign_net": 1122,
+          "trust_net": -991,
+          "total_net": 152,
+          "foreign_ratio": 0.225,
+          "trust_ratio": -0.198
         }
       ]
     }
   ],
   "foreign_ratio_themes": [
     {
-      "theme_name": "AI伺服器/代工",
-      "total_net_buy": 24.134,
-      "count": 7,
-      "stocks": [
-        {
-          "symbol": "6245",
-          "name": "立端",
-          "foreign_net": 1431,
-          "trust_net": 0,
-          "total_net": 1444,
-          "foreign_ratio": 9.761,
-          "trust_ratio": 0.0
-        },
-        {
-          "symbol": "3105",
-          "name": "穩懋",
-          "foreign_net": 2059,
-          "trust_net": 50,
-          "total_net": 2137,
-          "foreign_ratio": 4.857,
-          "trust_ratio": 0.118
-        },
-        {
-          "symbol": "6727",
-          "name": "亞泰金屬",
-          "foreign_net": 85,
-          "trust_net": -165,
-          "total_net": -80,
-          "foreign_ratio": 3.162,
-          "trust_ratio": -6.137
-        },
-        {
-          "symbol": "6122",
-          "name": "擎邦",
-          "foreign_net": 141,
-          "trust_net": 0,
-          "total_net": 146,
-          "foreign_ratio": 1.806,
-          "trust_ratio": 0.0
-        },
-        {
-          "symbol": "8111",
-          "name": "立碁",
-          "foreign_net": 181,
-          "trust_net": 0,
-          "total_net": 174,
-          "foreign_ratio": 1.659,
-          "trust_ratio": 0.0
-        },
-        {
-          "symbol": "3609",
-          "name": "三一東林",
-          "foreign_net": 58,
-          "trust_net": 0,
-          "total_net": 58,
-          "foreign_ratio": 1.51,
-          "trust_ratio": 0.0
-        },
-        {
-          "symbol": "3219",
-          "name": "倚強科",
-          "foreign_net": 99,
-          "trust_net": 0,
-          "total_net": 99,
-          "foreign_ratio": 1.379,
-          "trust_ratio": 0.0
-        }
-      ]
-    },
-    {
-      "theme_name": "PCB",
-      "total_net_buy": 22.612,
-      "count": 4,
-      "stocks": [
-        {
-          "symbol": "6510",
-          "name": "精測",
-          "foreign_net": 627,
-          "trust_net": -544,
-          "total_net": 101,
-          "foreign_ratio": 19.067,
-          "trust_ratio": -16.543
-        },
-        {
-          "symbol": "4939",
-          "name": "亞電",
-          "foreign_net": 128,
-          "trust_net": 0,
-          "total_net": 126,
-          "foreign_ratio": 1.303,
-          "trust_ratio": 0.0
-        },
-        {
-          "symbol": "3498",
-          "name": "陽程",
-          "foreign_net": 72,
-          "trust_net": 0,
-          "total_net": 48,
-          "foreign_ratio": 1.175,
-          "trust_ratio": 0.0
-        },
-        {
-          "symbol": "5340",
-          "name": "建榮",
-          "foreign_net": 208,
-          "trust_net": 0,
-          "total_net": 210,
-          "foreign_ratio": 1.067,
-          "trust_ratio": 0.0
-        }
-      ]
-    },
-    {
-      "theme_name": "被動元件",
-      "total_net_buy": 21.476,
-      "count": 3,
-      "stocks": [
-        {
-          "symbol": "1815",
-          "name": "富喬",
-          "foreign_net": 6188,
-          "trust_net": -12429,
-          "total_net": -6275,
-          "foreign_ratio": 10.568,
-          "trust_ratio": -21.227
-        },
-        {
-          "symbol": "6199",
-          "name": "天品",
-          "foreign_net": 602,
-          "trust_net": 0,
-          "total_net": 602,
-          "foreign_ratio": 9.747,
-          "trust_ratio": 0.0
-        },
-        {
-          "symbol": "5353",
-          "name": "台林",
-          "foreign_net": 88,
-          "trust_net": 0,
-          "total_net": 83,
-          "foreign_ratio": 1.161,
-          "trust_ratio": 0.0
-        }
-      ]
-    },
-    {
       "theme_name": "金融",
-      "total_net_buy": 19.76,
+      "total_net_buy": 33.284,
       "count": 2,
       "stocks": [
         {
           "symbol": "5490",
           "name": "同亨",
-          "foreign_net": 1307,
+          "foreign_net": 1976,
           "trust_net": 0,
-          "total_net": 1297,
-          "foreign_ratio": 13.593,
+          "total_net": 1979,
+          "foreign_ratio": 20.551,
           "trust_ratio": 0.0
         },
         {
           "symbol": "6690",
           "name": "安碁資訊",
-          "foreign_net": 185,
+          "foreign_net": 382,
           "trust_net": 0,
-          "total_net": 253,
-          "foreign_ratio": 6.167,
+          "total_net": 323,
+          "foreign_ratio": 12.733,
           "trust_ratio": 0.0
         }
       ]
     },
     {
       "theme_name": "散熱/機殼",
-      "total_net_buy": 8.228,
+      "total_net_buy": 27.881,
       "count": 2,
       "stocks": [
         {
           "symbol": "3379",
           "name": "彬台",
-          "foreign_net": 222,
+          "foreign_net": 705,
           "trust_net": 0,
-          "total_net": 222,
-          "foreign_ratio": 5.836,
+          "total_net": 705,
+          "foreign_ratio": 18.532,
           "trust_ratio": 0.0
         },
         {
-          "symbol": "4561",
-          "name": "健椿",
-          "foreign_net": 140,
+          "symbol": "6150",
+          "name": "撼訊",
+          "foreign_net": 452,
           "trust_net": 0,
-          "total_net": 142,
-          "foreign_ratio": 2.392,
+          "total_net": 451,
+          "foreign_ratio": 9.349,
           "trust_ratio": 0.0
         }
       ]
     },
     {
+      "theme_name": "AI伺服器/代工",
+      "total_net_buy": 23.869,
+      "count": 5,
+      "stocks": [
+        {
+          "symbol": "6727",
+          "name": "亞泰金屬",
+          "foreign_net": 339,
+          "trust_net": 0,
+          "total_net": 339,
+          "foreign_ratio": 12.61,
+          "trust_ratio": 0.0
+        },
+        {
+          "symbol": "6148",
+          "name": "驊宏資",
+          "foreign_net": 197,
+          "trust_net": 0,
+          "total_net": 198,
+          "foreign_ratio": 4.227,
+          "trust_ratio": 0.0
+        },
+        {
+          "symbol": "8071",
+          "name": "能率網通",
+          "foreign_net": 161,
+          "trust_net": 0,
+          "total_net": 161,
+          "foreign_ratio": 2.68,
+          "trust_ratio": 0.0
+        },
+        {
+          "symbol": "8088",
+          "name": "品安",
+          "foreign_net": 145,
+          "trust_net": 0,
+          "total_net": 145,
+          "foreign_ratio": 2.38,
+          "trust_ratio": 0.0
+        },
+        {
+          "symbol": "6548",
+          "name": "長科*",
+          "foreign_net": 1874,
+          "trust_net": -2106,
+          "total_net": -256,
+          "foreign_ratio": 1.972,
+          "trust_ratio": -2.216
+        }
+      ]
+    },
+    {
+      "theme_name": "PCB",
+      "total_net_buy": 18.341,
+      "count": 2,
+      "stocks": [
+        {
+          "symbol": "5212",
+          "name": "凌網",
+          "foreign_net": 354,
+          "trust_net": 0,
+          "total_net": 357,
+          "foreign_ratio": 10.221,
+          "trust_ratio": 0.0
+        },
+        {
+          "symbol": "6510",
+          "name": "精測",
+          "foreign_net": 267,
+          "trust_net": -24,
+          "total_net": 249,
+          "foreign_ratio": 8.12,
+          "trust_ratio": -0.73
+        }
+      ]
+    },
+    {
+      "theme_name": "矽光子/光通訊",
+      "total_net_buy": 15.212,
+      "count": 3,
+      "stocks": [
+        {
+          "symbol": "4979",
+          "name": "華星光",
+          "foreign_net": 925,
+          "trust_net": -200,
+          "total_net": 724,
+          "foreign_ratio": 6.498,
+          "trust_ratio": -1.405
+        },
+        {
+          "symbol": "3081",
+          "name": "聯亞",
+          "foreign_net": 542,
+          "trust_net": -126,
+          "total_net": 445,
+          "foreign_ratio": 5.858,
+          "trust_ratio": -1.362
+        },
+        {
+          "symbol": "3163",
+          "name": "波若威",
+          "foreign_net": 230,
+          "trust_net": -274,
+          "total_net": -27,
+          "foreign_ratio": 2.856,
+          "trust_ratio": -3.402
+        }
+      ]
+    },
+    {
       "theme_name": "光電/光通訊",
-      "total_net_buy": 7.892,
+      "total_net_buy": 12.962,
       "count": 1,
       "stocks": [
         {
           "symbol": "3441",
           "name": "聯一光",
-          "foreign_net": 316,
+          "foreign_net": 519,
           "trust_net": 0,
-          "total_net": 316,
-          "foreign_ratio": 7.892,
+          "total_net": 532,
+          "foreign_ratio": 12.962,
           "trust_ratio": 0.0
         }
       ]
@@ -387,293 +577,509 @@
   "trust_ratio_themes": [
     {
       "theme_name": "AI伺服器/代工",
-      "total_net_buy": 9.824,
-      "count": 4,
+      "total_net_buy": 7.066,
+      "count": 11,
       "stocks": [
         {
           "symbol": "3260",
           "name": "威剛",
-          "foreign_net": -1116,
-          "trust_net": 2936,
-          "total_net": 1404,
-          "foreign_ratio": -3.388,
-          "trust_ratio": 8.913
-        },
-        {
-          "symbol": "3152",
-          "name": "璟德",
-          "foreign_net": -27,
-          "trust_net": 49,
-          "total_net": 2,
-          "foreign_ratio": -0.391,
-          "trust_ratio": 0.71
+          "foreign_net": -162,
+          "trust_net": 587,
+          "total_net": 273,
+          "foreign_ratio": -0.492,
+          "trust_ratio": 1.782
         },
         {
           "symbol": "3105",
           "name": "穩懋",
-          "foreign_net": 2059,
-          "trust_net": 50,
-          "total_net": 2137,
-          "foreign_ratio": 4.857,
-          "trust_ratio": 0.118
+          "foreign_net": -1383,
+          "trust_net": 492,
+          "total_net": -878,
+          "foreign_ratio": -3.262,
+          "trust_ratio": 1.161
         },
         {
-          "symbol": "5289",
-          "name": "宜鼎",
-          "foreign_net": -408,
-          "trust_net": 8,
-          "total_net": -413,
-          "foreign_ratio": -4.234,
-          "trust_ratio": 0.083
+          "symbol": "3702",
+          "name": "大聯大",
+          "foreign_net": -13829,
+          "trust_net": 17812,
+          "total_net": 2417,
+          "foreign_ratio": -0.821,
+          "trust_ratio": 1.058
+        },
+        {
+          "symbol": "2376",
+          "name": "技嘉",
+          "foreign_net": -3796,
+          "trust_net": 6916,
+          "total_net": 3071,
+          "foreign_ratio": -0.567,
+          "trust_ratio": 1.032
+        },
+        {
+          "symbol": "3152",
+          "name": "璟德",
+          "foreign_net": -24,
+          "trust_net": 55,
+          "total_net": 30,
+          "foreign_ratio": -0.348,
+          "trust_ratio": 0.797
+        },
+        {
+          "symbol": "6669",
+          "name": "緯穎",
+          "foreign_net": -453,
+          "trust_net": 447,
+          "total_net": -257,
+          "foreign_ratio": -0.244,
+          "trust_ratio": 0.241
+        },
+        {
+          "symbol": "2301",
+          "name": "光寶科",
+          "foreign_net": -5679,
+          "trust_net": 5258,
+          "total_net": -715,
+          "foreign_ratio": -0.245,
+          "trust_ratio": 0.227
+        },
+        {
+          "symbol": "2356",
+          "name": "英業達",
+          "foreign_net": -6757,
+          "trust_net": 7691,
+          "total_net": 1112,
+          "foreign_ratio": -0.188,
+          "trust_ratio": 0.214
+        },
+        {
+          "symbol": "3010",
+          "name": "華立",
+          "foreign_net": -630,
+          "trust_net": 514,
+          "total_net": -116,
+          "foreign_ratio": -0.243,
+          "trust_ratio": 0.198
+        },
+        {
+          "symbol": "4938",
+          "name": "和碩",
+          "foreign_net": -1451,
+          "trust_net": 5107,
+          "total_net": 3940,
+          "foreign_ratio": -0.054,
+          "trust_ratio": 0.19
+        },
+        {
+          "symbol": "5009",
+          "name": "榮剛",
+          "foreign_net": 78,
+          "trust_net": 100,
+          "total_net": 238,
+          "foreign_ratio": 0.129,
+          "trust_ratio": 0.166
         }
       ]
     },
     {
-      "theme_name": "生技醫療",
-      "total_net_buy": 2.014,
-      "count": 1,
+      "theme_name": "矽晶圓",
+      "total_net_buy": 6.125,
+      "count": 2,
       "stocks": [
         {
-          "symbol": "4174",
-          "name": "浩鼎",
-          "foreign_net": -386,
-          "trust_net": 265,
-          "total_net": -94,
-          "foreign_ratio": -2.934,
-          "trust_ratio": 2.014
-        }
-      ]
-    },
-    {
-      "theme_name": "IP/IC設計",
-      "total_net_buy": 1.875,
-      "count": 1,
-      "stocks": [
+          "symbol": "6488",
+          "name": "環球晶",
+          "foreign_net": -1707,
+          "trust_net": 2498,
+          "total_net": 750,
+          "foreign_ratio": -3.57,
+          "trust_ratio": 5.225
+        },
         {
-          "symbol": "3529",
-          "name": "力旺",
-          "foreign_net": 172,
-          "trust_net": 140,
-          "total_net": 369,
-          "foreign_ratio": 2.303,
-          "trust_ratio": 1.875
-        }
-      ]
-    },
-    {
-      "theme_name": "矽光子/光通訊",
-      "total_net_buy": 1.289,
-      "count": 1,
-      "stocks": [
-        {
-          "symbol": "6147",
-          "name": "頎邦",
-          "foreign_net": -1065,
-          "trust_net": 960,
-          "total_net": -68,
-          "foreign_ratio": -1.43,
-          "trust_ratio": 1.289
-        }
-      ]
-    },
-    {
-      "theme_name": "低軌衛星",
-      "total_net_buy": 0.48,
-      "count": 1,
-      "stocks": [
-        {
-          "symbol": "3491",
-          "name": "昇達科",
-          "foreign_net": -56,
-          "trust_net": 33,
-          "total_net": -33,
-          "foreign_ratio": -0.814,
-          "trust_ratio": 0.48
+          "symbol": "5483",
+          "name": "中美晶",
+          "foreign_net": -470,
+          "trust_net": 577,
+          "total_net": 141,
+          "foreign_ratio": -0.733,
+          "trust_ratio": 0.9
         }
       ]
     },
     {
       "theme_name": "IC設計",
-      "total_net_buy": 0.38,
+      "total_net_buy": 5.966,
       "count": 1,
       "stocks": [
         {
-          "symbol": "4966",
-          "name": "譜瑞-KY",
-          "foreign_net": -77,
+          "symbol": "8299",
+          "name": "群聯",
+          "foreign_net": -425,
+          "trust_net": 1319,
+          "total_net": 797,
+          "foreign_ratio": -1.922,
+          "trust_ratio": 5.966
+        }
+      ]
+    },
+    {
+      "theme_name": "IP/IC設計",
+      "total_net_buy": 4.204,
+      "count": 1,
+      "stocks": [
+        {
+          "symbol": "3529",
+          "name": "力旺",
+          "foreign_net": -244,
+          "trust_net": 314,
+          "total_net": 37,
+          "foreign_ratio": -3.267,
+          "trust_ratio": 4.204
+        }
+      ]
+    },
+    {
+      "theme_name": "晶圓代工",
+      "total_net_buy": 2.402,
+      "count": 1,
+      "stocks": [
+        {
+          "symbol": "5347",
+          "name": "世界",
+          "foreign_net": -3473,
+          "trust_net": 4485,
+          "total_net": 1077,
+          "foreign_ratio": -1.86,
+          "trust_ratio": 2.402
+        }
+      ]
+    },
+    {
+      "theme_name": "被動元件",
+      "total_net_buy": 2.205,
+      "count": 3,
+      "stocks": [
+        {
+          "symbol": "3036",
+          "name": "文曄",
+          "foreign_net": -6160,
+          "trust_net": 15663,
+          "total_net": 8019,
+          "foreign_ratio": -0.485,
+          "trust_ratio": 1.234
+        },
+        {
+          "symbol": "6788",
+          "name": "華景電",
+          "foreign_net": -9,
           "trust_net": 30,
-          "total_net": -44,
-          "foreign_ratio": -0.975,
-          "trust_ratio": 0.38
+          "total_net": 22,
+          "foreign_ratio": -0.232,
+          "trust_ratio": 0.774
+        },
+        {
+          "symbol": "1229",
+          "name": "聯華",
+          "foreign_net": -1779,
+          "trust_net": 3532,
+          "total_net": 1622,
+          "foreign_ratio": -0.099,
+          "trust_ratio": 0.197
         }
       ]
     }
   ],
   "cohort_buys": [
     {
-      "date": "20261225",
-      "symbol": "3105",
-      "name": "穩懋",
-      "foreign_net": 2059,
-      "trust_net": 50,
-      "dealer_net": 28,
-      "total_net": 2137,
+      "date": "20261228",
+      "symbol": "5388",
+      "name": "中磊",
+      "foreign_net": 5610,
+      "trust_net": 117,
+      "dealer_net": 88,
+      "total_net": 5815,
       "themes": [
-        "AI伺服器/代工"
+        "低軌衛星"
       ],
-      "foreign_ratio": 4.857,
-      "trust_ratio": 0.118
+      "foreign_ratio": 1.843,
+      "trust_ratio": 0.038
     },
     {
-      "date": "20261225",
-      "symbol": "3529",
-      "name": "力旺",
-      "foreign_net": 172,
-      "trust_net": 140,
-      "dealer_net": 58,
-      "total_net": 369,
+      "date": "20261228",
+      "symbol": "8926",
+      "name": "台汽電",
+      "foreign_net": 510,
+      "trust_net": 3405,
+      "dealer_net": 15,
+      "total_net": 3930,
       "themes": [
-        "IP/IC設計"
+        "散熱/機殼"
       ],
-      "foreign_ratio": 2.303,
-      "trust_ratio": 1.875
+      "foreign_ratio": 0.07,
+      "trust_ratio": 0.466
     },
     {
-      "date": "20261225",
-      "symbol": "4749",
-      "name": "新應材",
-      "foreign_net": 90,
-      "trust_net": 35,
-      "dealer_net": 8,
-      "total_net": 133,
+      "date": "20261228",
+      "symbol": "1802",
+      "name": "台玻",
+      "foreign_net": 2299,
+      "trust_net": 709,
+      "dealer_net": 158,
+      "total_net": 3166,
+      "themes": [
+        "玻璃陶瓷"
+      ],
+      "foreign_ratio": 0.079,
+      "trust_ratio": 0.024
+    },
+    {
+      "date": "20261228",
+      "symbol": "2344",
+      "name": "華邦電",
+      "foreign_net": 1683,
+      "trust_net": 26,
+      "dealer_net": 1174,
+      "total_net": 2883,
+      "themes": [
+        "記憶體"
+      ],
+      "foreign_ratio": 0.037,
+      "trust_ratio": 0.001
+    },
+    {
+      "date": "20261228",
+      "symbol": "2464",
+      "name": "盟立",
+      "foreign_net": 1262,
+      "trust_net": 724,
+      "dealer_net": 50,
+      "total_net": 2036,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": 0.611,
+      "trust_ratio": 0.351
+    },
+    {
+      "date": "20261228",
+      "symbol": "2006",
+      "name": "東和鋼鐵",
+      "foreign_net": 1166,
+      "trust_net": 330,
+      "dealer_net": 36,
+      "total_net": 1532,
+      "themes": [
+        "鋼鐵"
+      ],
+      "foreign_ratio": 0.16,
+      "trust_ratio": 0.045
+    },
+    {
+      "date": "20261228",
+      "symbol": "6263",
+      "name": "普萊德",
+      "foreign_net": 635,
+      "trust_net": 47,
+      "dealer_net": 5,
+      "total_net": 687,
       "themes": [
         "其他類股"
       ],
-      "foreign_ratio": 0.95,
-      "trust_ratio": 0.369
+      "foreign_ratio": 10.16,
+      "trust_ratio": 0.752
+    },
+    {
+      "date": "20261228",
+      "symbol": "1477",
+      "name": "聚陽",
+      "foreign_net": 206,
+      "trust_net": 99,
+      "dealer_net": 67,
+      "total_net": 371,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": 0.084,
+      "trust_ratio": 0.04
+    },
+    {
+      "date": "20261228",
+      "symbol": "6183",
+      "name": "關貿",
+      "foreign_net": 242,
+      "trust_net": 1,
+      "dealer_net": 3,
+      "total_net": 246,
+      "themes": [
+        "資訊服務"
+      ],
+      "foreign_ratio": 0.161,
+      "trust_ratio": 0.001
+    },
+    {
+      "date": "20261228",
+      "symbol": "6223",
+      "name": "旺矽",
+      "foreign_net": 84,
+      "trust_net": 156,
+      "dealer_net": 2,
+      "total_net": 243,
+      "themes": [
+        "半導體封測"
+      ],
+      "foreign_ratio": 0.857,
+      "trust_ratio": 1.592
+    },
+    {
+      "date": "20261228",
+      "symbol": "5009",
+      "name": "榮剛",
+      "foreign_net": 78,
+      "trust_net": 100,
+      "dealer_net": 60,
+      "total_net": 238,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.129,
+      "trust_ratio": 0.166
+    },
+    {
+      "date": "20261228",
+      "symbol": "6426",
+      "name": "統新",
+      "foreign_net": 132,
+      "trust_net": 6,
+      "dealer_net": 5,
+      "total_net": 142,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.343,
+      "trust_ratio": 0.016
+    },
+    {
+      "date": "20261228",
+      "symbol": "2439",
+      "name": "美律",
+      "foreign_net": 81,
+      "trust_net": 23,
+      "dealer_net": 2,
+      "total_net": 106,
+      "themes": [
+        "通信網路"
+      ],
+      "foreign_ratio": 0.032,
+      "trust_ratio": 0.009
+    },
+    {
+      "date": "20261228",
+      "symbol": "3402",
+      "name": "漢科",
+      "foreign_net": 28,
+      "trust_net": 5,
+      "dealer_net": 1,
+      "total_net": 33,
+      "themes": [
+        "電子科技"
+      ],
+      "foreign_ratio": 0.383,
+      "trust_ratio": 0.068
+    },
+    {
+      "date": "20261228",
+      "symbol": "2428",
+      "name": "興勤",
+      "foreign_net": 24,
+      "trust_net": 1,
+      "dealer_net": 2,
+      "total_net": 27,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": 0.019,
+      "trust_ratio": 0.001
+    },
+    {
+      "date": "20261228",
+      "symbol": "6719",
+      "name": "力智",
+      "foreign_net": 11,
+      "trust_net": 1,
+      "dealer_net": 1,
+      "total_net": 13,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": 0.01,
+      "trust_ratio": 0.001
     }
   ],
   "top_foreign_buys": [
     {
-      "date": "20261225",
-      "symbol": "1815",
-      "name": "富喬",
-      "foreign_net": 6188,
-      "trust_net": -12429,
-      "dealer_net": -35,
-      "total_net": -6275,
-      "themes": [
-        "被動元件"
-      ],
-      "foreign_ratio": 10.568,
-      "trust_ratio": -21.227
-    },
-    {
-      "date": "20261225",
-      "symbol": "00937B",
-      "name": "群益ESG投等債20+",
-      "foreign_net": 3323,
-      "trust_net": 0,
-      "dealer_net": -609,
-      "total_net": 2714,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00981B",
-      "name": "第一金優選非投債",
-      "foreign_net": 2589,
-      "trust_net": 0,
-      "dealer_net": 674,
-      "total_net": 3263,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00948B",
-      "name": "中信優息投資級債",
-      "foreign_net": 2274,
-      "trust_net": 0,
-      "dealer_net": -1791,
-      "total_net": 483,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3105",
-      "name": "穩懋",
-      "foreign_net": 2059,
-      "trust_net": 50,
-      "dealer_net": 28,
-      "total_net": 2137,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 4.857,
-      "trust_ratio": 0.118
-    },
-    {
-      "date": "20261225",
-      "symbol": "6245",
-      "name": "立端",
-      "foreign_net": 1431,
-      "trust_net": 0,
-      "dealer_net": 13,
-      "total_net": 1444,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 9.761,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00720B",
-      "name": "元大投資級公司債",
-      "foreign_net": 1412,
-      "trust_net": 0,
-      "dealer_net": 479,
-      "total_net": 1891,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "5490",
-      "name": "同亨",
-      "foreign_net": 1307,
-      "trust_net": 0,
-      "dealer_net": -10,
-      "total_net": 1297,
+      "date": "20261228",
+      "symbol": "2891",
+      "name": "中信金",
+      "foreign_net": 75843,
+      "trust_net": -97135,
+      "dealer_net": 273,
+      "total_net": -21019,
       "themes": [
         "金融"
       ],
-      "foreign_ratio": 13.593,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.385,
+      "trust_ratio": -0.494
     },
     {
-      "date": "20261225",
-      "symbol": "00772B",
-      "name": "中信高評級公司債",
-      "foreign_net": 1013,
+      "date": "20261228",
+      "symbol": "2880",
+      "name": "華南金",
+      "foreign_net": 17294,
+      "trust_net": -24306,
+      "dealer_net": -220,
+      "total_net": -7232,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": 0.124,
+      "trust_ratio": -0.175
+    },
+    {
+      "date": "20261228",
+      "symbol": "2618",
+      "name": "長榮航",
+      "foreign_net": 13979,
+      "trust_net": -17598,
+      "dealer_net": 236,
+      "total_net": -3382,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": 0.259,
+      "trust_ratio": -0.326
+    },
+    {
+      "date": "20261228",
+      "symbol": "2886",
+      "name": "兆豐金",
+      "foreign_net": 10398,
+      "trust_net": -18201,
+      "dealer_net": 456,
+      "total_net": -7347,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": 0.07,
+      "trust_ratio": -0.123
+    },
+    {
+      "date": "20261228",
+      "symbol": "00712",
+      "name": "復華富時不動產",
+      "foreign_net": 10248,
       "trust_net": 0,
-      "dealer_net": -652,
-      "total_net": 361,
+      "dealer_net": 632,
+      "total_net": 10880,
       "themes": [
         "ETF/債券"
       ],
@@ -681,279 +1087,55 @@
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "3293",
-      "name": "鈊象",
-      "foreign_net": 993,
-      "trust_net": -1150,
-      "dealer_net": -4,
-      "total_net": -161,
+      "date": "20261228",
+      "symbol": "2881",
+      "name": "富邦金",
+      "foreign_net": 9946,
+      "trust_net": -12450,
+      "dealer_net": 135,
+      "total_net": -2369,
       "themes": [
-        "其他類股"
+        "金融"
       ],
-      "foreign_ratio": 3.524,
-      "trust_ratio": -4.081
+      "foreign_ratio": 0.071,
+      "trust_ratio": -0.089
     },
     {
-      "date": "20261225",
-      "symbol": "3211",
-      "name": "順達",
-      "foreign_net": 954,
-      "trust_net": -1003,
-      "dealer_net": 25,
-      "total_net": -24,
+      "date": "20261228",
+      "symbol": "4904",
+      "name": "遠傳",
+      "foreign_net": 7507,
+      "trust_net": -8628,
+      "dealer_net": 198,
+      "total_net": -923,
       "themes": [
-        "IC載板"
+        "低軌衛星"
       ],
-      "foreign_ratio": 6.178,
-      "trust_ratio": -6.495
+      "foreign_ratio": 0.208,
+      "trust_ratio": -0.239
     },
     {
-      "date": "20261225",
-      "symbol": "00950B",
-      "name": "凱基A級公司債",
-      "foreign_net": 903,
-      "trust_net": 0,
-      "dealer_net": -679,
-      "total_net": 224,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00970B",
-      "name": "台新BBB投等債20+",
-      "foreign_net": 898,
-      "trust_net": 0,
-      "dealer_net": -822,
-      "total_net": 76,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00725B",
-      "name": "國泰投資級公司債",
-      "foreign_net": 833,
-      "trust_net": 0,
-      "dealer_net": 215,
-      "total_net": 1048,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00740B",
-      "name": "富邦全球投等債",
-      "foreign_net": 762,
-      "trust_net": -394,
-      "dealer_net": 265,
-      "total_net": 633,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "8358",
-      "name": "金居",
-      "foreign_net": 669,
-      "trust_net": -111,
-      "dealer_net": 196,
-      "total_net": 755,
-      "themes": [
-        "PCB/銅箔"
-      ],
-      "foreign_ratio": 2.649,
-      "trust_ratio": -0.439
-    },
-    {
-      "date": "20261225",
-      "symbol": "6510",
-      "name": "精測",
-      "foreign_net": 627,
-      "trust_net": -544,
-      "dealer_net": 18,
-      "total_net": 101,
-      "themes": [
-        "PCB"
-      ],
-      "foreign_ratio": 19.067,
-      "trust_ratio": -16.543
-    },
-    {
-      "date": "20261225",
-      "symbol": "6199",
-      "name": "天品",
-      "foreign_net": 602,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 602,
-      "themes": [
-        "被動元件"
-      ],
-      "foreign_ratio": 9.747,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00751B",
-      "name": "元大AAA至A公司債",
-      "foreign_net": 582,
-      "trust_net": 0,
-      "dealer_net": -68,
-      "total_net": 514,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "4979",
-      "name": "華星光",
-      "foreign_net": 487,
-      "trust_net": -250,
-      "dealer_net": 10,
-      "total_net": 247,
-      "themes": [
-        "矽光子/光通訊"
-      ],
-      "foreign_ratio": 3.421,
-      "trust_ratio": -1.756
-    },
-    {
-      "date": "20261225",
-      "symbol": "5009",
-      "name": "榮剛",
-      "foreign_net": 447,
-      "trust_net": 0,
-      "dealer_net": -39,
-      "total_net": 409,
+      "date": "20261228",
+      "symbol": "4915",
+      "name": "致伸",
+      "foreign_net": 7211,
+      "trust_net": -9309,
+      "dealer_net": 5,
+      "total_net": -2093,
       "themes": [
         "AI伺服器/代工"
       ],
-      "foreign_ratio": 0.742,
-      "trust_ratio": 0.0
+      "foreign_ratio": 1.528,
+      "trust_ratio": -1.973
     },
     {
-      "date": "20261225",
-      "symbol": "8932",
-      "name": "智通*",
-      "foreign_net": 443,
+      "date": "20261228",
+      "symbol": "00981A",
+      "name": "主動統一台股增長",
+      "foreign_net": 6871,
       "trust_net": 0,
-      "dealer_net": -91,
-      "total_net": 352,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 1.238,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6187",
-      "name": "萬潤",
-      "foreign_net": 440,
-      "trust_net": -513,
-      "dealer_net": -2,
-      "total_net": -75,
-      "themes": [
-        "先進封裝"
-      ],
-      "foreign_ratio": 4.481,
-      "trust_ratio": -5.224
-    },
-    {
-      "date": "20261225",
-      "symbol": "4707",
-      "name": "磐亞",
-      "foreign_net": 368,
-      "trust_net": 0,
-      "dealer_net": -169,
-      "total_net": 199,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 0.912,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3441",
-      "name": "聯一光",
-      "foreign_net": 316,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 316,
-      "themes": [
-        "光電/光通訊"
-      ],
-      "foreign_ratio": 7.892,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "009815",
-      "name": "大華美國MAG7+",
-      "foreign_net": 312,
-      "trust_net": 0,
-      "dealer_net": 258,
-      "total_net": 570,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.585,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3081",
-      "name": "聯亞",
-      "foreign_net": 293,
-      "trust_net": -888,
-      "dealer_net": -20,
-      "total_net": -616,
-      "themes": [
-        "矽光子/光通訊"
-      ],
-      "foreign_ratio": 3.167,
-      "trust_ratio": -9.598
-    },
-    {
-      "date": "20261225",
-      "symbol": "8299",
-      "name": "群聯",
-      "foreign_net": 287,
-      "trust_net": -2,
-      "dealer_net": -64,
-      "total_net": 221,
-      "themes": [
-        "IC設計"
-      ],
-      "foreign_ratio": 1.298,
-      "trust_ratio": -0.009
-    },
-    {
-      "date": "20261225",
-      "symbol": "00722B",
-      "name": "群益投資級電信債",
-      "foreign_net": 281,
-      "trust_net": 0,
-      "dealer_net": 133,
-      "total_net": 414,
+      "dealer_net": 2886,
+      "total_net": 9757,
       "themes": [
         "ETF/債券"
       ],
@@ -961,265 +1143,125 @@
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "8415",
-      "name": "大國鋼",
-      "foreign_net": 277,
-      "trust_net": 40,
-      "dealer_net": 0,
-      "total_net": 317,
+      "date": "20261228",
+      "symbol": "5388",
+      "name": "中磊",
+      "foreign_net": 5610,
+      "trust_net": 117,
+      "dealer_net": 88,
+      "total_net": 5815,
       "themes": [
-        "其他類股"
+        "低軌衛星"
       ],
-      "foreign_ratio": 0.269,
-      "trust_ratio": 0.039
+      "foreign_ratio": 1.843,
+      "trust_ratio": 0.038
     },
     {
-      "date": "20261225",
-      "symbol": "3374",
-      "name": "精材",
-      "foreign_net": 239,
-      "trust_net": 0,
-      "dealer_net": -39,
-      "total_net": 200,
-      "themes": [
-        "IC載板"
-      ],
-      "foreign_ratio": 0.881,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3718",
-      "name": "中光電投控",
-      "foreign_net": 239,
-      "trust_net": 0,
-      "dealer_net": -14,
-      "total_net": 225,
-      "themes": [
-        "光電/光通訊"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "5457",
-      "name": "宣德",
-      "foreign_net": 234,
-      "trust_net": 0,
-      "dealer_net": -30,
-      "total_net": 203,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 1.191,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6223",
-      "name": "旺矽",
-      "foreign_net": 228,
-      "trust_net": -275,
-      "dealer_net": 18,
-      "total_net": -30,
-      "themes": [
-        "半導體封測"
-      ],
-      "foreign_ratio": 2.327,
-      "trust_ratio": -2.807
-    },
-    {
-      "date": "20261225",
-      "symbol": "3379",
-      "name": "彬台",
-      "foreign_net": 222,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 222,
+      "date": "20261228",
+      "symbol": "2377",
+      "name": "微星",
+      "foreign_net": 4853,
+      "trust_net": -6200,
+      "dealer_net": 347,
+      "total_net": -1000,
       "themes": [
         "散熱/機殼"
       ],
-      "foreign_ratio": 5.836,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.574,
+      "trust_ratio": -0.734
     },
     {
-      "date": "20261225",
-      "symbol": "5274",
-      "name": "信驊",
-      "foreign_net": 209,
-      "trust_net": -197,
-      "dealer_net": 2,
-      "total_net": 13,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 5.529,
-      "trust_ratio": -5.211
-    },
-    {
-      "date": "20261225",
-      "symbol": "5340",
-      "name": "建榮",
-      "foreign_net": 208,
-      "trust_net": 0,
-      "dealer_net": 2,
-      "total_net": 210,
-      "themes": [
-        "PCB"
-      ],
-      "foreign_ratio": 1.067,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "4743",
-      "name": "合一",
-      "foreign_net": 188,
-      "trust_net": 0,
-      "dealer_net": -216,
-      "total_net": -28,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 0.391,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00773B",
-      "name": "中信優先金融債",
-      "foreign_net": 187,
-      "trust_net": 0,
-      "dealer_net": -187,
-      "total_net": 0,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6690",
-      "name": "安碁資訊",
-      "foreign_net": 185,
-      "trust_net": 0,
-      "dealer_net": 68,
-      "total_net": 253,
-      "themes": [
-        "金融"
-      ],
-      "foreign_ratio": 6.167,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "8111",
-      "name": "立碁",
-      "foreign_net": 181,
-      "trust_net": 0,
-      "dealer_net": -7,
-      "total_net": 174,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 1.659,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "4991",
-      "name": "環宇-KY",
-      "foreign_net": 173,
-      "trust_net": -180,
-      "dealer_net": 10,
-      "total_net": 3,
-      "themes": [
-        "晶圓代工"
-      ],
-      "foreign_ratio": 1.43,
-      "trust_ratio": -1.488
-    },
-    {
-      "date": "20261225",
-      "symbol": "3529",
-      "name": "力旺",
-      "foreign_net": 172,
-      "trust_net": 140,
-      "dealer_net": 58,
-      "total_net": 369,
-      "themes": [
-        "IP/IC設計"
-      ],
-      "foreign_ratio": 2.303,
-      "trust_ratio": 1.875
-    },
-    {
-      "date": "20261225",
-      "symbol": "3685",
-      "name": "元創精密",
-      "foreign_net": 164,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 164,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 2.061,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3680",
-      "name": "家登",
-      "foreign_net": 160,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 159,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 1.665,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6179",
-      "name": "亞通",
-      "foreign_net": 155,
-      "trust_net": 0,
-      "dealer_net": -4,
-      "total_net": 151,
-      "themes": [
-        "半導體封測"
-      ],
-      "foreign_ratio": 0.874,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "4744",
-      "name": "皇將",
-      "foreign_net": 143,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 143,
+      "date": "20261228",
+      "symbol": "3481",
+      "name": "群創",
+      "foreign_net": 4253,
+      "trust_net": -191,
+      "dealer_net": -520,
+      "total_net": 3542,
       "themes": [
         "生技醫療"
       ],
-      "foreign_ratio": 2.511,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.053,
+      "trust_ratio": -0.002
     },
     {
-      "date": "20261225",
-      "symbol": "00696B",
-      "name": "富邦美債20年",
-      "foreign_net": 141,
+      "date": "20261228",
+      "symbol": "2352",
+      "name": "佳世達",
+      "foreign_net": 4016,
+      "trust_net": -3917,
+      "dealer_net": 68,
+      "total_net": 168,
+      "themes": [
+        "電腦及週邊"
+      ],
+      "foreign_ratio": 0.254,
+      "trust_ratio": -0.248
+    },
+    {
+      "date": "20261228",
+      "symbol": "3231",
+      "name": "緯創",
+      "foreign_net": 3600,
+      "trust_net": -2253,
+      "dealer_net": -2142,
+      "total_net": -794,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.113,
+      "trust_ratio": -0.071
+    },
+    {
+      "date": "20261228",
+      "symbol": "3264",
+      "name": "欣銓",
+      "foreign_net": 3522,
+      "trust_net": -3350,
+      "dealer_net": 47,
+      "total_net": 219,
+      "themes": [
+        "記憶體"
+      ],
+      "foreign_ratio": 7.185,
+      "trust_ratio": -6.834
+    },
+    {
+      "date": "20261228",
+      "symbol": "2409",
+      "name": "友達",
+      "foreign_net": 3496,
+      "trust_net": -214,
+      "dealer_net": -6,
+      "total_net": 3276,
+      "themes": [
+        "光電"
+      ],
+      "foreign_ratio": 0.046,
+      "trust_ratio": -0.003
+    },
+    {
+      "date": "20261228",
+      "symbol": "3045",
+      "name": "台灣大",
+      "foreign_net": 3493,
+      "trust_net": -5055,
+      "dealer_net": 559,
+      "total_net": -1004,
+      "themes": [
+        "低軌衛星"
+      ],
+      "foreign_ratio": 0.094,
+      "trust_ratio": -0.136
+    },
+    {
+      "date": "20261228",
+      "symbol": "00981B",
+      "name": "第一金優選非投債",
+      "foreign_net": 3238,
       "trust_net": 0,
-      "dealer_net": -146,
-      "total_net": -5,
+      "dealer_net": -185,
+      "total_net": 3053,
       "themes": [
         "ETF/債券"
       ],
@@ -1227,253 +1269,561 @@
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "6122",
-      "name": "擎邦",
-      "foreign_net": 141,
-      "trust_net": 0,
-      "dealer_net": 5,
-      "total_net": 146,
+      "date": "20261228",
+      "symbol": "2845",
+      "name": "遠東銀",
+      "foreign_net": 3218,
+      "trust_net": -10209,
+      "dealer_net": 7,
+      "total_net": -6984,
       "themes": [
-        "AI伺服器/代工"
+        "金融"
       ],
-      "foreign_ratio": 1.806,
+      "foreign_ratio": 0.066,
+      "trust_ratio": -0.21
+    },
+    {
+      "date": "20261228",
+      "symbol": "6257",
+      "name": "矽格",
+      "foreign_net": 3092,
+      "trust_net": -3675,
+      "dealer_net": 218,
+      "total_net": -364,
+      "themes": [
+        "半導體"
+      ],
+      "foreign_ratio": 0.639,
+      "trust_ratio": -0.759
+    },
+    {
+      "date": "20261228",
+      "symbol": "00407A",
+      "name": "主動凱基台灣",
+      "foreign_net": 3033,
+      "trust_net": 0,
+      "dealer_net": -1692,
+      "total_net": 1341,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "4561",
-      "name": "健椿",
-      "foreign_net": 140,
+      "date": "20261228",
+      "symbol": "4763",
+      "name": "材料*-KY",
+      "foreign_net": 3012,
+      "trust_net": -4096,
+      "dealer_net": 8,
+      "total_net": -1076,
+      "themes": [
+        "化學"
+      ],
+      "foreign_ratio": 0.305,
+      "trust_ratio": -0.414
+    },
+    {
+      "date": "20261228",
+      "symbol": "8070",
+      "name": "長華*",
+      "foreign_net": 2972,
+      "trust_net": -4433,
+      "dealer_net": -131,
+      "total_net": -1592,
+      "themes": [
+        "電子通路"
+      ],
+      "foreign_ratio": 0.41,
+      "trust_ratio": -0.611
+    },
+    {
+      "date": "20261228",
+      "symbol": "00937B",
+      "name": "群益ESG投等債20+",
+      "foreign_net": 2963,
       "trust_net": 0,
-      "dealer_net": 2,
-      "total_net": 142,
+      "dealer_net": -3722,
+      "total_net": -758,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "00753L",
+      "name": "中信中國50正2",
+      "foreign_net": 2590,
+      "trust_net": 0,
+      "dealer_net": 2884,
+      "total_net": 5474,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "1216",
+      "name": "統一",
+      "foreign_net": 2586,
+      "trust_net": -3018,
+      "dealer_net": 302,
+      "total_net": -130,
+      "themes": [
+        "食品"
+      ],
+      "foreign_ratio": 0.046,
+      "trust_ratio": -0.053
+    },
+    {
+      "date": "20261228",
+      "symbol": "6278",
+      "name": "台表科",
+      "foreign_net": 2452,
+      "trust_net": -2965,
+      "dealer_net": 76,
+      "total_net": -437,
+      "themes": [
+        "光電"
+      ],
+      "foreign_ratio": 0.839,
+      "trust_ratio": -1.014
+    },
+    {
+      "date": "20261228",
+      "symbol": "2317",
+      "name": "鴻海",
+      "foreign_net": 2318,
+      "trust_net": -1898,
+      "dealer_net": 254,
+      "total_net": 674,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.017,
+      "trust_ratio": -0.014
+    },
+    {
+      "date": "20261228",
+      "symbol": "2327",
+      "name": "國巨*",
+      "foreign_net": 2315,
+      "trust_net": -307,
+      "dealer_net": 264,
+      "total_net": 2272,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": 0.112,
+      "trust_ratio": -0.015
+    },
+    {
+      "date": "20261228",
+      "symbol": "1802",
+      "name": "台玻",
+      "foreign_net": 2299,
+      "trust_net": 709,
+      "dealer_net": 158,
+      "total_net": 3166,
+      "themes": [
+        "玻璃陶瓷"
+      ],
+      "foreign_ratio": 0.079,
+      "trust_ratio": 0.024
+    },
+    {
+      "date": "20261228",
+      "symbol": "00948B",
+      "name": "中信優息投資級債",
+      "foreign_net": 2235,
+      "trust_net": 0,
+      "dealer_net": -391,
+      "total_net": 1844,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "1815",
+      "name": "富喬",
+      "foreign_net": 2136,
+      "trust_net": -2885,
+      "dealer_net": -34,
+      "total_net": -782,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": 3.648,
+      "trust_ratio": -4.927
+    },
+    {
+      "date": "20261228",
+      "symbol": "3704",
+      "name": "合勤控",
+      "foreign_net": 2121,
+      "trust_net": 2,
+      "dealer_net": -51,
+      "total_net": 2072,
+      "themes": [
+        "通信網路"
+      ],
+      "foreign_ratio": 0.511,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "2303",
+      "name": "聯電",
+      "foreign_net": 2091,
+      "trust_net": -3077,
+      "dealer_net": 627,
+      "total_net": -359,
+      "themes": [
+        "晶圓代工"
+      ],
+      "foreign_ratio": 0.017,
+      "trust_ratio": -0.024
+    },
+    {
+      "date": "20261228",
+      "symbol": "00927",
+      "name": "群益半導體收益",
+      "foreign_net": 2056,
+      "trust_net": 0,
+      "dealer_net": -2873,
+      "total_net": -817,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "5490",
+      "name": "同亨",
+      "foreign_net": 1976,
+      "trust_net": 0,
+      "dealer_net": 3,
+      "total_net": 1979,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": 20.551,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6548",
+      "name": "長科*",
+      "foreign_net": 1874,
+      "trust_net": -2106,
+      "dealer_net": -24,
+      "total_net": -256,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 1.972,
+      "trust_ratio": -2.216
+    },
+    {
+      "date": "20261228",
+      "symbol": "2211",
+      "name": "長榮鋼",
+      "foreign_net": 1831,
+      "trust_net": -1693,
+      "dealer_net": -8,
+      "total_net": 130,
+      "themes": [
+        "鋼鐵"
+      ],
+      "foreign_ratio": 0.439,
+      "trust_ratio": -0.406
+    },
+    {
+      "date": "20261228",
+      "symbol": "2885",
+      "name": "元大金",
+      "foreign_net": 1813,
+      "trust_net": -1855,
+      "dealer_net": 401,
+      "total_net": 359,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": 0.014,
+      "trust_ratio": -0.014
+    },
+    {
+      "date": "20261228",
+      "symbol": "2903",
+      "name": "遠百",
+      "foreign_net": 1719,
+      "trust_net": -2647,
+      "dealer_net": -31,
+      "total_net": -959,
+      "themes": [
+        "貿易百貨"
+      ],
+      "foreign_ratio": 0.121,
+      "trust_ratio": -0.187
+    },
+    {
+      "date": "20261228",
+      "symbol": "2344",
+      "name": "華邦電",
+      "foreign_net": 1683,
+      "trust_net": 26,
+      "dealer_net": 1174,
+      "total_net": 2883,
+      "themes": [
+        "記憶體"
+      ],
+      "foreign_ratio": 0.037,
+      "trust_ratio": 0.001
+    },
+    {
+      "date": "20261228",
+      "symbol": "6213",
+      "name": "聯茂",
+      "foreign_net": 1618,
+      "trust_net": -439,
+      "dealer_net": -61,
+      "total_net": 1119,
+      "themes": [
+        "銅箔基板/CCL"
+      ],
+      "foreign_ratio": 0.445,
+      "trust_ratio": -0.121
+    },
+    {
+      "date": "20261228",
+      "symbol": "2481",
+      "name": "強茂",
+      "foreign_net": 1617,
+      "trust_net": -108,
+      "dealer_net": 71,
+      "total_net": 1580,
+      "themes": [
+        "半導體"
+      ],
+      "foreign_ratio": 0.423,
+      "trust_ratio": -0.028
+    },
+    {
+      "date": "20261228",
+      "symbol": "6285",
+      "name": "啟碁",
+      "foreign_net": 1571,
+      "trust_net": -2951,
+      "dealer_net": 467,
+      "total_net": -913,
+      "themes": [
+        "低軌衛星"
+      ],
+      "foreign_ratio": 0.325,
+      "trust_ratio": -0.61
+    },
+    {
+      "date": "20261228",
+      "symbol": "2455",
+      "name": "全新",
+      "foreign_net": 1543,
+      "trust_net": -916,
+      "dealer_net": 212,
+      "total_net": 840,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.834,
+      "trust_ratio": -0.495
+    },
+    {
+      "date": "20261228",
+      "symbol": "00929",
+      "name": "復華台灣科技優息",
+      "foreign_net": 1428,
+      "trust_net": 0,
+      "dealer_net": -9734,
+      "total_net": -8306,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6890",
+      "name": "來億-KY",
+      "foreign_net": 1392,
+      "trust_net": -1487,
+      "dealer_net": -2,
+      "total_net": -97,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.558,
+      "trust_ratio": -0.596
+    },
+    {
+      "date": "20261228",
+      "symbol": "009821",
+      "name": "野村稀土關鍵資源",
+      "foreign_net": 1378,
+      "trust_net": 0,
+      "dealer_net": -419,
+      "total_net": 959,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "2464",
+      "name": "盟立",
+      "foreign_net": 1262,
+      "trust_net": 724,
+      "dealer_net": 50,
+      "total_net": 2036,
       "themes": [
         "散熱/機殼"
       ],
-      "foreign_ratio": 2.392,
+      "foreign_ratio": 0.611,
+      "trust_ratio": 0.351
+    },
+    {
+      "date": "20261228",
+      "symbol": "7777",
+      "name": "能率亞洲",
+      "foreign_net": 1257,
+      "trust_net": 0,
+      "dealer_net": 17,
+      "total_net": 1274,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 6.888,
       "trust_ratio": 0.0
     }
   ],
   "top_trust_buys": [
     {
-      "date": "20261225",
-      "symbol": "3260",
-      "name": "威剛",
-      "foreign_net": -1116,
-      "trust_net": 2936,
-      "dealer_net": -416,
-      "total_net": 1404,
+      "date": "20261228",
+      "symbol": "2887",
+      "name": "台新新光金",
+      "foreign_net": -27095,
+      "trust_net": 19678,
+      "dealer_net": 2339,
+      "total_net": -5078,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": -0.109,
+      "trust_ratio": 0.079
+    },
+    {
+      "date": "20261228",
+      "symbol": "3702",
+      "name": "大聯大",
+      "foreign_net": -13829,
+      "trust_net": 17812,
+      "dealer_net": -1566,
+      "total_net": 2417,
       "themes": [
         "AI伺服器/代工"
       ],
-      "foreign_ratio": -3.388,
-      "trust_ratio": 8.913
+      "foreign_ratio": -0.821,
+      "trust_ratio": 1.058
     },
     {
-      "date": "20261225",
-      "symbol": "6147",
-      "name": "頎邦",
-      "foreign_net": -1065,
-      "trust_net": 960,
-      "dealer_net": 36,
-      "total_net": -68,
+      "date": "20261228",
+      "symbol": "3036",
+      "name": "文曄",
+      "foreign_net": -6160,
+      "trust_net": 15663,
+      "dealer_net": -1484,
+      "total_net": 8019,
       "themes": [
-        "矽光子/光通訊"
+        "被動元件"
       ],
-      "foreign_ratio": -1.43,
-      "trust_ratio": 1.289
+      "foreign_ratio": -0.485,
+      "trust_ratio": 1.234
     },
     {
-      "date": "20261225",
-      "symbol": "6121",
-      "name": "新普",
-      "foreign_net": -129,
-      "trust_net": 298,
-      "dealer_net": 6,
-      "total_net": 174,
+      "date": "20261228",
+      "symbol": "2882",
+      "name": "國泰金",
+      "foreign_net": -10173,
+      "trust_net": 8434,
+      "dealer_net": 166,
+      "total_net": -1574,
       "themes": [
-        "其他類股"
+        "金融"
       ],
-      "foreign_ratio": -0.697,
-      "trust_ratio": 1.611
+      "foreign_ratio": -0.069,
+      "trust_ratio": 0.057
     },
     {
-      "date": "20261225",
-      "symbol": "4174",
-      "name": "浩鼎",
-      "foreign_net": -386,
-      "trust_net": 265,
-      "dealer_net": 27,
-      "total_net": -94,
-      "themes": [
-        "生技醫療"
-      ],
-      "foreign_ratio": -2.934,
-      "trust_ratio": 2.014
-    },
-    {
-      "date": "20261225",
-      "symbol": "5263",
-      "name": "智崴",
-      "foreign_net": -6,
-      "trust_net": 193,
-      "dealer_net": -2,
-      "total_net": 185,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": -0.081,
-      "trust_ratio": 2.61
-    },
-    {
-      "date": "20261225",
-      "symbol": "6231",
-      "name": "系微",
-      "foreign_net": -60,
-      "trust_net": 155,
-      "dealer_net": 5,
-      "total_net": 99,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": -1.314,
-      "trust_ratio": 3.395
-    },
-    {
-      "date": "20261225",
-      "symbol": "3529",
-      "name": "力旺",
-      "foreign_net": 172,
-      "trust_net": 140,
-      "dealer_net": 58,
-      "total_net": 369,
-      "themes": [
-        "IP/IC設計"
-      ],
-      "foreign_ratio": 2.303,
-      "trust_ratio": 1.875
-    },
-    {
-      "date": "20261225",
-      "symbol": "00719B",
-      "name": "元大美債1-3",
-      "foreign_net": -203,
-      "trust_net": 113,
-      "dealer_net": -502,
-      "total_net": -592,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00679B",
-      "name": "元大美債20年",
-      "foreign_net": -14,
-      "trust_net": 100,
-      "dealer_net": 1466,
-      "total_net": 1552,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00687B",
-      "name": "國泰20年美債",
-      "foreign_net": -23,
-      "trust_net": 100,
-      "dealer_net": 576,
-      "total_net": 653,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6279",
-      "name": "胡連",
-      "foreign_net": -50,
-      "trust_net": 100,
-      "dealer_net": 0,
-      "total_net": 50,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": -0.42,
-      "trust_ratio": 0.84
-    },
-    {
-      "date": "20261225",
-      "symbol": "00697B",
-      "name": "元大美債7-10",
-      "foreign_net": 27,
-      "trust_net": 95,
-      "dealer_net": -200,
-      "total_net": -78,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6922",
-      "name": "宸曜",
-      "foreign_net": 132,
-      "trust_net": 77,
-      "dealer_net": -3,
-      "total_net": 206,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 4.861,
-      "trust_ratio": 2.836
-    },
-    {
-      "date": "20261225",
-      "symbol": "3105",
-      "name": "穩懋",
-      "foreign_net": 2059,
-      "trust_net": 50,
-      "dealer_net": 28,
-      "total_net": 2137,
+      "date": "20261228",
+      "symbol": "2356",
+      "name": "英業達",
+      "foreign_net": -6757,
+      "trust_net": 7691,
+      "dealer_net": 177,
+      "total_net": 1112,
       "themes": [
         "AI伺服器/代工"
       ],
-      "foreign_ratio": 4.857,
-      "trust_ratio": 0.118
+      "foreign_ratio": -0.188,
+      "trust_ratio": 0.214
     },
     {
-      "date": "20261225",
-      "symbol": "3152",
-      "name": "璟德",
-      "foreign_net": -27,
-      "trust_net": 49,
-      "dealer_net": -20,
-      "total_net": 2,
+      "date": "20261228",
+      "symbol": "2376",
+      "name": "技嘉",
+      "foreign_net": -3796,
+      "trust_net": 6916,
+      "dealer_net": -49,
+      "total_net": 3071,
       "themes": [
         "AI伺服器/代工"
       ],
-      "foreign_ratio": -0.391,
-      "trust_ratio": 0.71
+      "foreign_ratio": -0.567,
+      "trust_ratio": 1.032
     },
     {
-      "date": "20261225",
-      "symbol": "00980D",
-      "name": "主動聯博投等入息",
-      "foreign_net": 0,
-      "trust_net": 46,
-      "dealer_net": -199,
-      "total_net": -153,
+      "date": "20261228",
+      "symbol": "2451",
+      "name": "創見",
+      "foreign_net": -812,
+      "trust_net": 6207,
+      "dealer_net": 11,
+      "total_net": 5406,
+      "themes": [
+        "記憶體"
+      ],
+      "foreign_ratio": -0.188,
+      "trust_ratio": 1.439
+    },
+    {
+      "date": "20261228",
+      "symbol": "009804",
+      "name": "聯邦台精彩50",
+      "foreign_net": 5,
+      "trust_net": 6000,
+      "dealer_net": -6645,
+      "total_net": -640,
       "themes": [
         "ETF/債券"
       ],
@@ -1481,83 +1831,433 @@
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "5536",
-      "name": "聖暉*",
-      "foreign_net": 27,
-      "trust_net": 46,
-      "dealer_net": 0,
-      "total_net": 72,
+      "date": "20261228",
+      "symbol": "2353",
+      "name": "宏碁",
+      "foreign_net": -1826,
+      "trust_net": 5491,
+      "dealer_net": 150,
+      "total_net": 3815,
+      "themes": [
+        "電腦及週邊"
+      ],
+      "foreign_ratio": -0.06,
+      "trust_ratio": 0.18
+    },
+    {
+      "date": "20261228",
+      "symbol": "2851",
+      "name": "中再保",
+      "foreign_net": -591,
+      "trust_net": 5387,
+      "dealer_net": -45,
+      "total_net": 4751,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": -0.074,
+      "trust_ratio": 0.673
+    },
+    {
+      "date": "20261228",
+      "symbol": "2301",
+      "name": "光寶科",
+      "foreign_net": -5679,
+      "trust_net": 5258,
+      "dealer_net": -294,
+      "total_net": -715,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.245,
+      "trust_ratio": 0.227
+    },
+    {
+      "date": "20261228",
+      "symbol": "4938",
+      "name": "和碩",
+      "foreign_net": -1451,
+      "trust_net": 5107,
+      "dealer_net": 284,
+      "total_net": 3940,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.054,
+      "trust_ratio": 0.19
+    },
+    {
+      "date": "20261228",
+      "symbol": "5347",
+      "name": "世界",
+      "foreign_net": -3473,
+      "trust_net": 4485,
+      "dealer_net": 65,
+      "total_net": 1077,
+      "themes": [
+        "晶圓代工"
+      ],
+      "foreign_ratio": -1.86,
+      "trust_ratio": 2.402
+    },
+    {
+      "date": "20261228",
+      "symbol": "2548",
+      "name": "華固",
+      "foreign_net": -1080,
+      "trust_net": 3930,
+      "dealer_net": -188,
+      "total_net": 2662,
+      "themes": [
+        "建材營造"
+      ],
+      "foreign_ratio": -0.338,
+      "trust_ratio": 1.229
+    },
+    {
+      "date": "20261228",
+      "symbol": "1229",
+      "name": "聯華",
+      "foreign_net": -1779,
+      "trust_net": 3532,
+      "dealer_net": -131,
+      "total_net": 1622,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": -0.099,
+      "trust_ratio": 0.197
+    },
+    {
+      "date": "20261228",
+      "symbol": "2609",
+      "name": "陽明",
+      "foreign_net": -2922,
+      "trust_net": 3459,
+      "dealer_net": -93,
+      "total_net": 445,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": -0.084,
+      "trust_ratio": 0.099
+    },
+    {
+      "date": "20261228",
+      "symbol": "8926",
+      "name": "台汽電",
+      "foreign_net": 510,
+      "trust_net": 3405,
+      "dealer_net": 15,
+      "total_net": 3930,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": 0.07,
+      "trust_ratio": 0.466
+    },
+    {
+      "date": "20261228",
+      "symbol": "2027",
+      "name": "大成鋼",
+      "foreign_net": -3971,
+      "trust_net": 3268,
+      "dealer_net": 54,
+      "total_net": -649,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.154,
+      "trust_ratio": 0.126
+    },
+    {
+      "date": "20261228",
+      "symbol": "2105",
+      "name": "正新",
+      "foreign_net": -18644,
+      "trust_net": 3053,
+      "dealer_net": 121,
+      "total_net": -15470,
+      "themes": [
+        "橡膠"
+      ],
+      "foreign_ratio": -0.575,
+      "trust_ratio": 0.094
+    },
+    {
+      "date": "20261228",
+      "symbol": "2883",
+      "name": "凱基金",
+      "foreign_net": -8587,
+      "trust_net": 3015,
+      "dealer_net": 633,
+      "total_net": -4939,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": -0.051,
+      "trust_ratio": 0.018
+    },
+    {
+      "date": "20261228",
+      "symbol": "2382",
+      "name": "廣達",
+      "foreign_net": -1227,
+      "trust_net": 2726,
+      "dealer_net": 116,
+      "total_net": 1616,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.032,
+      "trust_ratio": 0.071
+    },
+    {
+      "date": "20261228",
+      "symbol": "3005",
+      "name": "神基",
+      "foreign_net": -1211,
+      "trust_net": 2578,
+      "dealer_net": 72,
+      "total_net": 1439,
+      "themes": [
+        "電腦及週邊"
+      ],
+      "foreign_ratio": -0.195,
+      "trust_ratio": 0.414
+    },
+    {
+      "date": "20261228",
+      "symbol": "8069",
+      "name": "元太",
+      "foreign_net": -2100,
+      "trust_net": 2575,
+      "dealer_net": 102,
+      "total_net": 576,
       "themes": [
         "其他類股"
       ],
-      "foreign_ratio": 0.218,
-      "trust_ratio": 0.371
+      "foreign_ratio": -1.819,
+      "trust_ratio": 2.231
     },
     {
-      "date": "20261225",
-      "symbol": "8415",
-      "name": "大國鋼",
-      "foreign_net": 277,
-      "trust_net": 40,
-      "dealer_net": 0,
-      "total_net": 317,
+      "date": "20261228",
+      "symbol": "6488",
+      "name": "環球晶",
+      "foreign_net": -1707,
+      "trust_net": 2498,
+      "dealer_net": -41,
+      "total_net": 750,
       "themes": [
-        "其他類股"
+        "矽晶圓"
       ],
-      "foreign_ratio": 0.269,
-      "trust_ratio": 0.039
+      "foreign_ratio": -3.57,
+      "trust_ratio": 5.225
     },
     {
-      "date": "20261225",
-      "symbol": "4749",
-      "name": "新應材",
-      "foreign_net": 90,
-      "trust_net": 35,
-      "dealer_net": 8,
-      "total_net": 133,
+      "date": "20261228",
+      "symbol": "00713",
+      "name": "元大台灣高息低波",
+      "foreign_net": -30,
+      "trust_net": 2320,
+      "dealer_net": -3696,
+      "total_net": -1406,
       "themes": [
-        "其他類股"
+        "ETF/債券"
       ],
-      "foreign_ratio": 0.95,
-      "trust_ratio": 0.369
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "3491",
-      "name": "昇達科",
-      "foreign_net": -56,
-      "trust_net": 33,
-      "dealer_net": -11,
-      "total_net": -33,
+      "date": "20261228",
+      "symbol": "2501",
+      "name": "國建",
+      "foreign_net": -1497,
+      "trust_net": 1969,
+      "dealer_net": -95,
+      "total_net": 377,
       "themes": [
-        "低軌衛星"
+        "建材營造"
       ],
-      "foreign_ratio": -0.814,
-      "trust_ratio": 0.48
+      "foreign_ratio": -0.129,
+      "trust_ratio": 0.17
     },
     {
-      "date": "20261225",
-      "symbol": "4966",
-      "name": "譜瑞-KY",
-      "foreign_net": -77,
-      "trust_net": 30,
-      "dealer_net": 3,
-      "total_net": -44,
+      "date": "20261228",
+      "symbol": "2316",
+      "name": "楠梓電",
+      "foreign_net": -405,
+      "trust_net": 1850,
+      "dealer_net": -17,
+      "total_net": 1428,
+      "themes": [
+        "PCB"
+      ],
+      "foreign_ratio": -0.222,
+      "trust_ratio": 1.012
+    },
+    {
+      "date": "20261228",
+      "symbol": "2610",
+      "name": "華航",
+      "foreign_net": -7641,
+      "trust_net": 1850,
+      "dealer_net": 123,
+      "total_net": -5668,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": -0.125,
+      "trust_ratio": 0.03
+    },
+    {
+      "date": "20261228",
+      "symbol": "0050",
+      "name": "元大台灣50",
+      "foreign_net": -4583,
+      "trust_net": 1800,
+      "dealer_net": -8970,
+      "total_net": -11753,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "2606",
+      "name": "裕民",
+      "foreign_net": -1853,
+      "trust_net": 1677,
+      "dealer_net": -89,
+      "total_net": -265,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": -0.219,
+      "trust_ratio": 0.198
+    },
+    {
+      "date": "20261228",
+      "symbol": "2603",
+      "name": "長榮",
+      "foreign_net": -2168,
+      "trust_net": 1378,
+      "dealer_net": 107,
+      "total_net": -683,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": -0.1,
+      "trust_ratio": 0.064
+    },
+    {
+      "date": "20261228",
+      "symbol": "8299",
+      "name": "群聯",
+      "foreign_net": -425,
+      "trust_net": 1319,
+      "dealer_net": -98,
+      "total_net": 797,
       "themes": [
         "IC設計"
       ],
-      "foreign_ratio": -0.975,
-      "trust_ratio": 0.38
+      "foreign_ratio": -1.922,
+      "trust_ratio": 5.966
     },
     {
-      "date": "20261225",
-      "symbol": "00795B",
-      "name": "中信美國公債20年",
-      "foreign_net": -28,
-      "trust_net": 20,
-      "dealer_net": 162,
-      "total_net": 154,
+      "date": "20261228",
+      "symbol": "3090",
+      "name": "日電貿",
+      "foreign_net": -736,
+      "trust_net": 1223,
+      "dealer_net": 31,
+      "total_net": 519,
+      "themes": [
+        "電子零組件"
+      ],
+      "foreign_ratio": -0.256,
+      "trust_ratio": 0.425
+    },
+    {
+      "date": "20261228",
+      "symbol": "3037",
+      "name": "欣興",
+      "foreign_net": 627,
+      "trust_net": 1065,
+      "dealer_net": -41,
+      "total_net": 1651,
+      "themes": [
+        "IC載板"
+      ],
+      "foreign_ratio": 0.039,
+      "trust_ratio": 0.067
+    },
+    {
+      "date": "20261228",
+      "symbol": "2385",
+      "name": "群光",
+      "foreign_net": -70,
+      "trust_net": 925,
+      "dealer_net": 140,
+      "total_net": 996,
+      "themes": [
+        "電子零組件"
+      ],
+      "foreign_ratio": -0.009,
+      "trust_ratio": 0.122
+    },
+    {
+      "date": "20261228",
+      "symbol": "2330",
+      "name": "台積電",
+      "foreign_net": -806,
+      "trust_net": 919,
+      "dealer_net": 75,
+      "total_net": 189,
+      "themes": [
+        "晶圓代工"
+      ],
+      "foreign_ratio": -0.003,
+      "trust_ratio": 0.004
+    },
+    {
+      "date": "20261228",
+      "symbol": "3596",
+      "name": "智易",
+      "foreign_net": -245,
+      "trust_net": 854,
+      "dealer_net": -59,
+      "total_net": 550,
+      "themes": [
+        "低軌衛星"
+      ],
+      "foreign_ratio": -0.111,
+      "trust_ratio": 0.388
+    },
+    {
+      "date": "20261228",
+      "symbol": "2395",
+      "name": "研華",
+      "foreign_net": -298,
+      "trust_net": 829,
+      "dealer_net": -10,
+      "total_net": 521,
+      "themes": [
+        "電腦及週邊"
+      ],
+      "foreign_ratio": -0.034,
+      "trust_ratio": 0.095
+    },
+    {
+      "date": "20261228",
+      "symbol": "0056",
+      "name": "元大高股息",
+      "foreign_net": -5153,
+      "trust_net": 805,
+      "dealer_net": -13989,
+      "total_net": -18336,
       "themes": [
         "ETF/債券"
       ],
@@ -1565,1433 +2265,3196 @@
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "3217",
-      "name": "優群",
-      "foreign_net": 21,
-      "trust_net": 20,
-      "dealer_net": 0,
-      "total_net": 41,
+      "date": "20261228",
+      "symbol": "3711",
+      "name": "日月光投控",
+      "foreign_net": -3714,
+      "trust_net": 732,
+      "dealer_net": -17,
+      "total_net": -2999,
       "themes": [
-        "其他類股"
+        "半導體封測"
       ],
-      "foreign_ratio": 0.233,
-      "trust_ratio": 0.222
+      "foreign_ratio": -0.083,
+      "trust_ratio": 0.016
     },
     {
-      "date": "20261225",
-      "symbol": "5289",
-      "name": "宜鼎",
-      "foreign_net": -408,
-      "trust_net": 8,
-      "dealer_net": -13,
-      "total_net": -413,
+      "date": "20261228",
+      "symbol": "2464",
+      "name": "盟立",
+      "foreign_net": 1262,
+      "trust_net": 724,
+      "dealer_net": 50,
+      "total_net": 2036,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": 0.611,
+      "trust_ratio": 0.351
+    },
+    {
+      "date": "20261228",
+      "symbol": "2357",
+      "name": "華碩",
+      "foreign_net": -468,
+      "trust_net": 715,
+      "dealer_net": 40,
+      "total_net": 287,
+      "themes": [
+        "電腦及週邊"
+      ],
+      "foreign_ratio": -0.063,
+      "trust_ratio": 0.096
+    },
+    {
+      "date": "20261228",
+      "symbol": "1802",
+      "name": "台玻",
+      "foreign_net": 2299,
+      "trust_net": 709,
+      "dealer_net": 158,
+      "total_net": 3166,
+      "themes": [
+        "玻璃陶瓷"
+      ],
+      "foreign_ratio": 0.079,
+      "trust_ratio": 0.024
+    },
+    {
+      "date": "20261228",
+      "symbol": "2607",
+      "name": "榮運",
+      "foreign_net": -790,
+      "trust_net": 660,
+      "dealer_net": -1,
+      "total_net": -131,
       "themes": [
         "AI伺服器/代工"
       ],
-      "foreign_ratio": -4.234,
-      "trust_ratio": 0.083
+      "foreign_ratio": -0.148,
+      "trust_ratio": 0.124
     },
     {
-      "date": "20261225",
-      "symbol": "8069",
-      "name": "元太",
-      "foreign_net": -1929,
-      "trust_net": 5,
-      "dealer_net": 24,
-      "total_net": -1899,
+      "date": "20261228",
+      "symbol": "3260",
+      "name": "威剛",
+      "foreign_net": -162,
+      "trust_net": 587,
+      "dealer_net": -151,
+      "total_net": 273,
       "themes": [
-        "其他類股"
+        "AI伺服器/代工"
       ],
-      "foreign_ratio": -1.671,
-      "trust_ratio": 0.004
+      "foreign_ratio": -0.492,
+      "trust_ratio": 1.782
     },
     {
-      "date": "20261225",
-      "symbol": "6561",
-      "name": "是方",
-      "foreign_net": 37,
-      "trust_net": 1,
+      "date": "20261228",
+      "symbol": "5483",
+      "name": "中美晶",
+      "foreign_net": -470,
+      "trust_net": 577,
+      "dealer_net": 35,
+      "total_net": 141,
+      "themes": [
+        "矽晶圓"
+      ],
+      "foreign_ratio": -0.733,
+      "trust_ratio": 0.9
+    },
+    {
+      "date": "20261228",
+      "symbol": "2404",
+      "name": "漢唐",
+      "foreign_net": -325,
+      "trust_net": 557,
+      "dealer_net": -10,
+      "total_net": 222,
+      "themes": [
+        "半導體設備"
+      ],
+      "foreign_ratio": -0.171,
+      "trust_ratio": 0.292
+    },
+    {
+      "date": "20261228",
+      "symbol": "2049",
+      "name": "上銀",
+      "foreign_net": -1336,
+      "trust_net": 552,
+      "dealer_net": 319,
+      "total_net": -464,
+      "themes": [
+        "電機機械"
+      ],
+      "foreign_ratio": -0.378,
+      "trust_ratio": 0.156
+    },
+    {
+      "date": "20261228",
+      "symbol": "3010",
+      "name": "華立",
+      "foreign_net": -630,
+      "trust_net": 514,
       "dealer_net": 0,
-      "total_net": 38,
+      "total_net": -116,
       "themes": [
-        "其他類股"
+        "AI伺服器/代工"
       ],
-      "foreign_ratio": 0.475,
-      "trust_ratio": 0.013
+      "foreign_ratio": -0.243,
+      "trust_ratio": 0.198
+    },
+    {
+      "date": "20261228",
+      "symbol": "6753",
+      "name": "龍德造船",
+      "foreign_net": -58,
+      "trust_net": 510,
+      "dealer_net": 9,
+      "total_net": 461,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": -0.049,
+      "trust_ratio": 0.435
     }
   ],
   "foreign_surges": [
     {
-      "date": "20261225",
-      "symbol": "1815",
-      "name": "富喬",
-      "foreign_net": 6188,
-      "trust_net": -12429,
-      "dealer_net": -35,
-      "total_net": -6275,
-      "themes": [
-        "被動元件"
-      ],
-      "foreign_ratio": 10.568,
-      "trust_ratio": -21.227
-    },
-    {
-      "date": "20261225",
-      "symbol": "6245",
-      "name": "立端",
-      "foreign_net": 1431,
-      "trust_net": 0,
-      "dealer_net": 13,
-      "total_net": 1444,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 9.761,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00720B",
-      "name": "元大投資級公司債",
-      "foreign_net": 1412,
-      "trust_net": 0,
-      "dealer_net": 479,
-      "total_net": 1891,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "5490",
-      "name": "同亨",
-      "foreign_net": 1307,
-      "trust_net": 0,
-      "dealer_net": -10,
-      "total_net": 1297,
+      "date": "20261228",
+      "symbol": "2881",
+      "name": "富邦金",
+      "foreign_net": 9946,
+      "trust_net": -12450,
+      "dealer_net": 135,
+      "total_net": -2369,
       "themes": [
         "金融"
       ],
-      "foreign_ratio": 13.593,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.071,
+      "trust_ratio": -0.089
     },
     {
-      "date": "20261225",
-      "symbol": "00725B",
-      "name": "國泰投資級公司債",
-      "foreign_net": 833,
-      "trust_net": 0,
-      "dealer_net": 215,
-      "total_net": 1048,
+      "date": "20261228",
+      "symbol": "4904",
+      "name": "遠傳",
+      "foreign_net": 7507,
+      "trust_net": -8628,
+      "dealer_net": 198,
+      "total_net": -923,
       "themes": [
-        "ETF/債券"
+        "低軌衛星"
       ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.208,
+      "trust_ratio": -0.239
     },
     {
-      "date": "20261225",
-      "symbol": "6510",
-      "name": "精測",
-      "foreign_net": 627,
-      "trust_net": -544,
-      "dealer_net": 18,
-      "total_net": 101,
-      "themes": [
-        "PCB"
-      ],
-      "foreign_ratio": 19.067,
-      "trust_ratio": -16.543
-    },
-    {
-      "date": "20261225",
-      "symbol": "00751B",
-      "name": "元大AAA至A公司債",
-      "foreign_net": 582,
-      "trust_net": 0,
-      "dealer_net": -68,
-      "total_net": 514,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "5009",
-      "name": "榮剛",
-      "foreign_net": 447,
-      "trust_net": 0,
-      "dealer_net": -39,
-      "total_net": 409,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 0.742,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6187",
-      "name": "萬潤",
-      "foreign_net": 440,
-      "trust_net": -513,
-      "dealer_net": -2,
-      "total_net": -75,
-      "themes": [
-        "先進封裝"
-      ],
-      "foreign_ratio": 4.481,
-      "trust_ratio": -5.224
-    },
-    {
-      "date": "20261225",
-      "symbol": "4707",
-      "name": "磐亞",
-      "foreign_net": 368,
-      "trust_net": 0,
-      "dealer_net": -169,
-      "total_net": 199,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 0.912,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3441",
-      "name": "聯一光",
-      "foreign_net": 316,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 316,
-      "themes": [
-        "光電/光通訊"
-      ],
-      "foreign_ratio": 7.892,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "5340",
-      "name": "建榮",
-      "foreign_net": 208,
-      "trust_net": 0,
-      "dealer_net": 2,
-      "total_net": 210,
-      "themes": [
-        "PCB"
-      ],
-      "foreign_ratio": 1.067,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "8111",
-      "name": "立碁",
-      "foreign_net": 181,
-      "trust_net": 0,
-      "dealer_net": -7,
-      "total_net": 174,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 1.659,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3685",
-      "name": "元創精密",
-      "foreign_net": 164,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 164,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 2.061,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3680",
-      "name": "家登",
-      "foreign_net": 160,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 159,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 1.665,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6179",
-      "name": "亞通",
-      "foreign_net": 155,
-      "trust_net": 0,
-      "dealer_net": -4,
-      "total_net": 151,
-      "themes": [
-        "半導體封測"
-      ],
-      "foreign_ratio": 0.874,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "4744",
-      "name": "皇將",
-      "foreign_net": 143,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 143,
-      "themes": [
-        "生技醫療"
-      ],
-      "foreign_ratio": 2.511,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "00696B",
-      "name": "富邦美債20年",
-      "foreign_net": 141,
-      "trust_net": 0,
-      "dealer_net": -146,
-      "total_net": -5,
-      "themes": [
-        "ETF/債券"
-      ],
-      "foreign_ratio": 0.0,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6122",
-      "name": "擎邦",
-      "foreign_net": 141,
-      "trust_net": 0,
+      "date": "20261228",
+      "symbol": "4915",
+      "name": "致伸",
+      "foreign_net": 7211,
+      "trust_net": -9309,
       "dealer_net": 5,
-      "total_net": 146,
+      "total_net": -2093,
       "themes": [
         "AI伺服器/代工"
       ],
-      "foreign_ratio": 1.806,
-      "trust_ratio": 0.0
-    }
-  ],
-  "trust_surges": [],
-  "top_foreign_ratio": [
-    {
-      "date": "20261225",
-      "symbol": "6510",
-      "name": "精測",
-      "foreign_net": 627,
-      "trust_net": -544,
-      "dealer_net": 18,
-      "total_net": 101,
-      "themes": [
-        "PCB"
-      ],
-      "foreign_ratio": 19.067,
-      "trust_ratio": -16.543
+      "foreign_ratio": 1.528,
+      "trust_ratio": -1.973
     },
     {
-      "date": "20261225",
-      "symbol": "5490",
-      "name": "同亨",
-      "foreign_net": 1307,
-      "trust_net": 0,
-      "dealer_net": -10,
-      "total_net": 1297,
-      "themes": [
-        "金融"
-      ],
-      "foreign_ratio": 13.593,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "1815",
-      "name": "富喬",
-      "foreign_net": 6188,
-      "trust_net": -12429,
-      "dealer_net": -35,
-      "total_net": -6275,
-      "themes": [
-        "被動元件"
-      ],
-      "foreign_ratio": 10.568,
-      "trust_ratio": -21.227
-    },
-    {
-      "date": "20261225",
-      "symbol": "6245",
-      "name": "立端",
-      "foreign_net": 1431,
-      "trust_net": 0,
-      "dealer_net": 13,
-      "total_net": 1444,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 9.761,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6199",
-      "name": "天品",
-      "foreign_net": 602,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 602,
-      "themes": [
-        "被動元件"
-      ],
-      "foreign_ratio": 9.747,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3441",
-      "name": "聯一光",
-      "foreign_net": 316,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 316,
-      "themes": [
-        "光電/光通訊"
-      ],
-      "foreign_ratio": 7.892,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3211",
-      "name": "順達",
-      "foreign_net": 954,
-      "trust_net": -1003,
-      "dealer_net": 25,
-      "total_net": -24,
-      "themes": [
-        "IC載板"
-      ],
-      "foreign_ratio": 6.178,
-      "trust_ratio": -6.495
-    },
-    {
-      "date": "20261225",
-      "symbol": "6690",
-      "name": "安碁資訊",
-      "foreign_net": 185,
-      "trust_net": 0,
-      "dealer_net": 68,
-      "total_net": 253,
-      "themes": [
-        "金融"
-      ],
-      "foreign_ratio": 6.167,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3379",
-      "name": "彬台",
-      "foreign_net": 222,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 222,
+      "date": "20261228",
+      "symbol": "2377",
+      "name": "微星",
+      "foreign_net": 4853,
+      "trust_net": -6200,
+      "dealer_net": 347,
+      "total_net": -1000,
       "themes": [
         "散熱/機殼"
       ],
-      "foreign_ratio": 5.836,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.574,
+      "trust_ratio": -0.734
     },
     {
-      "date": "20261225",
-      "symbol": "5274",
-      "name": "信驊",
-      "foreign_net": 209,
-      "trust_net": -197,
-      "dealer_net": 2,
-      "total_net": 13,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 5.529,
-      "trust_ratio": -5.211
-    },
-    {
-      "date": "20261225",
-      "symbol": "6922",
-      "name": "宸曜",
-      "foreign_net": 132,
-      "trust_net": 77,
-      "dealer_net": -3,
-      "total_net": 206,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 4.861,
-      "trust_ratio": 2.836
-    },
-    {
-      "date": "20261225",
-      "symbol": "3105",
-      "name": "穩懋",
-      "foreign_net": 2059,
-      "trust_net": 50,
-      "dealer_net": 28,
-      "total_net": 2137,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 4.857,
-      "trust_ratio": 0.118
-    },
-    {
-      "date": "20261225",
-      "symbol": "6187",
-      "name": "萬潤",
-      "foreign_net": 440,
-      "trust_net": -513,
-      "dealer_net": -2,
-      "total_net": -75,
-      "themes": [
-        "先進封裝"
-      ],
-      "foreign_ratio": 4.481,
-      "trust_ratio": -5.224
-    },
-    {
-      "date": "20261225",
-      "symbol": "7714",
-      "name": "創泓科技",
-      "foreign_net": 79,
-      "trust_net": 0,
-      "dealer_net": -42,
-      "total_net": 37,
-      "themes": [
-        "電子科技"
-      ],
-      "foreign_ratio": 3.762,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3293",
-      "name": "鈊象",
-      "foreign_net": 993,
-      "trust_net": -1150,
-      "dealer_net": -4,
-      "total_net": -161,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 3.524,
-      "trust_ratio": -4.081
-    },
-    {
-      "date": "20261225",
-      "symbol": "4979",
-      "name": "華星光",
-      "foreign_net": 487,
-      "trust_net": -250,
-      "dealer_net": 10,
-      "total_net": 247,
-      "themes": [
-        "矽光子/光通訊"
-      ],
-      "foreign_ratio": 3.421,
-      "trust_ratio": -1.756
-    },
-    {
-      "date": "20261225",
-      "symbol": "3081",
-      "name": "聯亞",
-      "foreign_net": 293,
-      "trust_net": -888,
-      "dealer_net": -20,
-      "total_net": -616,
-      "themes": [
-        "矽光子/光通訊"
-      ],
-      "foreign_ratio": 3.167,
-      "trust_ratio": -9.598
-    },
-    {
-      "date": "20261225",
-      "symbol": "6727",
-      "name": "亞泰金屬",
-      "foreign_net": 85,
-      "trust_net": -165,
-      "dealer_net": 0,
-      "total_net": -80,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 3.162,
-      "trust_ratio": -6.137
-    },
-    {
-      "date": "20261225",
-      "symbol": "8358",
-      "name": "金居",
-      "foreign_net": 669,
-      "trust_net": -111,
-      "dealer_net": 196,
-      "total_net": 755,
-      "themes": [
-        "PCB/銅箔"
-      ],
-      "foreign_ratio": 2.649,
-      "trust_ratio": -0.439
-    },
-    {
-      "date": "20261225",
-      "symbol": "4744",
-      "name": "皇將",
-      "foreign_net": 143,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 143,
+      "date": "20261228",
+      "symbol": "3481",
+      "name": "群創",
+      "foreign_net": 4253,
+      "trust_net": -191,
+      "dealer_net": -520,
+      "total_net": 3542,
       "themes": [
         "生技醫療"
       ],
-      "foreign_ratio": 2.511,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.053,
+      "trust_ratio": -0.002
     },
     {
-      "date": "20261225",
-      "symbol": "4561",
-      "name": "健椿",
-      "foreign_net": 140,
-      "trust_net": 0,
-      "dealer_net": 2,
-      "total_net": 142,
-      "themes": [
-        "散熱/機殼"
-      ],
-      "foreign_ratio": 2.392,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6223",
-      "name": "旺矽",
-      "foreign_net": 228,
-      "trust_net": -275,
-      "dealer_net": 18,
-      "total_net": -30,
-      "themes": [
-        "半導體封測"
-      ],
-      "foreign_ratio": 2.327,
-      "trust_ratio": -2.807
-    },
-    {
-      "date": "20261225",
-      "symbol": "3529",
-      "name": "力旺",
-      "foreign_net": 172,
-      "trust_net": 140,
-      "dealer_net": 58,
-      "total_net": 369,
-      "themes": [
-        "IP/IC設計"
-      ],
-      "foreign_ratio": 2.303,
-      "trust_ratio": 1.875
-    },
-    {
-      "date": "20261225",
-      "symbol": "3685",
-      "name": "元創精密",
-      "foreign_net": 164,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 164,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 2.061,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "4541",
-      "name": "晟田",
-      "foreign_net": 127,
-      "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": 125,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 1.877,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6122",
-      "name": "擎邦",
-      "foreign_net": 141,
-      "trust_net": 0,
-      "dealer_net": 5,
-      "total_net": 146,
+      "date": "20261228",
+      "symbol": "3231",
+      "name": "緯創",
+      "foreign_net": 3600,
+      "trust_net": -2253,
+      "dealer_net": -2142,
+      "total_net": -794,
       "themes": [
         "AI伺服器/代工"
       ],
-      "foreign_ratio": 1.806,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.113,
+      "trust_ratio": -0.071
     },
     {
-      "date": "20261225",
-      "symbol": "3680",
-      "name": "家登",
-      "foreign_net": 160,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 159,
+      "date": "20261228",
+      "symbol": "3264",
+      "name": "欣銓",
+      "foreign_net": 3522,
+      "trust_net": -3350,
+      "dealer_net": 47,
+      "total_net": 219,
       "themes": [
-        "其他類股"
+        "記憶體"
       ],
-      "foreign_ratio": 1.665,
-      "trust_ratio": 0.0
+      "foreign_ratio": 7.185,
+      "trust_ratio": -6.834
     },
     {
-      "date": "20261225",
-      "symbol": "8111",
-      "name": "立碁",
-      "foreign_net": 181,
-      "trust_net": 0,
-      "dealer_net": -7,
-      "total_net": 174,
+      "date": "20261228",
+      "symbol": "2409",
+      "name": "友達",
+      "foreign_net": 3496,
+      "trust_net": -214,
+      "dealer_net": -6,
+      "total_net": 3276,
       "themes": [
-        "AI伺服器/代工"
+        "光電"
       ],
-      "foreign_ratio": 1.659,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.046,
+      "trust_ratio": -0.003
     },
     {
-      "date": "20261225",
-      "symbol": "3609",
-      "name": "三一東林",
-      "foreign_net": 58,
+      "date": "20261228",
+      "symbol": "00981B",
+      "name": "第一金優選非投債",
+      "foreign_net": 3238,
       "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 58,
+      "dealer_net": -185,
+      "total_net": 3053,
       "themes": [
-        "AI伺服器/代工"
+        "ETF/債券"
       ],
-      "foreign_ratio": 1.51,
+      "foreign_ratio": 0.0,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "6532",
-      "name": "瑞耘",
-      "foreign_net": 56,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": 54,
+      "date": "20261228",
+      "symbol": "6257",
+      "name": "矽格",
+      "foreign_net": 3092,
+      "trust_net": -3675,
+      "dealer_net": 218,
+      "total_net": -364,
       "themes": [
-        "其他類股"
+        "半導體"
       ],
-      "foreign_ratio": 1.496,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.639,
+      "trust_ratio": -0.759
     },
     {
-      "date": "20261225",
-      "symbol": "4991",
-      "name": "環宇-KY",
-      "foreign_net": 173,
-      "trust_net": -180,
-      "dealer_net": 10,
-      "total_net": 3,
+      "date": "20261228",
+      "symbol": "8070",
+      "name": "長華*",
+      "foreign_net": 2972,
+      "trust_net": -4433,
+      "dealer_net": -131,
+      "total_net": -1592,
+      "themes": [
+        "電子通路"
+      ],
+      "foreign_ratio": 0.41,
+      "trust_ratio": -0.611
+    },
+    {
+      "date": "20261228",
+      "symbol": "6278",
+      "name": "台表科",
+      "foreign_net": 2452,
+      "trust_net": -2965,
+      "dealer_net": 76,
+      "total_net": -437,
+      "themes": [
+        "光電"
+      ],
+      "foreign_ratio": 0.839,
+      "trust_ratio": -1.014
+    },
+    {
+      "date": "20261228",
+      "symbol": "2327",
+      "name": "國巨*",
+      "foreign_net": 2315,
+      "trust_net": -307,
+      "dealer_net": 264,
+      "total_net": 2272,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": 0.112,
+      "trust_ratio": -0.015
+    },
+    {
+      "date": "20261228",
+      "symbol": "1802",
+      "name": "台玻",
+      "foreign_net": 2299,
+      "trust_net": 709,
+      "dealer_net": 158,
+      "total_net": 3166,
+      "themes": [
+        "玻璃陶瓷"
+      ],
+      "foreign_ratio": 0.079,
+      "trust_ratio": 0.024
+    },
+    {
+      "date": "20261228",
+      "symbol": "2303",
+      "name": "聯電",
+      "foreign_net": 2091,
+      "trust_net": -3077,
+      "dealer_net": 627,
+      "total_net": -359,
       "themes": [
         "晶圓代工"
       ],
-      "foreign_ratio": 1.43,
-      "trust_ratio": -1.488
+      "foreign_ratio": 0.017,
+      "trust_ratio": -0.024
     },
     {
-      "date": "20261225",
-      "symbol": "3287",
-      "name": "廣寰科",
-      "foreign_net": 61,
+      "date": "20261228",
+      "symbol": "00927",
+      "name": "群益半導體收益",
+      "foreign_net": 2056,
       "trust_net": 0,
-      "dealer_net": -10,
-      "total_net": 51,
-      "themes": [
-        "電子科技"
-      ],
-      "foreign_ratio": 1.387,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3219",
-      "name": "倚強科",
-      "foreign_net": 99,
-      "trust_net": 0,
-      "dealer_net": -1,
-      "total_net": 99,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 1.379,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "006201",
-      "name": "元大富櫃50",
-      "foreign_net": 28,
-      "trust_net": 0,
-      "dealer_net": -174,
-      "total_net": -146,
+      "dealer_net": -2873,
+      "total_net": -817,
       "themes": [
         "ETF/債券"
       ],
-      "foreign_ratio": 1.369,
+      "foreign_ratio": 0.0,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "6596",
-      "name": "寬宏藝術",
-      "foreign_net": 52,
+      "date": "20261228",
+      "symbol": "5490",
+      "name": "同亨",
+      "foreign_net": 1976,
       "trust_net": 0,
-      "dealer_net": 14,
-      "total_net": 66,
+      "dealer_net": 3,
+      "total_net": 1979,
       "themes": [
-        "其他類股"
+        "金融"
       ],
-      "foreign_ratio": 1.368,
+      "foreign_ratio": 20.551,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "4939",
-      "name": "亞電",
-      "foreign_net": 128,
+      "date": "20261228",
+      "symbol": "6548",
+      "name": "長科*",
+      "foreign_net": 1874,
+      "trust_net": -2106,
+      "dealer_net": -24,
+      "total_net": -256,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 1.972,
+      "trust_ratio": -2.216
+    },
+    {
+      "date": "20261228",
+      "symbol": "2344",
+      "name": "華邦電",
+      "foreign_net": 1683,
+      "trust_net": 26,
+      "dealer_net": 1174,
+      "total_net": 2883,
+      "themes": [
+        "記憶體"
+      ],
+      "foreign_ratio": 0.037,
+      "trust_ratio": 0.001
+    },
+    {
+      "date": "20261228",
+      "symbol": "2481",
+      "name": "強茂",
+      "foreign_net": 1617,
+      "trust_net": -108,
+      "dealer_net": 71,
+      "total_net": 1580,
+      "themes": [
+        "半導體"
+      ],
+      "foreign_ratio": 0.423,
+      "trust_ratio": -0.028
+    },
+    {
+      "date": "20261228",
+      "symbol": "2455",
+      "name": "全新",
+      "foreign_net": 1543,
+      "trust_net": -916,
+      "dealer_net": 212,
+      "total_net": 840,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.834,
+      "trust_ratio": -0.495
+    },
+    {
+      "date": "20261228",
+      "symbol": "00929",
+      "name": "復華台灣科技優息",
+      "foreign_net": 1428,
       "trust_net": 0,
-      "dealer_net": -2,
-      "total_net": 126,
+      "dealer_net": -9734,
+      "total_net": -8306,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "009821",
+      "name": "野村稀土關鍵資源",
+      "foreign_net": 1378,
+      "trust_net": 0,
+      "dealer_net": -419,
+      "total_net": 959,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3044",
+      "name": "健鼎",
+      "foreign_net": 1209,
+      "trust_net": -755,
+      "dealer_net": 49,
+      "total_net": 503,
       "themes": [
         "PCB"
       ],
-      "foreign_ratio": 1.303,
-      "trust_ratio": 0.0
+      "foreign_ratio": 0.23,
+      "trust_ratio": -0.144
     },
     {
-      "date": "20261225",
-      "symbol": "8299",
-      "name": "群聯",
-      "foreign_net": 287,
-      "trust_net": -2,
-      "dealer_net": -64,
-      "total_net": 221,
-      "themes": [
-        "IC設計"
-      ],
-      "foreign_ratio": 1.298,
-      "trust_ratio": -0.009
-    },
-    {
-      "date": "20261225",
-      "symbol": "6270",
-      "name": "倍微",
-      "foreign_net": 91,
-      "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": 92,
-      "themes": [
-        "半導體封測"
-      ],
-      "foreign_ratio": 1.261,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "8932",
-      "name": "智通*",
-      "foreign_net": 443,
-      "trust_net": 0,
-      "dealer_net": -91,
-      "total_net": 352,
+      "date": "20261228",
+      "symbol": "8422",
+      "name": "可寧衛*",
+      "foreign_net": 1169,
+      "trust_net": -740,
+      "dealer_net": -10,
+      "total_net": 419,
       "themes": [
         "其他類股"
       ],
-      "foreign_ratio": 1.238,
+      "foreign_ratio": 0.086,
+      "trust_ratio": -0.055
+    },
+    {
+      "date": "20261228",
+      "symbol": "2006",
+      "name": "東和鋼鐵",
+      "foreign_net": 1166,
+      "trust_net": 330,
+      "dealer_net": 36,
+      "total_net": 1532,
+      "themes": [
+        "鋼鐵"
+      ],
+      "foreign_ratio": 0.16,
+      "trust_ratio": 0.045
+    },
+    {
+      "date": "20261228",
+      "symbol": "6191",
+      "name": "精成科",
+      "foreign_net": 1122,
+      "trust_net": -991,
+      "dealer_net": 20,
+      "total_net": 152,
+      "themes": [
+        "PCB"
+      ],
+      "foreign_ratio": 0.225,
+      "trust_ratio": -0.198
+    },
+    {
+      "date": "20261228",
+      "symbol": "2408",
+      "name": "南亞科",
+      "foreign_net": 1107,
+      "trust_net": -64,
+      "dealer_net": 82,
+      "total_net": 1125,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.032,
+      "trust_ratio": -0.002
+    },
+    {
+      "date": "20261228",
+      "symbol": "5469",
+      "name": "瀚宇博",
+      "foreign_net": 1091,
+      "trust_net": -1435,
+      "dealer_net": 2,
+      "total_net": -342,
+      "themes": [
+        "IC載板"
+      ],
+      "foreign_ratio": 0.224,
+      "trust_ratio": -0.295
+    },
+    {
+      "date": "20261228",
+      "symbol": "009817",
+      "name": "國泰日本不動產",
+      "foreign_net": 1047,
+      "trust_net": 0,
+      "dealer_net": -688,
+      "total_net": 359,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "4303",
-      "name": "信立",
-      "foreign_net": 115,
+      "date": "20261228",
+      "symbol": "3605",
+      "name": "宏致",
+      "foreign_net": 1046,
+      "trust_net": 0,
+      "dealer_net": -370,
+      "total_net": 676,
+      "themes": [
+        "PCB"
+      ],
+      "foreign_ratio": 0.599,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "5434",
+      "name": "崇越",
+      "foreign_net": 1013,
+      "trust_net": -925,
+      "dealer_net": 1,
+      "total_net": 88,
+      "themes": [
+        "電子通路"
+      ],
+      "foreign_ratio": 0.523,
+      "trust_ratio": -0.478
+    },
+    {
+      "date": "20261228",
+      "symbol": "00989B",
+      "name": "台新美國非投等債",
+      "foreign_net": 1007,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": 115,
+      "total_net": 1007,
       "themes": [
-        "其他類股"
+        "ETF/債券"
       ],
-      "foreign_ratio": 1.216,
+      "foreign_ratio": 0.0,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "5457",
-      "name": "宣德",
-      "foreign_net": 234,
+      "date": "20261228",
+      "symbol": "9933",
+      "name": "中鼎",
+      "foreign_net": 953,
       "trust_net": 0,
-      "dealer_net": -30,
-      "total_net": 203,
+      "dealer_net": 224,
+      "total_net": 1177,
       "themes": [
-        "其他類股"
+        "其他"
       ],
-      "foreign_ratio": 1.191,
+      "foreign_ratio": 0.106,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "3498",
-      "name": "陽程",
-      "foreign_net": 72,
+      "date": "20261228",
+      "symbol": "00722B",
+      "name": "群益投資級電信債",
+      "foreign_net": 901,
       "trust_net": 0,
-      "dealer_net": -24,
-      "total_net": 48,
+      "dealer_net": -904,
+      "total_net": -3,
       "themes": [
-        "PCB"
+        "ETF/債券"
       ],
-      "foreign_ratio": 1.175,
+      "foreign_ratio": 0.0,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "5353",
-      "name": "台林",
-      "foreign_net": 88,
+      "date": "20261228",
+      "symbol": "2458",
+      "name": "義隆",
+      "foreign_net": 846,
+      "trust_net": -1855,
+      "dealer_net": 3,
+      "total_net": -1006,
+      "themes": [
+        "半導體"
+      ],
+      "foreign_ratio": 0.278,
+      "trust_ratio": -0.61
+    },
+    {
+      "date": "20261228",
+      "symbol": "3023",
+      "name": "信邦",
+      "foreign_net": 820,
+      "trust_net": -1414,
+      "dealer_net": -5,
+      "total_net": -598,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.342,
+      "trust_ratio": -0.589
+    },
+    {
+      "date": "20261228",
+      "symbol": "6182",
+      "name": "合晶",
+      "foreign_net": 777,
+      "trust_net": 0,
+      "dealer_net": -151,
+      "total_net": 626,
+      "themes": [
+        "矽晶圓"
+      ],
+      "foreign_ratio": 1.309,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6214",
+      "name": "精誠",
+      "foreign_net": 724,
+      "trust_net": -74,
+      "dealer_net": -55,
+      "total_net": 594,
+      "themes": [
+        "資訊服務"
+      ],
+      "foreign_ratio": 0.266,
+      "trust_ratio": -0.027
+    },
+    {
+      "date": "20261228",
+      "symbol": "00666R",
+      "name": "富邦恒生國企反1",
+      "foreign_net": 711,
+      "trust_net": 0,
+      "dealer_net": -710,
+      "total_net": 1,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3379",
+      "name": "彬台",
+      "foreign_net": 705,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 705,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": 18.532,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "00968B",
+      "name": "元大優息投等債",
+      "foreign_net": 693,
+      "trust_net": 0,
+      "dealer_net": -594,
+      "total_net": 99,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "2367",
+      "name": "燿華",
+      "foreign_net": 678,
+      "trust_net": 0,
+      "dealer_net": 31,
+      "total_net": 709,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.096,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3051",
+      "name": "力特",
+      "foreign_net": 675,
       "trust_net": 0,
       "dealer_net": -5,
-      "total_net": 83,
+      "total_net": 670,
       "themes": [
-        "被動元件"
+        "光電"
       ],
-      "foreign_ratio": 1.161,
+      "foreign_ratio": 0.404,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "2221",
-      "name": "大甲",
-      "foreign_net": 49,
+      "date": "20261228",
+      "symbol": "00984B",
+      "name": "大華優利美A債15",
+      "foreign_net": 668,
       "trust_net": 0,
-      "dealer_net": 1,
-      "total_net": 50,
+      "dealer_net": -674,
+      "total_net": -6,
       "themes": [
-        "其他類股"
+        "ETF/債券"
       ],
-      "foreign_ratio": 1.158,
+      "foreign_ratio": 0.0,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "5340",
-      "name": "建榮",
-      "foreign_net": 208,
+      "date": "20261228",
+      "symbol": "6697",
+      "name": "東捷資訊",
+      "foreign_net": 654,
       "trust_net": 0,
-      "dealer_net": 2,
-      "total_net": 210,
-      "themes": [
-        "PCB"
-      ],
-      "foreign_ratio": 1.067,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "3597",
-      "name": "映興",
-      "foreign_net": 40,
-      "trust_net": 0,
-      "dealer_net": 2,
-      "total_net": 42,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 1.019,
-      "trust_ratio": 0.0
-    },
-    {
-      "date": "20261225",
-      "symbol": "6207",
-      "name": "雷科",
-      "foreign_net": 81,
-      "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 81,
+      "dealer_net": 11,
+      "total_net": 665,
       "themes": [
         "電子科技"
       ],
-      "foreign_ratio": 1.016,
+      "foreign_ratio": 23.936,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "4160",
-      "name": "訊聯基因",
-      "foreign_net": 27,
+      "date": "20261228",
+      "symbol": "6263",
+      "name": "普萊德",
+      "foreign_net": 635,
+      "trust_net": 47,
+      "dealer_net": 5,
+      "total_net": 687,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 10.16,
+      "trust_ratio": 0.752
+    },
+    {
+      "date": "20261228",
+      "symbol": "00751B",
+      "name": "元大AAA至A公司債",
+      "foreign_net": 633,
       "trust_net": 0,
-      "dealer_net": 0,
-      "total_net": 27,
+      "dealer_net": -617,
+      "total_net": 16,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3081",
+      "name": "聯亞",
+      "foreign_net": 542,
+      "trust_net": -126,
+      "dealer_net": 29,
+      "total_net": 445,
+      "themes": [
+        "矽光子/光通訊"
+      ],
+      "foreign_ratio": 5.858,
+      "trust_ratio": -1.362
+    },
+    {
+      "date": "20261228",
+      "symbol": "00916",
+      "name": "國泰全球品牌50",
+      "foreign_net": 538,
+      "trust_net": 0,
+      "dealer_net": -183,
+      "total_net": 355,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    }
+  ],
+  "trust_surges": [
+    {
+      "date": "20261228",
+      "symbol": "2887",
+      "name": "台新新光金",
+      "foreign_net": -27095,
+      "trust_net": 19678,
+      "dealer_net": 2339,
+      "total_net": -5078,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": -0.109,
+      "trust_ratio": 0.079
+    },
+    {
+      "date": "20261228",
+      "symbol": "2356",
+      "name": "英業達",
+      "foreign_net": -6757,
+      "trust_net": 7691,
+      "dealer_net": 177,
+      "total_net": 1112,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.188,
+      "trust_ratio": 0.214
+    },
+    {
+      "date": "20261228",
+      "symbol": "2376",
+      "name": "技嘉",
+      "foreign_net": -3796,
+      "trust_net": 6916,
+      "dealer_net": -49,
+      "total_net": 3071,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.567,
+      "trust_ratio": 1.032
+    },
+    {
+      "date": "20261228",
+      "symbol": "2353",
+      "name": "宏碁",
+      "foreign_net": -1826,
+      "trust_net": 5491,
+      "dealer_net": 150,
+      "total_net": 3815,
+      "themes": [
+        "電腦及週邊"
+      ],
+      "foreign_ratio": -0.06,
+      "trust_ratio": 0.18
+    },
+    {
+      "date": "20261228",
+      "symbol": "4938",
+      "name": "和碩",
+      "foreign_net": -1451,
+      "trust_net": 5107,
+      "dealer_net": 284,
+      "total_net": 3940,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.054,
+      "trust_ratio": 0.19
+    },
+    {
+      "date": "20261228",
+      "symbol": "5347",
+      "name": "世界",
+      "foreign_net": -3473,
+      "trust_net": 4485,
+      "dealer_net": 65,
+      "total_net": 1077,
+      "themes": [
+        "晶圓代工"
+      ],
+      "foreign_ratio": -1.86,
+      "trust_ratio": 2.402
+    },
+    {
+      "date": "20261228",
+      "symbol": "2105",
+      "name": "正新",
+      "foreign_net": -18644,
+      "trust_net": 3053,
+      "dealer_net": 121,
+      "total_net": -15470,
+      "themes": [
+        "橡膠"
+      ],
+      "foreign_ratio": -0.575,
+      "trust_ratio": 0.094
+    },
+    {
+      "date": "20261228",
+      "symbol": "2883",
+      "name": "凱基金",
+      "foreign_net": -8587,
+      "trust_net": 3015,
+      "dealer_net": 633,
+      "total_net": -4939,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": -0.051,
+      "trust_ratio": 0.018
+    },
+    {
+      "date": "20261228",
+      "symbol": "8069",
+      "name": "元太",
+      "foreign_net": -2100,
+      "trust_net": 2575,
+      "dealer_net": 102,
+      "total_net": 576,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -1.819,
+      "trust_ratio": 2.231
+    },
+    {
+      "date": "20261228",
+      "symbol": "6488",
+      "name": "環球晶",
+      "foreign_net": -1707,
+      "trust_net": 2498,
+      "dealer_net": -41,
+      "total_net": 750,
+      "themes": [
+        "矽晶圓"
+      ],
+      "foreign_ratio": -3.57,
+      "trust_ratio": 5.225
+    },
+    {
+      "date": "20261228",
+      "symbol": "00713",
+      "name": "元大台灣高息低波",
+      "foreign_net": -30,
+      "trust_net": 2320,
+      "dealer_net": -3696,
+      "total_net": -1406,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "2316",
+      "name": "楠梓電",
+      "foreign_net": -405,
+      "trust_net": 1850,
+      "dealer_net": -17,
+      "total_net": 1428,
+      "themes": [
+        "PCB"
+      ],
+      "foreign_ratio": -0.222,
+      "trust_ratio": 1.012
+    },
+    {
+      "date": "20261228",
+      "symbol": "2606",
+      "name": "裕民",
+      "foreign_net": -1853,
+      "trust_net": 1677,
+      "dealer_net": -89,
+      "total_net": -265,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": -0.219,
+      "trust_ratio": 0.198
+    },
+    {
+      "date": "20261228",
+      "symbol": "8299",
+      "name": "群聯",
+      "foreign_net": -425,
+      "trust_net": 1319,
+      "dealer_net": -98,
+      "total_net": 797,
+      "themes": [
+        "IC設計"
+      ],
+      "foreign_ratio": -1.922,
+      "trust_ratio": 5.966
+    },
+    {
+      "date": "20261228",
+      "symbol": "3090",
+      "name": "日電貿",
+      "foreign_net": -736,
+      "trust_net": 1223,
+      "dealer_net": 31,
+      "total_net": 519,
+      "themes": [
+        "電子零組件"
+      ],
+      "foreign_ratio": -0.256,
+      "trust_ratio": 0.425
+    },
+    {
+      "date": "20261228",
+      "symbol": "2385",
+      "name": "群光",
+      "foreign_net": -70,
+      "trust_net": 925,
+      "dealer_net": 140,
+      "total_net": 996,
+      "themes": [
+        "電子零組件"
+      ],
+      "foreign_ratio": -0.009,
+      "trust_ratio": 0.122
+    },
+    {
+      "date": "20261228",
+      "symbol": "2330",
+      "name": "台積電",
+      "foreign_net": -806,
+      "trust_net": 919,
+      "dealer_net": 75,
+      "total_net": 189,
+      "themes": [
+        "晶圓代工"
+      ],
+      "foreign_ratio": -0.003,
+      "trust_ratio": 0.004
+    },
+    {
+      "date": "20261228",
+      "symbol": "0056",
+      "name": "元大高股息",
+      "foreign_net": -5153,
+      "trust_net": 805,
+      "dealer_net": -13989,
+      "total_net": -18336,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3711",
+      "name": "日月光投控",
+      "foreign_net": -3714,
+      "trust_net": 732,
+      "dealer_net": -17,
+      "total_net": -2999,
+      "themes": [
+        "半導體封測"
+      ],
+      "foreign_ratio": -0.083,
+      "trust_ratio": 0.016
+    },
+    {
+      "date": "20261228",
+      "symbol": "2357",
+      "name": "華碩",
+      "foreign_net": -468,
+      "trust_net": 715,
+      "dealer_net": 40,
+      "total_net": 287,
+      "themes": [
+        "電腦及週邊"
+      ],
+      "foreign_ratio": -0.063,
+      "trust_ratio": 0.096
+    },
+    {
+      "date": "20261228",
+      "symbol": "1802",
+      "name": "台玻",
+      "foreign_net": 2299,
+      "trust_net": 709,
+      "dealer_net": 158,
+      "total_net": 3166,
+      "themes": [
+        "玻璃陶瓷"
+      ],
+      "foreign_ratio": 0.079,
+      "trust_ratio": 0.024
+    },
+    {
+      "date": "20261228",
+      "symbol": "2404",
+      "name": "漢唐",
+      "foreign_net": -325,
+      "trust_net": 557,
+      "dealer_net": -10,
+      "total_net": 222,
+      "themes": [
+        "半導體設備"
+      ],
+      "foreign_ratio": -0.171,
+      "trust_ratio": 0.292
+    },
+    {
+      "date": "20261228",
+      "symbol": "6446",
+      "name": "藥華藥",
+      "foreign_net": -823,
+      "trust_net": 469,
+      "dealer_net": 15,
+      "total_net": -339,
       "themes": [
         "生技醫療"
       ],
-      "foreign_ratio": 1.012,
+      "foreign_ratio": -0.216,
+      "trust_ratio": 0.123
+    },
+    {
+      "date": "20261228",
+      "symbol": "6176",
+      "name": "瑞儀",
+      "foreign_net": -331,
+      "trust_net": 442,
+      "dealer_net": 16,
+      "total_net": 127,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": -0.071,
+      "trust_ratio": 0.095
+    },
+    {
+      "date": "20261228",
+      "symbol": "00697B",
+      "name": "元大美債7-10",
+      "foreign_net": 0,
+      "trust_net": 404,
+      "dealer_net": -503,
+      "total_net": -99,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "6263",
-      "name": "普萊德",
-      "foreign_net": 63,
-      "trust_net": 0,
-      "dealer_net": -79,
-      "total_net": -16,
+      "date": "20261228",
+      "symbol": "1795",
+      "name": "美時",
+      "foreign_net": -1408,
+      "trust_net": 397,
+      "dealer_net": 101,
+      "total_net": -910,
+      "themes": [
+        "生技醫療"
+      ],
+      "foreign_ratio": -0.528,
+      "trust_ratio": 0.149
+    },
+    {
+      "date": "20261228",
+      "symbol": "00719B",
+      "name": "元大美債1-3",
+      "foreign_net": 169,
+      "trust_net": 384,
+      "dealer_net": -1091,
+      "total_net": -538,
+      "themes": [
+        "ETF/債券"
+      ],
+      "foreign_ratio": 0.0,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "1402",
+      "name": "遠東新",
+      "foreign_net": -49,
+      "trust_net": 371,
+      "dealer_net": 6,
+      "total_net": 329,
+      "themes": [
+        "紡織纖維"
+      ],
+      "foreign_ratio": -0.001,
+      "trust_ratio": 0.007
+    },
+    {
+      "date": "20261228",
+      "symbol": "3529",
+      "name": "力旺",
+      "foreign_net": -244,
+      "trust_net": 314,
+      "dealer_net": -34,
+      "total_net": 37,
+      "themes": [
+        "IP/IC設計"
+      ],
+      "foreign_ratio": -3.267,
+      "trust_ratio": 4.204
+    },
+    {
+      "date": "20261228",
+      "symbol": "9939",
+      "name": "宏全",
+      "foreign_net": -257,
+      "trust_net": 308,
+      "dealer_net": 148,
+      "total_net": 200,
+      "themes": [
+        "其他"
+      ],
+      "foreign_ratio": -0.087,
+      "trust_ratio": 0.104
+    },
+    {
+      "date": "20261228",
+      "symbol": "9934",
+      "name": "成霖",
+      "foreign_net": -52,
+      "trust_net": 300,
+      "dealer_net": -2,
+      "total_net": 246,
       "themes": [
         "其他類股"
       ],
-      "foreign_ratio": 1.008,
+      "foreign_ratio": -0.013,
+      "trust_ratio": 0.073
+    },
+    {
+      "date": "20261228",
+      "symbol": "2634",
+      "name": "漢翔",
+      "foreign_net": -1577,
+      "trust_net": 297,
+      "dealer_net": -28,
+      "total_net": -1308,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": -0.167,
+      "trust_ratio": 0.032
+    },
+    {
+      "date": "20261228",
+      "symbol": "6782",
+      "name": "視陽",
+      "foreign_net": -248,
+      "trust_net": 266,
+      "dealer_net": -19,
+      "total_net": -1,
+      "themes": [
+        "生技醫療"
+      ],
+      "foreign_ratio": -0.394,
+      "trust_ratio": 0.422
+    },
+    {
+      "date": "20261228",
+      "symbol": "5536",
+      "name": "聖暉*",
+      "foreign_net": -170,
+      "trust_net": 242,
+      "dealer_net": -4,
+      "total_net": 67,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -1.37,
+      "trust_ratio": 1.95
+    },
+    {
+      "date": "20261228",
+      "symbol": "3078",
+      "name": "僑威",
+      "foreign_net": -80,
+      "trust_net": 225,
+      "dealer_net": 4,
+      "total_net": 149,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": -0.352,
+      "trust_ratio": 0.989
+    },
+    {
+      "date": "20261228",
+      "symbol": "3653",
+      "name": "健策",
+      "foreign_net": -172,
+      "trust_net": 214,
+      "dealer_net": -17,
+      "total_net": 25,
+      "themes": [
+        "散熱"
+      ],
+      "foreign_ratio": -0.117,
+      "trust_ratio": 0.146
+    },
+    {
+      "date": "20261228",
+      "symbol": "3209",
+      "name": "全科",
+      "foreign_net": -173,
+      "trust_net": 174,
+      "dealer_net": -1,
+      "total_net": -1,
+      "themes": [
+        "電子通路"
+      ],
+      "foreign_ratio": -0.073,
+      "trust_ratio": 0.074
+    },
+    {
+      "date": "20261228",
+      "symbol": "3008",
+      "name": "大立光",
+      "foreign_net": -136,
+      "trust_net": 172,
+      "dealer_net": 1,
+      "total_net": 36,
+      "themes": [
+        "矽光子/光通訊"
+      ],
+      "foreign_ratio": -0.104,
+      "trust_ratio": 0.132
+    },
+    {
+      "date": "20261228",
+      "symbol": "2324",
+      "name": "仁寶",
+      "foreign_net": -1153,
+      "trust_net": 169,
+      "dealer_net": 190,
+      "total_net": -794,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.026,
+      "trust_ratio": 0.004
+    },
+    {
+      "date": "20261228",
+      "symbol": "2420",
+      "name": "新巨",
+      "foreign_net": -170,
+      "trust_net": 160,
+      "dealer_net": 0,
+      "total_net": -10,
+      "themes": [
+        "電子零組件"
+      ],
+      "foreign_ratio": -0.111,
+      "trust_ratio": 0.105
+    },
+    {
+      "date": "20261228",
+      "symbol": "6223",
+      "name": "旺矽",
+      "foreign_net": 84,
+      "trust_net": 156,
+      "dealer_net": 2,
+      "total_net": 243,
+      "themes": [
+        "半導體封測"
+      ],
+      "foreign_ratio": 0.857,
+      "trust_ratio": 1.592
+    },
+    {
+      "date": "20261228",
+      "symbol": "6188",
+      "name": "廣明",
+      "foreign_net": -68,
+      "trust_net": 155,
+      "dealer_net": 2,
+      "total_net": 90,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -0.244,
+      "trust_ratio": 0.557
+    },
+    {
+      "date": "20261228",
+      "symbol": "3680",
+      "name": "家登",
+      "foreign_net": -516,
+      "trust_net": 145,
+      "dealer_net": 41,
+      "total_net": -330,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -5.37,
+      "trust_ratio": 1.509
+    },
+    {
+      "date": "20261228",
+      "symbol": "8050",
+      "name": "廣積",
+      "foreign_net": -663,
+      "trust_net": 139,
+      "dealer_net": -220,
+      "total_net": -744,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -3.231,
+      "trust_ratio": 0.677
+    },
+    {
+      "date": "20261228",
+      "symbol": "2441",
+      "name": "超豐",
+      "foreign_net": -144,
+      "trust_net": 137,
+      "dealer_net": -88,
+      "total_net": -95,
+      "themes": [
+        "半導體封測"
+      ],
+      "foreign_ratio": -0.025,
+      "trust_ratio": 0.024
+    },
+    {
+      "date": "20261228",
+      "symbol": "2206",
+      "name": "三陽工業",
+      "foreign_net": -362,
+      "trust_net": 130,
+      "dealer_net": 0,
+      "total_net": -232,
+      "themes": [
+        "汽車"
+      ],
+      "foreign_ratio": -0.046,
+      "trust_ratio": 0.017
+    },
+    {
+      "date": "20261228",
+      "symbol": "8454",
+      "name": "富邦媒",
+      "foreign_net": -262,
+      "trust_net": 116,
+      "dealer_net": 2,
+      "total_net": -144,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -0.099,
+      "trust_ratio": 0.044
+    },
+    {
+      "date": "20261228",
+      "symbol": "6277",
+      "name": "宏正",
+      "foreign_net": 153,
+      "trust_net": 110,
+      "dealer_net": 0,
+      "total_net": 263,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.128,
+      "trust_ratio": 0.092
+    }
+  ],
+  "top_foreign_ratio": [
+    {
+      "date": "20261228",
+      "symbol": "6697",
+      "name": "東捷資訊",
+      "foreign_net": 654,
+      "trust_net": 0,
+      "dealer_net": 11,
+      "total_net": 665,
+      "themes": [
+        "電子科技"
+      ],
+      "foreign_ratio": 23.936,
       "trust_ratio": 0.0
     },
     {
-      "date": "20261225",
-      "symbol": "7715",
-      "name": "裕山",
-      "foreign_net": 32,
+      "date": "20261228",
+      "symbol": "5490",
+      "name": "同亨",
+      "foreign_net": 1976,
+      "trust_net": 0,
+      "dealer_net": 3,
+      "total_net": 1979,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": 20.551,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3379",
+      "name": "彬台",
+      "foreign_net": 705,
       "trust_net": 0,
       "dealer_net": 0,
-      "total_net": 32,
+      "total_net": 705,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": 18.532,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "7767",
+      "name": "仁大資訊",
+      "foreign_net": 427,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 427,
+      "themes": [
+        "電子科技"
+      ],
+      "foreign_ratio": 14.186,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3441",
+      "name": "聯一光",
+      "foreign_net": 519,
+      "trust_net": 0,
+      "dealer_net": 13,
+      "total_net": 532,
+      "themes": [
+        "光電/光通訊"
+      ],
+      "foreign_ratio": 12.962,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6690",
+      "name": "安碁資訊",
+      "foreign_net": 382,
+      "trust_net": 0,
+      "dealer_net": -59,
+      "total_net": 323,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": 12.733,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6727",
+      "name": "亞泰金屬",
+      "foreign_net": 339,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": 339,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 12.61,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "5212",
+      "name": "凌網",
+      "foreign_net": 354,
+      "trust_net": 0,
+      "dealer_net": 3,
+      "total_net": 357,
+      "themes": [
+        "PCB"
+      ],
+      "foreign_ratio": 10.221,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6263",
+      "name": "普萊德",
+      "foreign_net": 635,
+      "trust_net": 47,
+      "dealer_net": 5,
+      "total_net": 687,
       "themes": [
         "其他類股"
       ],
-      "foreign_ratio": 0.977,
+      "foreign_ratio": 10.16,
+      "trust_ratio": 0.752
+    },
+    {
+      "date": "20261228",
+      "symbol": "6150",
+      "name": "撼訊",
+      "foreign_net": 452,
+      "trust_net": 0,
+      "dealer_net": -1,
+      "total_net": 451,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": 9.349,
       "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6510",
+      "name": "精測",
+      "foreign_net": 267,
+      "trust_net": -24,
+      "dealer_net": 6,
+      "total_net": 249,
+      "themes": [
+        "PCB"
+      ],
+      "foreign_ratio": 8.12,
+      "trust_ratio": -0.73
+    },
+    {
+      "date": "20261228",
+      "symbol": "6865",
+      "name": "偉康科技",
+      "foreign_net": 117,
+      "trust_net": 0,
+      "dealer_net": -69,
+      "total_net": 48,
+      "themes": [
+        "電子科技"
+      ],
+      "foreign_ratio": 7.386,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3264",
+      "name": "欣銓",
+      "foreign_net": 3522,
+      "trust_net": -3350,
+      "dealer_net": 47,
+      "total_net": 219,
+      "themes": [
+        "記憶體"
+      ],
+      "foreign_ratio": 7.185,
+      "trust_ratio": -6.834
+    },
+    {
+      "date": "20261228",
+      "symbol": "2061",
+      "name": "風青",
+      "foreign_net": 396,
+      "trust_net": 0,
+      "dealer_net": 23,
+      "total_net": 419,
+      "themes": [
+        "重電/電力系統"
+      ],
+      "foreign_ratio": 6.902,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "7777",
+      "name": "能率亞洲",
+      "foreign_net": 1257,
+      "trust_net": 0,
+      "dealer_net": 17,
+      "total_net": 1274,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 6.888,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "4979",
+      "name": "華星光",
+      "foreign_net": 925,
+      "trust_net": -200,
+      "dealer_net": -1,
+      "total_net": 724,
+      "themes": [
+        "矽光子/光通訊"
+      ],
+      "foreign_ratio": 6.498,
+      "trust_ratio": -1.405
+    },
+    {
+      "date": "20261228",
+      "symbol": "3081",
+      "name": "聯亞",
+      "foreign_net": 542,
+      "trust_net": -126,
+      "dealer_net": 29,
+      "total_net": 445,
+      "themes": [
+        "矽光子/光通訊"
+      ],
+      "foreign_ratio": 5.858,
+      "trust_ratio": -1.362
+    },
+    {
+      "date": "20261228",
+      "symbol": "8272",
+      "name": "全景軟體",
+      "foreign_net": 98,
+      "trust_net": 0,
+      "dealer_net": 7,
+      "total_net": 105,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 5.159,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "7714",
+      "name": "創泓科技",
+      "foreign_net": 98,
+      "trust_net": 0,
+      "dealer_net": -3,
+      "total_net": 95,
+      "themes": [
+        "電子科技"
+      ],
+      "foreign_ratio": 4.667,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "5274",
+      "name": "信驊",
+      "foreign_net": 162,
+      "trust_net": -25,
+      "dealer_net": 1,
+      "total_net": 138,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 4.285,
+      "trust_ratio": -0.661
+    },
+    {
+      "date": "20261228",
+      "symbol": "6148",
+      "name": "驊宏資",
+      "foreign_net": 197,
+      "trust_net": 0,
+      "dealer_net": 1,
+      "total_net": 198,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 4.227,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3293",
+      "name": "鈊象",
+      "foreign_net": 1116,
+      "trust_net": -1253,
+      "dealer_net": 3,
+      "total_net": -134,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 3.96,
+      "trust_ratio": -4.446
+    },
+    {
+      "date": "20261228",
+      "symbol": "7734",
+      "name": "印能科技",
+      "foreign_net": 106,
+      "trust_net": -46,
+      "dealer_net": -2,
+      "total_net": 59,
+      "themes": [
+        "電子科技"
+      ],
+      "foreign_ratio": 3.786,
+      "trust_ratio": -1.643
+    },
+    {
+      "date": "20261228",
+      "symbol": "4966",
+      "name": "譜瑞-KY",
+      "foreign_net": 296,
+      "trust_net": -373,
+      "dealer_net": -8,
+      "total_net": -85,
+      "themes": [
+        "IC設計"
+      ],
+      "foreign_ratio": 3.749,
+      "trust_ratio": -4.724
+    },
+    {
+      "date": "20261228",
+      "symbol": "1815",
+      "name": "富喬",
+      "foreign_net": 2136,
+      "trust_net": -2885,
+      "dealer_net": -34,
+      "total_net": -782,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": 3.648,
+      "trust_ratio": -4.927
+    },
+    {
+      "date": "20261228",
+      "symbol": "6140",
+      "name": "訊達",
+      "foreign_net": 195,
+      "trust_net": 0,
+      "dealer_net": 9,
+      "total_net": 204,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 3.552,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3211",
+      "name": "順達",
+      "foreign_net": 544,
+      "trust_net": -1004,
+      "dealer_net": 64,
+      "total_net": -396,
+      "themes": [
+        "IC載板"
+      ],
+      "foreign_ratio": 3.523,
+      "trust_ratio": -6.502
+    },
+    {
+      "date": "20261228",
+      "symbol": "3227",
+      "name": "原相",
+      "foreign_net": 517,
+      "trust_net": -65,
+      "dealer_net": -24,
+      "total_net": 427,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 3.435,
+      "trust_ratio": -0.432
+    },
+    {
+      "date": "20261228",
+      "symbol": "3594",
+      "name": "磐儀",
+      "foreign_net": 328,
+      "trust_net": 0,
+      "dealer_net": -6,
+      "total_net": 322,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 3.419,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6231",
+      "name": "系微",
+      "foreign_net": 146,
+      "trust_net": 84,
+      "dealer_net": -12,
+      "total_net": 217,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 3.198,
+      "trust_ratio": 1.84
+    },
+    {
+      "date": "20261228",
+      "symbol": "6538",
+      "name": "倉和",
+      "foreign_net": 114,
+      "trust_net": 0,
+      "dealer_net": -40,
+      "total_net": 73,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 2.994,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3163",
+      "name": "波若威",
+      "foreign_net": 230,
+      "trust_net": -274,
+      "dealer_net": 16,
+      "total_net": -27,
+      "themes": [
+        "矽光子/光通訊"
+      ],
+      "foreign_ratio": 2.856,
+      "trust_ratio": -3.402
+    },
+    {
+      "date": "20261228",
+      "symbol": "7547",
+      "name": "碩網",
+      "foreign_net": 96,
+      "trust_net": 0,
+      "dealer_net": 4,
+      "total_net": 100,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 2.855,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6190",
+      "name": "萬泰科",
+      "foreign_net": 527,
+      "trust_net": 0,
+      "dealer_net": -11,
+      "total_net": 516,
+      "themes": [
+        "電子科技"
+      ],
+      "foreign_ratio": 2.808,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6187",
+      "name": "萬潤",
+      "foreign_net": 273,
+      "trust_net": -234,
+      "dealer_net": -4,
+      "total_net": 36,
+      "themes": [
+        "先進封裝"
+      ],
+      "foreign_ratio": 2.78,
+      "trust_ratio": -2.383
+    },
+    {
+      "date": "20261228",
+      "symbol": "4971",
+      "name": "IET-KY",
+      "foreign_net": 110,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 111,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 2.751,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "8071",
+      "name": "能率網通",
+      "foreign_net": 161,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 161,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 2.68,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3570",
+      "name": "大塚",
+      "foreign_net": 45,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 45,
+      "themes": [
+        "半導體封測"
+      ],
+      "foreign_ratio": 2.632,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3685",
+      "name": "元創精密",
+      "foreign_net": 201,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 202,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 2.526,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "8088",
+      "name": "品安",
+      "foreign_net": 145,
+      "trust_net": 0,
+      "dealer_net": 0,
+      "total_net": 145,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 2.38,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "4747",
+      "name": "強生*",
+      "foreign_net": 108,
+      "trust_net": 0,
+      "dealer_net": 2,
+      "total_net": 110,
+      "themes": [
+        "生技醫療"
+      ],
+      "foreign_ratio": 2.376,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "3131",
+      "name": "弘塑",
+      "foreign_net": 69,
+      "trust_net": -12,
+      "dealer_net": -1,
+      "total_net": 56,
+      "themes": [
+        "先進封裝設備"
+      ],
+      "foreign_ratio": 2.325,
+      "trust_ratio": -0.404
+    },
+    {
+      "date": "20261228",
+      "symbol": "8099",
+      "name": "大世科",
+      "foreign_net": 224,
+      "trust_net": 0,
+      "dealer_net": 13,
+      "total_net": 237,
+      "themes": [
+        "電子科技"
+      ],
+      "foreign_ratio": 2.238,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "8358",
+      "name": "金居",
+      "foreign_net": 521,
+      "trust_net": -11,
+      "dealer_net": 289,
+      "total_net": 799,
+      "themes": [
+        "PCB/銅箔"
+      ],
+      "foreign_ratio": 2.063,
+      "trust_ratio": -0.044
+    },
+    {
+      "date": "20261228",
+      "symbol": "4533",
+      "name": "協易機",
+      "foreign_net": 313,
+      "trust_net": 0,
+      "dealer_net": 1,
+      "total_net": 314,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 1.976,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6548",
+      "name": "長科*",
+      "foreign_net": 1874,
+      "trust_net": -2106,
+      "dealer_net": -24,
+      "total_net": -256,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 1.972,
+      "trust_ratio": -2.216
+    },
+    {
+      "date": "20261228",
+      "symbol": "3691",
+      "name": "碩禾",
+      "foreign_net": 176,
+      "trust_net": 0,
+      "dealer_net": -4,
+      "total_net": 172,
+      "themes": [
+        "半導體封測"
+      ],
+      "foreign_ratio": 1.915,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "6590",
+      "name": "普鴻",
+      "foreign_net": 47,
+      "trust_net": 0,
+      "dealer_net": 37,
+      "total_net": 84,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 1.883,
+      "trust_ratio": 0.0
+    },
+    {
+      "date": "20261228",
+      "symbol": "5457",
+      "name": "宣德",
+      "foreign_net": 365,
+      "trust_net": -4,
+      "dealer_net": 16,
+      "total_net": 376,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 1.858,
+      "trust_ratio": -0.02
+    },
+    {
+      "date": "20261228",
+      "symbol": "5388",
+      "name": "中磊",
+      "foreign_net": 5610,
+      "trust_net": 117,
+      "dealer_net": 88,
+      "total_net": 5815,
+      "themes": [
+        "低軌衛星"
+      ],
+      "foreign_ratio": 1.843,
+      "trust_ratio": 0.038
     }
   ],
   "top_trust_ratio": [
     {
-      "date": "20261225",
-      "symbol": "3260",
-      "name": "威剛",
-      "foreign_net": -1116,
-      "trust_net": 2936,
-      "dealer_net": -416,
-      "total_net": 1404,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": -3.388,
-      "trust_ratio": 8.913
-    },
-    {
-      "date": "20261225",
-      "symbol": "6231",
-      "name": "系微",
-      "foreign_net": -60,
-      "trust_net": 155,
-      "dealer_net": 5,
-      "total_net": 99,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": -1.314,
-      "trust_ratio": 3.395
-    },
-    {
-      "date": "20261225",
-      "symbol": "6922",
-      "name": "宸曜",
-      "foreign_net": 132,
-      "trust_net": 77,
-      "dealer_net": -3,
-      "total_net": 206,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 4.861,
-      "trust_ratio": 2.836
-    },
-    {
-      "date": "20261225",
-      "symbol": "5263",
-      "name": "智崴",
-      "foreign_net": -6,
-      "trust_net": 193,
-      "dealer_net": -2,
-      "total_net": 185,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": -0.081,
-      "trust_ratio": 2.61
-    },
-    {
-      "date": "20261225",
-      "symbol": "4174",
-      "name": "浩鼎",
-      "foreign_net": -386,
-      "trust_net": 265,
-      "dealer_net": 27,
-      "total_net": -94,
-      "themes": [
-        "生技醫療"
-      ],
-      "foreign_ratio": -2.934,
-      "trust_ratio": 2.014
-    },
-    {
-      "date": "20261225",
-      "symbol": "3529",
-      "name": "力旺",
-      "foreign_net": 172,
-      "trust_net": 140,
-      "dealer_net": 58,
-      "total_net": 369,
-      "themes": [
-        "IP/IC設計"
-      ],
-      "foreign_ratio": 2.303,
-      "trust_ratio": 1.875
-    },
-    {
-      "date": "20261225",
-      "symbol": "6121",
-      "name": "新普",
-      "foreign_net": -129,
-      "trust_net": 298,
-      "dealer_net": 6,
-      "total_net": 174,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": -0.697,
-      "trust_ratio": 1.611
-    },
-    {
-      "date": "20261225",
-      "symbol": "6147",
-      "name": "頎邦",
-      "foreign_net": -1065,
-      "trust_net": 960,
-      "dealer_net": 36,
-      "total_net": -68,
-      "themes": [
-        "矽光子/光通訊"
-      ],
-      "foreign_ratio": -1.43,
-      "trust_ratio": 1.289
-    },
-    {
-      "date": "20261225",
-      "symbol": "6279",
-      "name": "胡連",
-      "foreign_net": -50,
-      "trust_net": 100,
-      "dealer_net": 0,
-      "total_net": 50,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": -0.42,
-      "trust_ratio": 0.84
-    },
-    {
-      "date": "20261225",
-      "symbol": "3152",
-      "name": "璟德",
-      "foreign_net": -27,
-      "trust_net": 49,
-      "dealer_net": -20,
-      "total_net": 2,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": -0.391,
-      "trust_ratio": 0.71
-    },
-    {
-      "date": "20261225",
-      "symbol": "3491",
-      "name": "昇達科",
-      "foreign_net": -56,
-      "trust_net": 33,
-      "dealer_net": -11,
-      "total_net": -33,
-      "themes": [
-        "低軌衛星"
-      ],
-      "foreign_ratio": -0.814,
-      "trust_ratio": 0.48
-    },
-    {
-      "date": "20261225",
-      "symbol": "4966",
-      "name": "譜瑞-KY",
-      "foreign_net": -77,
-      "trust_net": 30,
-      "dealer_net": 3,
-      "total_net": -44,
+      "date": "20261228",
+      "symbol": "8299",
+      "name": "群聯",
+      "foreign_net": -425,
+      "trust_net": 1319,
+      "dealer_net": -98,
+      "total_net": 797,
       "themes": [
         "IC設計"
       ],
-      "foreign_ratio": -0.975,
-      "trust_ratio": 0.38
+      "foreign_ratio": -1.922,
+      "trust_ratio": 5.966
     },
     {
-      "date": "20261225",
-      "symbol": "5536",
-      "name": "聖暉*",
-      "foreign_net": 27,
-      "trust_net": 46,
+      "date": "20261228",
+      "symbol": "6488",
+      "name": "環球晶",
+      "foreign_net": -1707,
+      "trust_net": 2498,
+      "dealer_net": -41,
+      "total_net": 750,
+      "themes": [
+        "矽晶圓"
+      ],
+      "foreign_ratio": -3.57,
+      "trust_ratio": 5.225
+    },
+    {
+      "date": "20261228",
+      "symbol": "3529",
+      "name": "力旺",
+      "foreign_net": -244,
+      "trust_net": 314,
+      "dealer_net": -34,
+      "total_net": 37,
+      "themes": [
+        "IP/IC設計"
+      ],
+      "foreign_ratio": -3.267,
+      "trust_ratio": 4.204
+    },
+    {
+      "date": "20261228",
+      "symbol": "6922",
+      "name": "宸曜",
+      "foreign_net": -81,
+      "trust_net": 111,
       "dealer_net": 0,
-      "total_net": 72,
+      "total_net": 30,
       "themes": [
         "其他類股"
       ],
-      "foreign_ratio": 0.218,
-      "trust_ratio": 0.371
+      "foreign_ratio": -2.983,
+      "trust_ratio": 4.088
     },
     {
-      "date": "20261225",
-      "symbol": "4749",
-      "name": "新應材",
-      "foreign_net": 90,
-      "trust_net": 35,
-      "dealer_net": 8,
-      "total_net": 133,
+      "date": "20261228",
+      "symbol": "5347",
+      "name": "世界",
+      "foreign_net": -3473,
+      "trust_net": 4485,
+      "dealer_net": 65,
+      "total_net": 1077,
       "themes": [
-        "其他類股"
+        "晶圓代工"
       ],
-      "foreign_ratio": 0.95,
-      "trust_ratio": 0.369
+      "foreign_ratio": -1.86,
+      "trust_ratio": 2.402
     },
     {
-      "date": "20261225",
-      "symbol": "3217",
-      "name": "優群",
-      "foreign_net": 21,
-      "trust_net": 20,
-      "dealer_net": 0,
-      "total_net": 41,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 0.233,
-      "trust_ratio": 0.222
-    },
-    {
-      "date": "20261225",
-      "symbol": "3105",
-      "name": "穩懋",
-      "foreign_net": 2059,
-      "trust_net": 50,
-      "dealer_net": 28,
-      "total_net": 2137,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": 4.857,
-      "trust_ratio": 0.118
-    },
-    {
-      "date": "20261225",
-      "symbol": "5289",
-      "name": "宜鼎",
-      "foreign_net": -408,
-      "trust_net": 8,
-      "dealer_net": -13,
-      "total_net": -413,
-      "themes": [
-        "AI伺服器/代工"
-      ],
-      "foreign_ratio": -4.234,
-      "trust_ratio": 0.083
-    },
-    {
-      "date": "20261225",
-      "symbol": "8415",
-      "name": "大國鋼",
-      "foreign_net": 277,
-      "trust_net": 40,
-      "dealer_net": 0,
-      "total_net": 317,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 0.269,
-      "trust_ratio": 0.039
-    },
-    {
-      "date": "20261225",
-      "symbol": "6561",
-      "name": "是方",
-      "foreign_net": 37,
-      "trust_net": 1,
-      "dealer_net": 0,
-      "total_net": 38,
-      "themes": [
-        "其他類股"
-      ],
-      "foreign_ratio": 0.475,
-      "trust_ratio": 0.013
-    },
-    {
-      "date": "20261225",
+      "date": "20261228",
       "symbol": "8069",
       "name": "元太",
-      "foreign_net": -1929,
-      "trust_net": 5,
-      "dealer_net": 24,
-      "total_net": -1899,
+      "foreign_net": -2100,
+      "trust_net": 2575,
+      "dealer_net": 102,
+      "total_net": 576,
       "themes": [
         "其他類股"
       ],
-      "foreign_ratio": -1.671,
-      "trust_ratio": 0.004
+      "foreign_ratio": -1.819,
+      "trust_ratio": 2.231
+    },
+    {
+      "date": "20261228",
+      "symbol": "5536",
+      "name": "聖暉*",
+      "foreign_net": -170,
+      "trust_net": 242,
+      "dealer_net": -4,
+      "total_net": 67,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -1.37,
+      "trust_ratio": 1.95
+    },
+    {
+      "date": "20261228",
+      "symbol": "6231",
+      "name": "系微",
+      "foreign_net": 146,
+      "trust_net": 84,
+      "dealer_net": -12,
+      "total_net": 217,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 3.198,
+      "trust_ratio": 1.84
+    },
+    {
+      "date": "20261228",
+      "symbol": "3260",
+      "name": "威剛",
+      "foreign_net": -162,
+      "trust_net": 587,
+      "dealer_net": -151,
+      "total_net": 273,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.492,
+      "trust_ratio": 1.782
+    },
+    {
+      "date": "20261228",
+      "symbol": "5263",
+      "name": "智崴",
+      "foreign_net": -42,
+      "trust_net": 122,
+      "dealer_net": 11,
+      "total_net": 91,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -0.568,
+      "trust_ratio": 1.65
+    },
+    {
+      "date": "20261228",
+      "symbol": "6223",
+      "name": "旺矽",
+      "foreign_net": 84,
+      "trust_net": 156,
+      "dealer_net": 2,
+      "total_net": 243,
+      "themes": [
+        "半導體封測"
+      ],
+      "foreign_ratio": 0.857,
+      "trust_ratio": 1.592
+    },
+    {
+      "date": "20261228",
+      "symbol": "3680",
+      "name": "家登",
+      "foreign_net": -516,
+      "trust_net": 145,
+      "dealer_net": 41,
+      "total_net": -330,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -5.37,
+      "trust_ratio": 1.509
+    },
+    {
+      "date": "20261228",
+      "symbol": "2451",
+      "name": "創見",
+      "foreign_net": -812,
+      "trust_net": 6207,
+      "dealer_net": 11,
+      "total_net": 5406,
+      "themes": [
+        "記憶體"
+      ],
+      "foreign_ratio": -0.188,
+      "trust_ratio": 1.439
+    },
+    {
+      "date": "20261228",
+      "symbol": "5904",
+      "name": "寶雅*",
+      "foreign_net": -751,
+      "trust_net": 143,
+      "dealer_net": -37,
+      "total_net": -645,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -7.055,
+      "trust_ratio": 1.343
+    },
+    {
+      "date": "20261228",
+      "symbol": "3036",
+      "name": "文曄",
+      "foreign_net": -6160,
+      "trust_net": 15663,
+      "dealer_net": -1484,
+      "total_net": 8019,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": -0.485,
+      "trust_ratio": 1.234
+    },
+    {
+      "date": "20261228",
+      "symbol": "2548",
+      "name": "華固",
+      "foreign_net": -1080,
+      "trust_net": 3930,
+      "dealer_net": -188,
+      "total_net": 2662,
+      "themes": [
+        "建材營造"
+      ],
+      "foreign_ratio": -0.338,
+      "trust_ratio": 1.229
+    },
+    {
+      "date": "20261228",
+      "symbol": "3105",
+      "name": "穩懋",
+      "foreign_net": -1383,
+      "trust_net": 492,
+      "dealer_net": 13,
+      "total_net": -878,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -3.262,
+      "trust_ratio": 1.161
+    },
+    {
+      "date": "20261228",
+      "symbol": "3702",
+      "name": "大聯大",
+      "foreign_net": -13829,
+      "trust_net": 17812,
+      "dealer_net": -1566,
+      "total_net": 2417,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.821,
+      "trust_ratio": 1.058
+    },
+    {
+      "date": "20261228",
+      "symbol": "2376",
+      "name": "技嘉",
+      "foreign_net": -3796,
+      "trust_net": 6916,
+      "dealer_net": -49,
+      "total_net": 3071,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.567,
+      "trust_ratio": 1.032
+    },
+    {
+      "date": "20261228",
+      "symbol": "2316",
+      "name": "楠梓電",
+      "foreign_net": -405,
+      "trust_net": 1850,
+      "dealer_net": -17,
+      "total_net": 1428,
+      "themes": [
+        "PCB"
+      ],
+      "foreign_ratio": -0.222,
+      "trust_ratio": 1.012
+    },
+    {
+      "date": "20261228",
+      "symbol": "3078",
+      "name": "僑威",
+      "foreign_net": -80,
+      "trust_net": 225,
+      "dealer_net": 4,
+      "total_net": 149,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": -0.352,
+      "trust_ratio": 0.989
+    },
+    {
+      "date": "20261228",
+      "symbol": "5483",
+      "name": "中美晶",
+      "foreign_net": -470,
+      "trust_net": 577,
+      "dealer_net": 35,
+      "total_net": 141,
+      "themes": [
+        "矽晶圓"
+      ],
+      "foreign_ratio": -0.733,
+      "trust_ratio": 0.9
+    },
+    {
+      "date": "20261228",
+      "symbol": "3289",
+      "name": "宜特",
+      "foreign_net": -17,
+      "trust_net": 76,
+      "dealer_net": -5,
+      "total_net": 54,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -0.196,
+      "trust_ratio": 0.876
+    },
+    {
+      "date": "20261228",
+      "symbol": "3152",
+      "name": "璟德",
+      "foreign_net": -24,
+      "trust_net": 55,
+      "dealer_net": 0,
+      "total_net": 30,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.348,
+      "trust_ratio": 0.797
+    },
+    {
+      "date": "20261228",
+      "symbol": "6788",
+      "name": "華景電",
+      "foreign_net": -9,
+      "trust_net": 30,
+      "dealer_net": 1,
+      "total_net": 22,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": -0.232,
+      "trust_ratio": 0.774
+    },
+    {
+      "date": "20261228",
+      "symbol": "6263",
+      "name": "普萊德",
+      "foreign_net": 635,
+      "trust_net": 47,
+      "dealer_net": 5,
+      "total_net": 687,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": 10.16,
+      "trust_ratio": 0.752
+    },
+    {
+      "date": "20261228",
+      "symbol": "8050",
+      "name": "廣積",
+      "foreign_net": -663,
+      "trust_net": 139,
+      "dealer_net": -220,
+      "total_net": -744,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -3.231,
+      "trust_ratio": 0.677
+    },
+    {
+      "date": "20261228",
+      "symbol": "2851",
+      "name": "中再保",
+      "foreign_net": -591,
+      "trust_net": 5387,
+      "dealer_net": -45,
+      "total_net": 4751,
+      "themes": [
+        "金融"
+      ],
+      "foreign_ratio": -0.074,
+      "trust_ratio": 0.673
+    },
+    {
+      "date": "20261228",
+      "symbol": "6188",
+      "name": "廣明",
+      "foreign_net": -68,
+      "trust_net": 155,
+      "dealer_net": 2,
+      "total_net": 90,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -0.244,
+      "trust_ratio": 0.557
+    },
+    {
+      "date": "20261228",
+      "symbol": "6561",
+      "name": "是方",
+      "foreign_net": -1,
+      "trust_net": 41,
+      "dealer_net": -3,
+      "total_net": 36,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -0.013,
+      "trust_ratio": 0.526
+    },
+    {
+      "date": "20261228",
+      "symbol": "8926",
+      "name": "台汽電",
+      "foreign_net": 510,
+      "trust_net": 3405,
+      "dealer_net": 15,
+      "total_net": 3930,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": 0.07,
+      "trust_ratio": 0.466
+    },
+    {
+      "date": "20261228",
+      "symbol": "6753",
+      "name": "龍德造船",
+      "foreign_net": -58,
+      "trust_net": 510,
+      "dealer_net": 9,
+      "total_net": 461,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": -0.049,
+      "trust_ratio": 0.435
+    },
+    {
+      "date": "20261228",
+      "symbol": "3090",
+      "name": "日電貿",
+      "foreign_net": -736,
+      "trust_net": 1223,
+      "dealer_net": 31,
+      "total_net": 519,
+      "themes": [
+        "電子零組件"
+      ],
+      "foreign_ratio": -0.256,
+      "trust_ratio": 0.425
+    },
+    {
+      "date": "20261228",
+      "symbol": "6782",
+      "name": "視陽",
+      "foreign_net": -248,
+      "trust_net": 266,
+      "dealer_net": -19,
+      "total_net": -1,
+      "themes": [
+        "生技醫療"
+      ],
+      "foreign_ratio": -0.394,
+      "trust_ratio": 0.422
+    },
+    {
+      "date": "20261228",
+      "symbol": "3005",
+      "name": "神基",
+      "foreign_net": -1211,
+      "trust_net": 2578,
+      "dealer_net": 72,
+      "total_net": 1439,
+      "themes": [
+        "電腦及週邊"
+      ],
+      "foreign_ratio": -0.195,
+      "trust_ratio": 0.414
+    },
+    {
+      "date": "20261228",
+      "symbol": "4749",
+      "name": "新應材",
+      "foreign_net": -106,
+      "trust_net": 39,
+      "dealer_net": -4,
+      "total_net": -71,
+      "themes": [
+        "其他類股"
+      ],
+      "foreign_ratio": -1.119,
+      "trust_ratio": 0.412
+    },
+    {
+      "date": "20261228",
+      "symbol": "3596",
+      "name": "智易",
+      "foreign_net": -245,
+      "trust_net": 854,
+      "dealer_net": -59,
+      "total_net": 550,
+      "themes": [
+        "低軌衛星"
+      ],
+      "foreign_ratio": -0.111,
+      "trust_ratio": 0.388
+    },
+    {
+      "date": "20261228",
+      "symbol": "2464",
+      "name": "盟立",
+      "foreign_net": 1262,
+      "trust_net": 724,
+      "dealer_net": 50,
+      "total_net": 2036,
+      "themes": [
+        "散熱/機殼"
+      ],
+      "foreign_ratio": 0.611,
+      "trust_ratio": 0.351
+    },
+    {
+      "date": "20261228",
+      "symbol": "2404",
+      "name": "漢唐",
+      "foreign_net": -325,
+      "trust_net": 557,
+      "dealer_net": -10,
+      "total_net": 222,
+      "themes": [
+        "半導體設備"
+      ],
+      "foreign_ratio": -0.171,
+      "trust_ratio": 0.292
+    },
+    {
+      "date": "20261228",
+      "symbol": "6669",
+      "name": "緯穎",
+      "foreign_net": -453,
+      "trust_net": 447,
+      "dealer_net": -251,
+      "total_net": -257,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.244,
+      "trust_ratio": 0.241
+    },
+    {
+      "date": "20261228",
+      "symbol": "2301",
+      "name": "光寶科",
+      "foreign_net": -5679,
+      "trust_net": 5258,
+      "dealer_net": -294,
+      "total_net": -715,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.245,
+      "trust_ratio": 0.227
+    },
+    {
+      "date": "20261228",
+      "symbol": "2356",
+      "name": "英業達",
+      "foreign_net": -6757,
+      "trust_net": 7691,
+      "dealer_net": 177,
+      "total_net": 1112,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.188,
+      "trust_ratio": 0.214
+    },
+    {
+      "date": "20261228",
+      "symbol": "2606",
+      "name": "裕民",
+      "foreign_net": -1853,
+      "trust_net": 1677,
+      "dealer_net": -89,
+      "total_net": -265,
+      "themes": [
+        "航運"
+      ],
+      "foreign_ratio": -0.219,
+      "trust_ratio": 0.198
+    },
+    {
+      "date": "20261228",
+      "symbol": "3010",
+      "name": "華立",
+      "foreign_net": -630,
+      "trust_net": 514,
+      "dealer_net": 0,
+      "total_net": -116,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.243,
+      "trust_ratio": 0.198
+    },
+    {
+      "date": "20261228",
+      "symbol": "1229",
+      "name": "聯華",
+      "foreign_net": -1779,
+      "trust_net": 3532,
+      "dealer_net": -131,
+      "total_net": 1622,
+      "themes": [
+        "被動元件"
+      ],
+      "foreign_ratio": -0.099,
+      "trust_ratio": 0.197
+    },
+    {
+      "date": "20261228",
+      "symbol": "4938",
+      "name": "和碩",
+      "foreign_net": -1451,
+      "trust_net": 5107,
+      "dealer_net": 284,
+      "total_net": 3940,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": -0.054,
+      "trust_ratio": 0.19
+    },
+    {
+      "date": "20261228",
+      "symbol": "2353",
+      "name": "宏碁",
+      "foreign_net": -1826,
+      "trust_net": 5491,
+      "dealer_net": 150,
+      "total_net": 3815,
+      "themes": [
+        "電腦及週邊"
+      ],
+      "foreign_ratio": -0.06,
+      "trust_ratio": 0.18
+    },
+    {
+      "date": "20261228",
+      "symbol": "2501",
+      "name": "國建",
+      "foreign_net": -1497,
+      "trust_net": 1969,
+      "dealer_net": -95,
+      "total_net": 377,
+      "themes": [
+        "建材營造"
+      ],
+      "foreign_ratio": -0.129,
+      "trust_ratio": 0.17
+    },
+    {
+      "date": "20261228",
+      "symbol": "5009",
+      "name": "榮剛",
+      "foreign_net": 78,
+      "trust_net": 100,
+      "dealer_net": 60,
+      "total_net": 238,
+      "themes": [
+        "AI伺服器/代工"
+      ],
+      "foreign_ratio": 0.129,
+      "trust_ratio": 0.166
+    },
+    {
+      "date": "20261228",
+      "symbol": "2049",
+      "name": "上銀",
+      "foreign_net": -1336,
+      "trust_net": 552,
+      "dealer_net": 319,
+      "total_net": -464,
+      "themes": [
+        "電機機械"
+      ],
+      "foreign_ratio": -0.378,
+      "trust_ratio": 0.156
     }
   ],
   "theme_inflows": [
     {
       "theme_name": "AI伺服器/代工",
-      "count": 40,
-      "total_net": 6342,
+      "count": 107,
+      "total_net": 22648,
       "stocks": [
-        "穩懋",
-        "立端",
+        "和碩",
+        "技嘉",
+        "大聯大",
+        "廣達",
+        "南亞科",
+        "英業達",
+        "全新",
+        "燿華",
+        "鴻海",
+        "正文",
+        "資通",
+        "達欣工",
+        "亞泰金屬",
+        "亞翔",
+        "惠特",
+        "虹堡",
         "威剛",
+        "金寶",
+        "宏正",
         "榮剛",
-        "立碁",
-        "擎邦",
-        "高鋒",
-        "倚強科",
-        "廣運",
-        "三一東林",
-        "信音",
-        "勤崴國際",
-        "明遠精密",
-        "青雲",
+        "中工",
+        "凌群",
+        "驊宏資",
+        "大眾控",
+        "能率網通",
+        "和大",
+        "天鈺",
+        "品安",
+        "統新",
+        "樺漢",
         "合騏*",
-        "福裕",
-        "力致",
-        "群翊",
-        "捷波",
-        "海柏特",
-        "德晉",
-        "海韻電",
-        "岳豐",
-        "凡甲",
-        "安倉",
-        "耀穎",
-        "鐿鈦",
-        "久正",
-        "亞都",
-        "昱捷",
-        "新門",
+        "富鼎",
+        "星通",
+        "欣陸",
+        "泰山",
+        "大綜",
+        "華擎",
+        "潤弘",
+        "立碁",
+        "微端",
+        "聯上發",
+        "康全電訊",
+        "研揚",
+        "中揚光",
+        "日友",
+        "聯策",
+        "泰詠",
+        "元翎",
+        "艾訊",
         "璟德",
-        "力領科技",
-        "幸康",
-        "敘豐",
+        "得力",
+        "海柏特",
+        "漢測",
+        "嘉澤",
+        "青雲",
+        "驊陞",
+        "信音",
+        "中櫃",
+        "有成精密",
+        "和康生",
+        "毛寶",
+        "巨路",
+        "安倉",
+        "廣運",
+        "長廣",
+        "和亞智慧",
+        "鐿鈦",
+        "大中",
+        "杰力",
+        "橋椿",
+        "群翊",
+        "藍天",
+        "岳豐",
+        "聚賢研發-創",
+        "鼎固-KY",
+        "安克",
+        "捷波",
+        "迅得",
+        "太空梭",
+        "耀穎",
+        "川飛",
+        "京城",
+        "精拓科",
+        "久正",
+        "永豐實",
+        "日馳",
+        "建碁",
+        "凡甲",
+        "久禾光",
+        "歐格",
+        "鑫龍騰",
+        "泓瀚",
         "智晶",
-        "力麗店",
-        "通泰",
-        "勝品",
-        "盛弘"
-      ]
-    },
-    {
-      "theme_name": "金融",
-      "count": 6,
-      "total_net": 1853,
-      "stocks": [
-        "同亨",
-        "安碁資訊",
-        "致和證",
-        "華南永昌未來金融",
-        "聯邦美國金融創新",
-        "聿新科"
+        "創威",
+        "詠業",
+        "威力暘-創",
+        "花仙子",
+        "力領科技",
+        "安心",
+        "亞崴",
+        "志聯",
+        "西勝",
+        "濟生",
+        "亞弘電",
+        "金興精密",
+        "盛弘",
+        "惠普"
       ]
     },
     {
       "theme_name": "被動元件",
-      "count": 22,
-      "total_net": 1061,
+      "count": 64,
+      "total_net": 17176,
       "stocks": [
-        "天品",
+        "文曄",
+        "國巨*",
+        "聯華",
+        "華新科",
+        "兆赫",
+        "友通",
+        "聚陽",
+        "禾伸堂",
+        "騰輝電子-KY",
+        "廣豐",
+        "金山電",
+        "華東",
         "台林",
-        "凱崴",
+        "順德",
+        "天二科技",
+        "華建",
+        "慶豐富",
+        "嘉晶",
+        "汎銓",
+        "擎亞",
+        "凱美",
+        "聯穎",
+        "益登",
         "蜜望實",
-        "好德",
+        "大毅",
         "益安",
-        "華景電",
-        "萊德光電-KY",
-        "博士旺",
-        "強新",
-        "博磊",
-        "崇越電",
-        "建暐",
-        "朋億*",
-        "松和",
-        "亞矽",
-        "佳邦",
-        "崑鼎",
-        "育富",
         "千如",
-        "佑華",
-        "生展"
+        "凱崴",
+        "九暘",
+        "聯傑",
+        "亞諾法",
+        "崇越電",
+        "安碁",
+        "萊德光電-KY",
+        "希華",
+        "興勤",
+        "台通",
+        "鈺邦",
+        "華景電",
+        "立敦",
+        "鈞寶",
+        "盛達",
+        "博磊",
+        "佳邦",
+        "宏普",
+        "三集瑞-KY",
+        "艾華",
+        "鈺鎧",
+        "醫揚",
+        "泰藝",
+        "滿心",
+        "松和",
+        "正道",
+        "安普新",
+        "廣越",
+        "統懋",
+        "盈正",
+        "崑鼎",
+        "展宇",
+        "高興昌",
+        "大詠城",
+        "育富",
+        "展碁國際",
+        "實威"
       ]
     },
     {
-      "theme_name": "PCB/銅箔",
-      "count": 1,
-      "total_net": 755,
+      "theme_name": "散熱/機殼",
+      "count": 35,
+      "total_net": 9070,
       "stocks": [
-        "金居"
+        "台汽電",
+        "盟立",
+        "彬台",
+        "撼訊",
+        "台虹",
+        "奇鋐",
+        "僑威",
+        "聯昌",
+        "高力",
+        "一詮",
+        "富世達",
+        "瑞儀",
+        "普安",
+        "華容",
+        "仲琦",
+        "科嶠",
+        "大同",
+        "晟銘電",
+        "廣閎科",
+        "美亞",
+        "艾姆勒",
+        "元山",
+        "振樺電",
+        "永擎",
+        "正淩",
+        "邁科",
+        "力智",
+        "宏碩系統",
+        "建通",
+        "科風",
+        "東典光電",
+        "泰鼎-KY",
+        "友輝",
+        "台灣精材",
+        "佳必琪"
       ]
     },
     {
-      "theme_name": "PCB",
-      "count": 15,
-      "total_net": 753,
+      "theme_name": "記憶體",
+      "count": 4,
+      "total_net": 8509,
       "stocks": [
-        "建榮",
-        "亞電",
-        "光頡",
-        "精測",
-        "陽程",
-        "光譜",
-        "匯鑽科",
-        "霖宏",
-        "日揚",
-        "信紘科",
-        "鼎翰",
-        "尚立",
-        "昇佳電子",
-        "京晨科",
-        "宏偉"
+        "創見",
+        "華邦電",
+        "欣銓",
+        "佳穎"
+      ]
+    },
+    {
+      "theme_name": "金融",
+      "count": 12,
+      "total_net": 8381,
+      "stocks": [
+        "中再保",
+        "同亨",
+        "元大金",
+        "安碁資訊",
+        "佳大",
+        "安泰銀",
+        "聯邦美國金融創新",
+        "資拓宏宇",
+        "華南永昌未來金融",
+        "精誠金融",
+        "和泰車",
+        "裕日車"
       ]
     }
   ]
